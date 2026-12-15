@@ -1,0 +1,24 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": null,
+ "cbfis": 472698649,
+ "clave": "INFRAEX",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205558,
+  "fecha": "2026-10-28T18:22",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_3_121655-261028-5c3e81ae_1793233340308.pdf"
+ },
+ "nombre": "Fibra Infraex",
+ "precio": null,
+ "rendimiento": null,
+ "serie": "18",
+ "sitio": "https://www.invexfiduciario.com/",
+ "tipo": "Fibra E (infraestructura)"
+}

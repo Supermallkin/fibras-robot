@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": 1498250848,
+ "cbfis": 6600224,
+ "clave": "PLIFE",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205404,
+  "fecha": "2026-10-23T09:10",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_3_121414-261023-941531cb_1792768240246.pdf"
+ },
+ "nombre": "Fibra Park Life",
+ "precio": {
+  "fecha": "2026-12-14T14:58",
+  "moneda": "MXN",
+  "simbolo": "PLIFE26.MX",
+  "valor": 227.0
+ },
+ "rendimiento": null,
+ "serie": "26",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Inmobiliaria"
+}

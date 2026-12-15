@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": 41922027988,
+ "cbfis": 429045420,
+ "clave": "NEXT",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205440,
+  "fecha": "2026-10-26T15:10",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_3_121471-261026-24e1584b_1793049022351.pdf"
+ },
+ "nombre": "Fibra Next",
+ "precio": {
+  "fecha": "2026-12-15T14:58",
+  "moneda": "MXN",
+  "simbolo": "NEXT25.MX",
+  "valor": 97.71
+ },
+ "rendimiento": null,
+ "serie": "25",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Inmobiliaria"
+}

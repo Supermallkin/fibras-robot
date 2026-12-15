@@ -1,0 +1,24 @@
+{
+ "avisos": [],
+ "bolsa": "BIVA",
+ "capitalizacion": null,
+ "cbfis": 28082400,
+ "clave": "PALX",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 249984,
+  "fecha": "2026-10-27T19:11",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_PALX_1793149896454.pdf"
+ },
+ "nombre": "Patria Lexington Fibra",
+ "precio": null,
+ "rendimiento": null,
+ "serie": "22",
+ "sitio": "https://agrofibra.com/",
+ "tipo": "Inmobiliaria"
+}

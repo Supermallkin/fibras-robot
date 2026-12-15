@@ -1,0 +1,105 @@
+{
+ "avisos": [
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-09-14T16:54",
+   "id": 248065,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789426455000,
+   "puntos": [
+    "Cupón 14: período de intereses del 19/03/2026 al 17/09/2026, con 182 días.",
+    "Tasa de interés fija de 8.8300% y fecha de pago de intereses 17/09/2026.",
+    "Importe de intereses: $111,601,388.89.",
+    "Cupón 15: tasa de interés de 8.8300%, período del 17/09/2026 al 18/03/2027."
+   ],
+   "resumen": "Banco Multiva, S.A. Institución de Banca Múltiple, Grupo Financiero Multiva informó el pago de intereses del cupón 14 de la emisión de certificados bursátiles serie 19 con clave FIHO. El pago corresponde al período del 19/03/2026 al 17/09/2026, con tasa fija de 8.8300% y fecha de pago 17/09/2026.",
+   "titulo": "Aviso a tenedores serie 19",
+   "url": "https://www.biva.mx/storage/information-send/ATENEDORES/MSRI/Aviso_a_tenedores_104007_1789426456928.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": false,
+   "fecha": "2026-08-31T09:36",
+   "id": 263965,
+   "importante": true,
+   "ingles": false,
+   "ms": 1788190597000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivi%20%28parte%201%29.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": false,
+   "fecha": "2026-08-31T09:36",
+   "id": 263961,
+   "importante": true,
+   "ingles": false,
+   "ms": 1788190596000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%203%29.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": false,
+   "fecha": "2026-08-31T09:36",
+   "id": 263963,
+   "importante": true,
+   "ingles": false,
+   "ms": 1788190596000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%202%29.pdf"
+  },
+  {
+   "categoria": "calificacion",
+   "con_ia": true,
+   "fecha": "2026-08-27T16:49",
+   "id": 247528,
+   "importante": false,
+   "ingles": false,
+   "ms": 1787870961000,
+   "puntos": [
+    "La calificación FIHO 19 se mantiene en HR AA+ y la Perspectiva pasa de Estable a Negativa.",
+    "El EBITDA de 2025 fue de P$1,241 millones, 11.8% por debajo de lo estimado, con margen EBITDA de 23.1% frente a 24.9% proyectado.",
+    "HR Ratings estima un EBITDA promedio ponderado de P$1,191 millones para 2026-2030, 21.6% menor a los P$1,519 millones de la revisión previa.",
+    "Se anticipa un LTV de 29.8% al cierre de 2026 y 33.8% en 2027, desde 25.9% en 2025, por deuda adicional para el Proyecto Nizuc."
+   ],
+   "resumen": "HR Ratings ratificó la calificación HR AA+ de la emisión FIHO 19 de Fibra Hotel, pero cambió la Perspectiva de Estable a Negativa. La acción refleja deterioro en ingresos y rentabilidad observado al cierre de 2025 y en el 2T26, así como un mayor apalancamiento esperado por el financiamiento del plan de inversiones, principalmente el Proyecto Nizuc.",
+   "titulo": "HR Ratings ratificó la calificación de HR AA+ para la emisión FIHO 19 modificando la Perspectiva de Estable a Negativa",
+   "url": "https://www.biva.mx/storage/information-send/ERELEVANTES/HR/Eventos_relevantes_Plantilla_de_captura_103462_1787870962651.pdf"
+  }
+ ],
+ "bolsa": "BIVA",
+ "capitalizacion": 5922791565,
+ "cbfis": 789705542,
+ "clave": "FIHO",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 249674,
+  "fecha": "2026-10-21T19:18",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_3T_2026-09-30_FIHO_1792631899090.pdf"
+ },
+ "nombre": "Fibra Hotel",
+ "precio": {
+  "fecha": "2026-12-15T14:08",
+  "moneda": "MXN",
+  "simbolo": "FIHO12.MX",
+  "valor": 7.5
+ },
+ "rendimiento": null,
+ "serie": "12",
+ "sitio": "http://www.fibrahotel.mx/esp/",
+ "tipo": "Inmobiliaria"
+}

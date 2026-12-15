@@ -1,0 +1,61 @@
+{
+ "avisos": [
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-12-03T11:45",
+   "id": 205860,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796319905035,
+   "puntos": [
+    "Asamblea de tenedores el 17 de diciembre de 2026, a las 16:30 horas, en av. Paseo de la Reforma núm. 284, piso 9, col. Juárez, Cuauhtémoc, Ciudad de México.",
+    "Se presentará el informe del Administrador sobre el estado de los activos del Patrimonio del Fideicomiso con información al cierre del tercer trimestre de 2026.",
+    "Se someterá a aprobación los estados financieros anuales auditados del Fideicomiso del ejercicio terminado el 31 de diciembre de 2025 y la designación de un Miembro Independiente del Comité Técnico.",
+    "Se propondrá modificar el Contrato de Fideicomiso, entre otros, para precisar términos de liberación de tesorería de los Certificados por Desempeño y la aprobación y presentación de estados financieros anuales auditados."
+   ],
+   "resumen": "Fiemex convoca a los tenedores de los certificados bursátiles fiduciarios de inversión en energía e infraestructura \"FIEMEX 25D\" y \"FIEMEX 25-2D\" a una asamblea el 17 de diciembre de 2026 a las 16:30 horas en las oficinas del Representante Común. La agenda incluye el informe del Administrador al tercer trimestre de 2026, los estados financieros auditados de 2025, la designación de un miembro independiente del Comité Técnico y posibles modificaciones al Contrato de Fideicomiso.",
+   "titulo": "CONVOCATORIA ASAMBLEA DE TENEDORES DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS DE INVERSIÓN EN ENERGÍA E INFRAESTRUCTURA IDENTIFICADOS CON LAS CLAVES DE PIZARRA \"FIEMEX 25D\" Y \"FIEMEX 25-2D\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122198_FIEMEX_2026_122198-261203-f2112a04_1796319905035.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-31T06:29",
+   "id": 204780,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785500948000,
+   "puntos": [
+    "Tipo de aviso: Informe de Sostenibilidad 2025 de FIEMEX (Fibra E de energía)",
+    "Fecha de difusión del aviso: 2026-07-31",
+    "El contenido del documento se presenta como imagen (reporte escaneado), sin montos, fechas de pago ni datos financieros en el texto",
+    "No se mencionan distribuciones, ofertas de CBFIs, adquisiciones ni resultados trimestrales"
+   ],
+   "resumen": "FIEMEX (Fibra E de energía) publicó su Informe de Sostenibilidad 2025, difundido el 31 de julio de 2026. El aviso no contiene cifras financieras ni operativas legibles en el texto, solo la referencia al reporte de sostenibilidad.",
+   "titulo": "Informe de sostenibilidad 2025",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/_FIEMEX_2025_120222-260731-49cedc98.html"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": null,
+ "cbfis": 43608448,
+ "clave": "FIEMEX",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205565,
+  "fecha": "2026-10-29T10:18",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_3_121670-261029-a2dc7ec2_1793290704519.pdf"
+ },
+ "nombre": "Fiemex",
+ "precio": null,
+ "rendimiento": null,
+ "serie": "25-2D",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Fibra E (energía)"
+}

@@ -1,0 +1,48 @@
+{
+ "avisos": [
+  {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "fecha": "2026-08-28T15:15",
+   "id": 204954,
+   "importante": false,
+   "ingles": false,
+   "ms": 1787951709882,
+   "puntos": [
+    "Variación del -20.45% en el precio operado de los CBEFs FIDEAL 20 el 27 de agosto de 2026",
+    "El aviso se publicó el 28 de agosto de 2026",
+    "No se tiene conocimiento de las causas de los movimientos ni de operaciones del comité técnico o uso del fondo de recompra",
+    "Comunicación realizada a solicitud de la CNBV con fundamento en el artículo 106 de la Ley del Mercado de Valores; clave de pizarra FIDEAL, serie 20, fideicomiso 3935"
+   ],
+   "resumen": "Banco Invex, fiduciario del fideicomiso F/3935 (CBEFs FIDEAL 20), informó a los inversionistas que el 27 de agosto de 2026 se registraron movimientos inusitados por una variación de -20.45% en el precio operado. Tras el procedimiento de indagación del artículo 53, no se tiene conocimiento de las causas ni de que miembros del comité técnico hayan operado los valores o usado el fondo de recompra.",
+   "titulo": "MOVIMIENTOS INUSITADOS OPERADOS EL 27 DE AGOSTO DE 2026 POR LOS CBEFS EMITIDOS POR FIDEAL 20",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120576_FIDEAL_2026_120576-260828-b0f36fcc_1787951709882.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 26168549310,
+ "cbfis": 380080600,
+ "clave": "FIDEAL",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205611,
+  "fecha": "2026-10-29T17:51",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_3_121741-261029-020fda9b_1793317886283.pdf"
+ },
+ "nombre": "Fibra E IDEAL",
+ "precio": {
+  "fecha": "2026-04-08T13:16",
+  "moneda": "MXN",
+  "simbolo": "FIDEAL20.MX",
+  "valor": 68.85
+ },
+ "rendimiento": null,
+ "serie": "20",
+ "sitio": "https://invex.com/",
+ "tipo": "Fibra E (infraestructura)"
+}

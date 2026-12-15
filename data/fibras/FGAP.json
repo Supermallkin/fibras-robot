@@ -1,0 +1,87 @@
+{
+ "avisos": [
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-12-11T11:16",
+   "id": 252093,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797009372000,
+   "puntos": [
+    "Asamblea de Tenedores de títulos Serie 26 el 22/12/2026 a las 11:00 horas.",
+    "Lugar: oficinas del Representante Común en Av. Paseo de la Reforma núm. 284, piso 9, col. Juárez, Cuauhtémoc, Ciudad de México.",
+    "Los tenedores deberán entregar constancia de depósito de Indeval, listado de titulares y, en su caso, carta poder o mandato, a más tardar el día hábil anterior a la asamblea.",
+    "Orden del día: miembros del Comité Técnico, Miembros Independientes, emolumentos, Lineamientos de Apalancamiento, límite máximo de Endeudamiento, índice de cobertura de servicio de la deuda y delegados especiales."
+   ],
+   "resumen": "Fibra GAP convoca a asamblea de tenedores de títulos Serie 26 para el 22 de diciembre de 2026 a las 11:00 horas, en las oficinas del Representante Común en Ciudad de México. La asamblea tratará designaciones y ratificaciones del Comité Técnico, independencia y emolumentos de miembros independientes, lineamientos de apalancamiento y designación de delegados.",
+   "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 26 22/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/CASAMBLEA/MNXCB/Convocatoria_de_asamblea_108069_1797009373061.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": false,
+   "fecha": "2026-11-30T10:35",
+   "id": 266783,
+   "importante": true,
+   "ingles": false,
+   "ms": 1796056555000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/25032/0002474/21/6/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Prospecto%20-%20Parte%202.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-11-27T12:23",
+   "id": 266789,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795803784000,
+   "puntos": [
+    "Monto total de la oferta: $7,820,084,940.00 por 391,004,247 CBFEs a $20.00 por CBFE",
+    "Recursos netos para el fideicomiso: $7,669,204,936.20 tras deducir gastos de emisión",
+    "Con los recursos, el fideicomiso adquirirá el 3.98% del capital social de 12 sociedades elegibles, incluyendo Aeropuerto de Guadalajara, Tijuana, Puerto Vallarta y Los Cabos",
+    "Fechas: registro en Bolsa y emisión 27 de noviembre de 2026; liquidación 30 de noviembre de 2026; oferta y cierre de libro 26 de noviembre de 2026"
+   ],
+   "resumen": "Fibra GAP (Fibra E de infraestructura) informó la colocación definitiva de su oferta pública primaria de 391,004,247 CBFEs de la serie 26 (clave FGAP 26) a un precio de $20.00 cada uno, por un monto total de $7,820,084,940.00. Los recursos se destinarán principalmente a suscribir el 3.98% del capital social de 12 sociedades aeroportuarias elegibles y a gastos de emisión, con liquidación el 30 de noviembre de 2026.",
+   "titulo": "Aviso con fines informativos (Oferta definitiva) serie 26",
+   "url": "https://www.biva.mx/storage/data-listing/25032/0002818/20/1/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Aviso%20de%20Colocaci%C3%B3n.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-11-27T12:20",
+   "id": 266782,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795803653000,
+   "puntos": [
+    "Monto total de la oferta: $7,820,084,940.00; número de CBFEs: 391,004,247; precio de colocación: $20.00 por CBFE.",
+    "Clave de pizarra: FGAP 26; fideicomiso emisor número 6597, con Grupo Aeroportuario del Pacífico como fideicomitente y administrador, y Banco Actinver como fiduciario.",
+    "Fecha de liquidación: 30 de noviembre de 2026; fecha de emisión y registro en Bolsa: 27 de noviembre de 2026.",
+    "El fideicomiso suscribirá 3.98% del capital social de cada una de 12 sociedades elegibles, incluyendo aeropuertos de Aguascalientes, Bajío, Guadalajara, Hermosillo, La Paz, Los Mochis, Manzanillo, Morelia, Mexicali, Puerto Vallarta, San Jos"
+   ],
+   "resumen": "Fibra GAP (FGAP) realizó una oferta pública primaria inicial de 391,004,247 CBFEs de Fibra E a $20.00 por certificado, por un monto total de $7,820,084,940.00. Los recursos se destinarán principalmente a suscribir acciones de 12 sociedades elegibles vinculadas a aeropuertos, con el fideicomiso obligado a distribuir al menos 95% de su resultado fiscal anual.",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/25032/0002474/21/6/GAP%20-%20Project%20Pac%C3%ADfico%20-%20Prospecto%20-%20Parte%201.pdf"
+  }
+ ],
+ "bolsa": "BIVA",
+ "capitalizacion": 7996036851,
+ "cbfis": 391004247,
+ "clave": "FGAP",
+ "ficha": {},
+ "nombre": "Fibra GAP",
+ "precio": {
+  "fecha": "2026-12-14T10:51",
+  "moneda": "MXN",
+  "simbolo": "FGAP26.MX",
+  "valor": 20.45
+ },
+ "rendimiento": null,
+ "serie": "26",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Fibra E (infraestructura)"
+}

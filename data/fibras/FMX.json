@@ -1,0 +1,102 @@
+{
+ "avisos": [
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-12-11T13:29",
+   "id": 252106,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797017384000,
+   "puntos": [
+    "COINSAN es propiedad de FibraEMX en un 85% y opera las carreteras San Luis Potosí-Rioverde y San Luis Potosí-Villa de Arriaga bajo concesión otorgada el 6 de mayo de 2005.",
+    "La concesión vence actualmente el 6 de mayo de 2035 y se solicitó prorrogar su vigencia por 30 años, hasta el 6 de mayo de 2065; los últimos 10 años quedarían condicionados a comprobar gastos adicionales de operación y mantenimiento.",
+    "La ampliación contempla nuevas inversiones: continuación de la vía alterna, paso superior ferroviario en el Eje 140 y brazo conector, cuyo monto máximo está sujeto a autorización del Congreso del Estado.",
+    "La modificación y prórroga requieren autorización del Congreso de San Luis Potosí, con iniciativa estimada para diciembre de 2026; el título reexpresado sustituiría el esquema tarifario por tarifas máximas actualizables semestralmente por i"
+   ],
+   "resumen": "FibraEMX informó que su subsidiaria COINSAN, concesionaria de las carreteras San Luis Potosí-Rioverde y San Luis Potosí-Villa de Arriaga, presentó al Gobierno de San Luis Potosí una solicitud para modificar y prorrogar la concesión vigente. La ampliación solicitada extendería la vigencia de 2035 a 2065, sujeta a aprobaciones y a nuevas inversiones.",
+   "titulo": "PRESENTACIÓN DE SOLICITUD DE MODIFICACIÓN Y PRÓRROGA DE LA CONCESIÓN DE LAS CARRETERAS SAN LUIS POTOSÍ-RIOVERDE Y SAN LUIS POTOSÍ-VILLA DE ARRIAGA",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108082_1797017384721.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-12-01T13:54",
+   "id": 251453,
+   "importante": true,
+   "ingles": false,
+   "ms": 1796154881000,
+   "puntos": [
+    "Fecha de la suscripción adicional: 30 de noviembre de 2026.",
+    "Participación actual del fideicomiso en META: 10.50% del capital social.",
+    "Participación objetivo mediante suscripciones escalonadas: 20.0001%.",
+    "La suscripción se liquidó con recursos del contrato de crédito revolvente celebrado el 20 de mayo de 2026; META es concesionaria de los libramientos Oriente y Poniente de San Luis Potosí."
+   ],
+   "resumen": "FIBRAeMX informó que el 30 de noviembre de 2026 consumó una suscripción adicional de acciones de META, con lo que el fideicomiso es titular del 10.50% de su capital social. La operación forma parte del convenio 'Proyecto Bacalar' y se liquidó con recursos de un crédito revolvente; se prevén suscripciones subsecuentes hasta alcanzar el 20.0001%.",
+   "titulo": "FIBRAeMX ANUNCIA EL CIERRE EXITOSO DE UNA SUSCRIPCIÓN ADICIONAL DE ACCIONES DE META",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_107427_1796154882100.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-11-23T14:45",
+   "id": 251115,
+   "importante": false,
+   "ingles": false,
+   "ms": 1795466712000,
+   "puntos": [
+    "El contrato de servicios de formador de mercado se renovó con Casa de Bolsa Santander, S.A. de C.V.",
+    "Aplica a los CBFIs con clave de pizarra FMX 23 serie A, listados en BIVA.",
+    "Vigencia de 6 meses, iniciando el 1 de diciembre de 2026.",
+    "El aviso lo emite Banco Invex como fiduciario del fideicomiso irrevocable número F/4863, a petición de Fibra Infraestructura y Energía México."
+   ],
+   "resumen": "FIBRAeMX informó que el fideicomiso 4863 y Casa de Bolsa Santander renovaron el contrato de formador de mercado para los CBFIs con clave de pizarra FMX 23 serie A, que cotizan en BIVA, por un periodo de 6 meses a partir del 1 de diciembre de 2026. Es un aviso de carácter operativo y rutinario.",
+   "titulo": "FIBRAEMX ANUNCIA RENOVACIÓN DEL CONTRATO DE SERVICIOS DE FORMADOR DE MERCADO",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_107081_1795466712830.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-17T14:58",
+   "id": 250902,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794949084000,
+   "puntos": [
+    "Monto total de la distribución: $140,000,000.00 MXN.",
+    "Monto por certificado bursátil: $0.176415456848422.",
+    "Número de certificados: 793,581,257.",
+    "Fecha ex-derecho y de registro: 24/11/2026; fecha de pago: 25/11/2026."
+   ],
+   "resumen": "FibraeMX (FMX) informó un reembolso de capital por $140,000,000.00 correspondiente a la serie 23, que se pagará el 25 de noviembre de 2026. El monto por certificado bursátil será de $0.176415456848422 y la fecha ex-derecho y de registro es el 24 de noviembre de 2026.",
+   "titulo": "Reembolso serie 23 25/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_106868_1794949084870.pdf"
+  }
+ ],
+ "bolsa": "BIVA",
+ "capitalizacion": 26116746004,
+ "cbfis": 793580857,
+ "clave": "FMX",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 250310,
+  "fecha": "2026-10-30T12:27",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_FMX_4863_1793384880165.pdf"
+ },
+ "nombre": "FIBRAeMX",
+ "precio": {
+  "fecha": "2026-12-15T14:59",
+  "moneda": "MXN",
+  "simbolo": "FMX23.MX",
+  "valor": 32.91
+ },
+ "rendimiento": null,
+ "serie": "23",
+ "sitio": "https://www.alominfra.com/fibra-e-mx",
+ "tipo": "Fibra E (infraestructura)"
+}

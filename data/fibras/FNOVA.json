@@ -1,0 +1,174 @@
+{
+ "avisos": [
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-10-29T17:22",
+   "id": 250256,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793316147000,
+   "puntos": [
+    "Monto total de la distribución: $375,531,000.00 pesos (reembolso de capital).",
+    "Monto por CBFI: $0.632280700539760, entre 593,930,828 CBFIs en circulación.",
+    "Fecha ex-derecho y registro: 10 de noviembre de 2026.",
+    "Fecha de pago: 11 de noviembre de 2026, en una sola exhibición."
+   ],
+   "resumen": "Fibra Nova (FNOVA 17) anunció una distribución en efectivo por reembolso de capital correspondiente al trimestre de julio a septiembre de 2026, por un monto total de $375,531,000.00 pesos. El pago se realizará el 11 de noviembre de 2026 y equivale a $0.632280700539760 por CBFI entre 593,930,828 CBFIs en circulación.",
+   "titulo": "FNOVA 17 anuncia el monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de JULIO a SEPTIEMBRE de 2026.",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106215_1793316147437.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-10-29T16:54",
+   "id": 250246,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793314451000,
+   "puntos": [
+    "Monto total de la distribución: $375,531,000 MXN.",
+    "Importe por CBFI: $0.63228070053976 MXN.",
+    "CBFIs en circulación considerados: 593,930,828.",
+    "Fecha ex-derecho y fecha de registro: 10/11/2026; fecha de pago: 11/11/2026."
+   ],
+   "resumen": "Fibra Nova (FNOVA) anunció una distribución en efectivo de la serie 17 correspondiente al tercer trimestre de 2026, con recursos provenientes de reembolso de capital. El pago será el 11 de noviembre de 2026 y el ex derecho y registro se aplicarán el 10 de noviembre de 2026.",
+   "titulo": "Distribución en efectivo serie 17 11/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_106205_1793314450888.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-30T18:47",
+   "id": 248736,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790815641000,
+   "puntos": [
+    "Programa multivalor aprobado: CBFIs Adicionales hasta por $20,000,000,000.00 y Cebures hasta por $15,000,000,000.00.",
+    "Se autorizó un cross currency swap de cobertura hasta por el monto correspondiente a la primera emisión de Cebures al amparo del programa.",
+    "Presupuesto anual 2027 aprobado por $84,382,071.00, un incremento de 9.56% respecto de 2026; el rubro de Honorarios sube 31.20%.",
+    "Asistieron 560,916,815 CBFIs de 593,930,828 en circulación, equivalentes al 94.44% del total."
+   ],
+   "resumen": "La asamblea ordinaria de tenedores de CBFIs FNOVA 17 aprobó un nuevo programa multivalor para emitir CBFIs Adicionales y Cebures, así como un contrato de cobertura y el presupuesto anual 2027 del administrador. La asamblea se celebró el 23 de septiembre de 2026 con el 94.44% de los CBFIs en circulación representados.",
+   "titulo": "Acta de asamblea Tenedores de títulos Serie 17 23/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/MNXCB/FNOVA17_Acta_-AT-2026-09-23_Autoridades_1790815629794.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-24T14:17",
+   "id": 248464,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790281020000,
+   "puntos": [
+    "Asamblea celebrada el 23/09/2026 a las 11:00 con 94.44% de asistencia, publicada el 24/09/2026.",
+    "Se aprueba un programa multivalor de CBFIs Adicionales y Cebures para ofertas públicas y/o privadas, con inscripción preventiva en el RNV y actualización ante la CNBV.",
+    "Se autoriza al Fiduciario celebrar un cross currency swap de cobertura hasta por el monto de la primera emisión de Cebures al amparo del programa.",
+    "Se aprueba el Presupuesto Anual 2027 y se designan delegados especiales para dar cumplimiento a los acuerdos."
+   ],
+   "resumen": "La asamblea de tenedores de títulos Serie 17 de Fibra Nova, con 94.44% de asistencia, aprobó la estructuración de un programa multivalor para emitir CBFIs Adicionales y Cebures, así como su inscripción en el RNV. También se autorizó un contrato de cobertura (cross currency swap) para la primera emisión de Cebures y el Presupuesto Anual 2027.",
+   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 17 23/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_104413_1790281020494.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-07T18:24",
+   "id": 247900,
+   "importante": true,
+   "ingles": false,
+   "ms": 1788827062000,
+   "puntos": [
+    "Asamblea de tenedores de títulos Serie 17 el 23/09/2026 a las 11:00 horas.",
+    "Se propone aprobar un programa multivalor para emitir CBFIs adicionales y certificados bursátiles fiduciarios de largo plazo (Cebures).",
+    "Se propone aprobar un contrato de cobertura con un cross currency swap hasta por el monto de la primera emisión de Cebures al amparo del programa.",
+    "Se someterá a aprobación el Presupuesto Anual para el ejercicio 2027 presentado por el Administrador."
+   ],
+   "resumen": "Fibra Nova convoca a asamblea de tenedores de títulos Serie 17 para el 23 de septiembre de 2026, con el fin de discutir y aprobar un programa multivalor de emisión de CBFIs adicionales y Cebures, un contrato de cobertura y el presupuesto anual 2027.",
+   "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 17 23/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/CASAMBLEAFC/FACTIN/Convocatoria_de_asamblea_FIBRAs_y_CKDs_103836_1788827062552.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-29T13:31",
+   "id": 246227,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785353515000,
+   "puntos": [
+    "Meta: reducir 10% las emisiones de GEI de alcance 1, 2 y 3 para 2030, con 2025 como año base; aplica a toda la entidad y fue validada por un tercero.",
+    "Identifica 9 riesgos y oportunidades climáticas: calor extremo, estrés hídrico, movimiento del suelo, inundaciones fluviales, congelamiento-descongelamiento, costo de energéticos, presión de mercado, inversión en tecnologías verdes y apoyo ",
+    "El 100% de los activos se reporta como vulnerable o alineado a riesgos climáticos en varios casos (calor extremo, estrés hídrico, costo de energéticos); 20% en movimiento del suelo e inundaciones y 0% en congelamiento.",
+    "Gobernanza: Comité ASG formalizado el 7 de marzo de 2024, integrado por 6 consejeros independientes, con al menos 4 sesiones al año; Grupo Bafar mantiene 77% de la participación y el público inversionista 23%."
+   ],
+   "resumen": "Fibra Nova publicó su Informe de Sostenibilidad y Clima 2025 bajo los lineamientos IFRS S1-S2, en el que identifica riesgos y oportunidades climáticas y fija su primera meta de reducción de emisiones. El documento detalla también la estructura de gobernanza ASG del fideicomiso, encabezada por el Comité Técnico y apoyada por los comités de Auditoría, Prácticas Societarias y ASG.",
+   "titulo": "Informe de sostenibilidad 2025",
+   "url": "https://www.biva.mx/storage/information-send/SOSTENIBILIDADXBRLFIDE/FACTIN/ReporteSostenibilidad_2025_FNOVA_2870_1785353515096.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-21T16:48",
+   "id": 245802,
+   "importante": true,
+   "ingles": false,
+   "ms": 1784674122000,
+   "puntos": [
+    "Monto total de la distribución: $369,530,000.00 pesos (reembolso de capital, trimestre abril-junio 2026)",
+    "Monto por CBFI: $0.6222281114591810, entre 593,881,879 CBFIs en circulación",
+    "Fecha de pago: 30 de julio de 2026, en una sola exhibición",
+    "Fecha ex-derecho y de registro: 29 de julio de 2026"
+   ],
+   "resumen": "Fibra Nova (FNOVA 17) anunció el pago de una distribución en efectivo por reembolso de capital del trimestre abril-junio 2026 por un monto total de $369,530,000.00 pesos, equivalente a $0.6222281114591810 por CBFI. El pago se hará en una sola exhibición el 30 de julio de 2026, con ex-derecho y registro el 29 de julio de 2026.",
+   "titulo": "FNOVA 17 anuncia monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de ABRIL a JUNIO de 2026",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_101734_1784674122548.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-07-21T16:27",
+   "id": 245800,
+   "importante": true,
+   "ingles": false,
+   "ms": 1784672875000,
+   "puntos": [
+    "Monto total de la distribución: $369,530,000.00 MXN.",
+    "Importe por CBFI: $0.622228111459181.",
+    "Fecha de pago: 30 de julio de 2026; fecha ex-derecho y registro: 29 de julio de 2026.",
+    "CBFIs en circulación considerados: 593,881,879; recurso: reembolso de capital."
+   ],
+   "resumen": "Fibra Nova (FNOVA, serie 17) anunció una distribución en efectivo por reembolso de capital correspondiente al trimestre abril-junio de 2026, por un monto total de $369,530,000.00 MXN. El pago se realizará el 30 de julio de 2026 y equivale a $0.622228111459181 por CBFI.",
+   "titulo": "Distribución en efectivo serie 17 30/07/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_101732_1784672879988.pdf"
+  }
+ ],
+ "bolsa": "BIVA",
+ "capitalizacion": 25867853911,
+ "cbfis": 593980572,
+ "clave": "FNOVA",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 249906,
+  "fecha": "2026-10-26T18:43",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_FNOVA_1793061838651.pdf"
+ },
+ "nombre": "Fibra Nova",
+ "precio": {
+  "fecha": "2026-12-15T13:40",
+  "moneda": "MXN",
+  "simbolo": "FNOVA17.MX",
+  "valor": 43.55
+ },
+ "rendimiento": null,
+ "serie": "17",
+ "sitio": "http://fibra-nova.com/es/",
+ "tipo": "Inmobiliaria"
+}

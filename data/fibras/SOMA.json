@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BIVA",
+ "capitalizacion": 44076630478,
+ "cbfis": 949927381,
+ "clave": "SOMA",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 250351,
+  "fecha": "2026-10-30T15:26",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_SOMA_1793395622795.pdf"
+ },
+ "nombre": "Fibra Soma",
+ "precio": {
+  "fecha": "2026-12-15T09:59",
+  "moneda": "MXN",
+  "simbolo": "SOMA21.MX",
+  "valor": 46.4
+ },
+ "rendimiento": null,
+ "serie": "21",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Inmobiliaria"
+}

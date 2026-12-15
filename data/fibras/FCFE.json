@@ -1,0 +1,97 @@
+{
+ "avisos": [
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-11-20T18:06",
+   "id": 205801,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795219572655,
+   "puntos": [
+    "Opciones de sobreasignación en México (Hot Issue y Greenshoe): 197,803,296 CBFEs adicionales por $4,252,770,864.00.",
+    "Opciones de sobreasignación internacional: 25,703,272 CBFEs adicionales por $552,620,348.00.",
+    "Precio de colocación: $21.50 por CBFE.",
+    "Ejercicio conjunto total: 223,506,568 CBFEs adicionales por $4,805,391,212.00, con liquidación el 20 de noviembre de 2026."
+   ],
+   "resumen": "CFE Fibra E informó que los intermediarios colocadores ejercieron en su totalidad las opciones de sobreasignación de su oferta global de CBFEs Serie A realizada el 18 de noviembre de 2026. La liquidación se realizó el 20 de noviembre de 2026 y el ejercicio conjunto sumó 223,506,568 CBFEs adicionales por un monto agregado de $4,805,391,212.00.",
+   "titulo": "CFE FIBRA E ANUNCIA EL EJERCICIO TOTAL DE LAS OPCIONES DE SOBREASIGNACIÓN DE SU OFERTA GLOBAL DE CBFEs",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122062_FCFE_2026_122062-261120-ea4cf606_1795219572655.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": false,
+   "fecha": "2026-11-19T17:26",
+   "id": 205787,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795130811836,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Aviso con fines informativos - Oferta subsecuente",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122018_FCFE_2026_122018-261119-09770986_1795130811836.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-11-18T19:48",
+   "id": 205780,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795052935902,
+   "puntos": [
+    "Se colocaron 675,034,990 CBFEs por un monto total de $776 millones de dólares, incluyendo la opción de sobreasignación del 15% y la opción de colocación adicional del 30% sobre el monto original.",
+    "La oferta se integró por un componente público en México y uno internacional bajo la Regla 144A/Regulación S, con una demanda de 3.2 veces el monto ofertado.",
+    "Los recursos se canalizarán a proyectos de la RNT contemplados en el Plan de Fortalecimiento y Expansión del Sistema Eléctrico Nacional 2025-2030.",
+    "Coordinadores Globales: BoFA Securities, Citi y Santander; Agentes Colocadores Conjuntos en México: Actinver y BBVA; en la oferta internacional: BNP Paribas y Goldman Sachs."
+   ],
+   "resumen": "CFE Fibra E concluyó el 18 de noviembre de 2026 la colocación de su oferta pública subsecuente de CBFEs en México y el extranjero, con una demanda de 3.2 veces el monto ofertado y la participación de la Corporación Financiera Internacional (IFC) como inversionista ancla. Los recursos se destinarán a adquirir derechos fideicomisarios adicionales en el Fideicomiso Promovido y a incrementar su participación económica en los flujos de efectivo de la Red Nacional de Transmisión (RNT).",
+   "titulo": "CFE Fibra E informa sobre la colocación de su oferta pública subsecuente en México y en el extranjero",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122002_FCFE_2026_122002-261118-cad7710f_1795052935902.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-12T22:00",
+   "id": 205746,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794542425063,
+   "puntos": [
+    "Monto de la distribución anticipada equivalente a la MQD: MXN 490.6 millones.",
+    "Pago esperado de la distribución anticipada: 19 de noviembre de 2026.",
+    "Distribución ordinaria por flujos de la segunda mitad de noviembre: programada para el 31 de diciembre de 2026.",
+    "La medida se vincula con la posible oferta subsecuente anunciada el 9 de noviembre de 2026."
+   ],
+   "resumen": "CFE Fibra E anunció una distribución anticipada a tenedores de CBFEs Serie A por un monto equivalente a la Distribución Mínima Trimestral (MQD), en relación con la posible oferta subsecuente anunciada el 9 de noviembre. El pago se espera para el 19 de noviembre de 2026 y la distribución ordinaria por la segunda mitad de noviembre está programada para el 31 de diciembre de 2026.",
+   "titulo": "Advance Distribution to Holders",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121958_FCFE_2026_121958-261112-aca06106_1794542425063.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 48760738026,
+ "cbfis": 2037640536,
+ "clave": "FCFE",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205760,
+  "fecha": "2026-11-17T15:48",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_3_121983-261117-ffc881dc_1794952135157.pdf"
+ },
+ "nombre": "CFE Fibra E",
+ "precio": {
+  "fecha": "2026-12-15T14:59",
+  "moneda": "MXN",
+  "simbolo": "FCFE18.MX",
+  "valor": 23.93
+ },
+ "rendimiento": null,
+ "serie": "18",
+ "sitio": "http://www.cfecapital.com.mx/",
+ "tipo": "Fibra E (energía)"
+}

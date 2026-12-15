@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": 88055986148,
+ "cbfis": 3386768698,
+ "clave": "FSITES",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205448,
+  "fecha": "2026-10-26T17:00",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_3_121485-261026-00f7254d_1793055619555.pdf"
+ },
+ "nombre": "Fibra Sites",
+ "precio": {
+  "fecha": "2026-08-20T10:09",
+  "moneda": "MXN",
+  "simbolo": "FSITES20.MX",
+  "valor": 26.0
+ },
+ "rendimiento": null,
+ "serie": "20",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Inmobiliaria"
+}

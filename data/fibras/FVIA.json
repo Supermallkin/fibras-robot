@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": 27012529380,
+ "cbfis": 1350626469,
+ "clave": "FVIA",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205604,
+  "fecha": "2026-10-29T16:26",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_3_121725-261029-8169a38a_1793312774496.pdf"
+ },
+ "nombre": "Fibra Vía",
+ "precio": {
+  "fecha": "2026-12-11T14:46",
+  "moneda": "MXN",
+  "simbolo": "FVIA16.MX",
+  "valor": 20.0
+ },
+ "rendimiento": null,
+ "serie": "16",
+ "sitio": "https://www.invexfiduciario.com/",
+ "tipo": "Fibra E (infraestructura)"
+}

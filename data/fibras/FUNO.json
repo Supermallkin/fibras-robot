@@ -1,0 +1,156 @@
+{
+ "avisos": [
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-10-26T07:17",
+   "id": 205422,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793020640258,
+   "puntos": [
+    "Se intercambiaron US$1.1 mil millones de Notas Existentes, equivalentes a ~76% del monto de bonos elegibles; el precio se fijó el 15 de octubre de 2026.",
+    "Notas 2036: US$572.7 millones, sobretasa UST10+170 pb y cupón de 6.793%.",
+    "Notas 2056: US$544.4 millones, sobretasa UST30+230 pb y cupón de 7.731%.",
+    "Con cifras proforma al 2T26, el plazo promedio de los bonos en dólares pasa de 12 a 15 años y el de la deuda total de 8 a 10 años; calificaciones Baa3 por Moody’s y BBB- por Fitch."
+   ],
+   "resumen": "El aviso de Fibra Uno incluye un documento de Fibra NEXT sobre la conclusión del intercambio de US$1.1 mil millones de notas senior existentes por dos nuevas series de Notas Senior Vinculadas a la Sustentabilidad con vencimiento en 2036 y 2056. La transacción no implicó recursos nuevos ni aumento de endeudamiento; extiende plazos y reduce la deuda total en aproximadamente US$20 millones.",
+   "titulo": "INTERCAMBIO DE BONOS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121446_FUNO_2026_121446-261026-6203d80c_1793020640258.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-09-17T08:35",
+   "id": 205072,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789655740777,
+   "puntos": [
+    "Monto de la reapertura: Ps. $1,500 millones, con tasa fija de MBONO + 170 pbs y vencimiento en julio de 2036.",
+    "La operación se llevó a cabo el 15 de septiembre de 2026 en el mercado nacional y los recursos se usarán para el pago de pasivos.",
+    "Calificación de AAA(mex) por parte de Fitch y HR AAA por HR Ratings.",
+    "La serie del bono quirografario reabierto es FUNO 26-2V y cuenta con etiqueta verde."
+   ],
+   "resumen": "Fibra Uno anunció la exitosa reapertura de su bono local con etiqueta verde FUNO 26-2V por Ps. $1,500 millones, colocada el 15 de septiembre de 2026. Los recursos se destinarán al pago de pasivos y la emisión cuenta con las calificaciones más altas de Fitch y HR Ratings.",
+   "titulo": "REAPERTURA BONO LOCAL",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120782_FUNO_2026_120782-260917-ab28d865_1789655740777.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-09-09T14:50",
+   "id": 205036,
+   "importante": false,
+   "ingles": false,
+   "ms": 1788987005592,
+   "puntos": [
+    "Clave de pizarra de los CBs: FUNO 26-2V, correspondientes a la primera reapertura de la séptima emisión",
+    "Fecha del canje del macrotítulo: 18 de septiembre de 2026",
+    "Fideicomiso irrevocable número 1401; fiduciario: Banco Actinver, S.A., Institución de Banca Múltiple, Grupo Financiero Actinver",
+    "El macrotítulo actual está depositado ante el S.D. Indeval, Institución para el Depósito de Valores, S.A. de C.V."
+   ],
+   "resumen": "Fibra Uno (FUNO) notificó, a través de Banco Actinver como fiduciario del Fideicomiso 1401, el canje del macrotítulo depositado en Indeval por el que refleja los certificados bursátiles de la Primera Reapertura de la Séptima Emisión, con clave de pizarra FUNO 26-2V. El canje se realizará el 18 de septiembre de 2026.",
+   "titulo": "NOTIFICACION CANJE TITULO 26 2",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120714_FUNO_2026_120714-260909-04934bf6_1788987005592.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-08-27T18:49",
+   "id": 204946,
+   "importante": false,
+   "ingles": false,
+   "ms": 1787878147233,
+   "puntos": [
+    "Amortización anticipada total por Ps. 1,730 millones, Ps. 1,500 millones y 457,878,300 UDIS, correspondientes a los CBFIs FUNO-16U, FUNO 23-2L y FUNO 23-3L (el documento repite FUNO 23-2L en el texto).",
+    "Los recursos provienen de la colocación de los bonos locales FUNO 26-V y FUNO 26-2V efectuada el 7 de agosto de 2026.",
+    "La amortización se realizó el 27 de agosto de 2026.",
+    "Al 30 de junio de 2026, FUNO reportaba un portafolio de 599 propiedades con más de 11.5 millones de m2."
+   ],
+   "resumen": "Fibra Uno informó que, con recursos de la colocación de los bonos locales FUNO 26-V y FUNO 26-2V realizada el 7 de agosto de 2026, el 27 de agosto de 2026 llevó a cabo la amortización anticipada total de los certificados bursátiles fiduciarios FUNO-16U, FUNO 23-2L y FUNO 23-3L. El fideicomiso señaló que esta operación forma parte de su gestión activa de pasivos y del fortalecimiento de su perfil de deuda.",
+   "titulo": "Amortizacion anticipada de bonos",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120559_FUNO_2026_120559-260827-dfbc33b6_1787878147233.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-08-13T15:08",
+   "id": 204871,
+   "importante": false,
+   "ingles": false,
+   "ms": 1786655327595,
+   "puntos": [
+    "Se amortizarían anticipadamente 17,300,000 Certificados Bursátiles Fiduciarios FUNO 23-2L (fideicomiso 1401).",
+    "Fecha propuesta de pago: 27 de agosto de 2026.",
+    "El precio por certificado será el mayor entre el valor nominal y el precio limpio promedio de mercado de los últimos 30 días hábiles previos a 2 días hábiles antes de la fecha de amortización, según PIP y VALMER.",
+    "El precio se incrementaría en 10 puntos base sobre el valor nominal si la Emisora no entrega al Representante Común la Carta de Cumplimiento del Objetivo de Desempeño de Sostenibilidad al menos 3 días hábiles antes de la fecha de pago; los "
+   ],
+   "resumen": "Fibra Uno notificó su intención de amortizar de forma total y anticipada los 17,300,000 Certificados Bursátiles Fiduciarios FUNO 23-2L, emitidos el 10 de marzo de 2023. La amortización se realizaría el 27 de agosto de 2026 al Precio de Amortización Anticipada más intereses devengados y no pagados.",
+   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 23-2L",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120363_FUNO_2026_120363-260813-ecf77da5_1786655327595.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-08-13T15:08",
+   "id": 204870,
+   "importante": false,
+   "ingles": false,
+   "ms": 1786655323417,
+   "puntos": [
+    "Se pretende amortizar anticipadamente la totalidad de 15,000,000 de Certificados Bursátiles Fiduciarios FUNO 23-3L.",
+    "La Fecha de Pago propuesta es el 27 de agosto de 2026.",
+    "El precio por certificado será el mayor entre el valor nominal y el precio limpio calculado con el promedio aritmético del precio de mercado de los últimos 30 Días Hábiles previos a 2 Días Hábiles antes de la fecha de amortización, más inte",
+    "El precio se incrementará en 10 puntos base sobre el valor nominal si la Emisora no entrega la Carta de Cumplimiento del Objetivo de Desempeño de Sostenibilidad a más tardar 3 Días Hábiles antes de la Fecha de Pago."
+   ],
+   "resumen": "Fibra Uno notificó la amortización anticipada total de los Certificados Bursátiles Fiduciarios FUNO 23-3L, con fecha de pago propuesta para el 27 de agosto de 2026. La amortización sería por 15,000,000 de certificados y al Precio de Amortización Anticipada más intereses devengados no pagados.",
+   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 23-3L",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120364_FUNO_2026_120364-260813-4aec080b_1786655323417.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-08-13T15:03",
+   "id": 204869,
+   "importante": false,
+   "ingles": false,
+   "ms": 1786655019058,
+   "puntos": [
+    "Se amortizarán anticipadamente 4,578,783 Certificados Bursátiles Fiduciarios FUNO 16U, emitidos el 14 de abril de 2016 por el fideicomiso 1401.",
+    "La fecha prevista para la amortización total anticipada (Fecha de Pago) es el 27 de agosto de 2026.",
+    "El pago será al valor nominal de los certificados más los intereses ordinarios por el total del Monto de Intereses del Periodo de Intereses en que se efectúe la amortización.",
+    "Los importes calculados por el Representante Común se darán a conocer con al menos 2 días hábiles de anticipación y se liquidarán por conducto de Indeval."
+   ],
+   "resumen": "Fibra Uno notificó la amortización anticipada total de los Certificados Bursátiles Fiduciarios FUNO 16U, con clave de pizarra FUNO 16U, que se pretende realizar el 27 de agosto de 2026. El pago se hará al valor nominal de los certificados más los intereses ordinarios correspondientes al periodo de intereses en que ocurra la amortización.",
+   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 16U",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120362_FUNO_2026_120362-260813-f2cbfb52_1786655019058.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 137161173802,
+ "cbfis": 3838823784,
+ "clave": "FUNO",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205532,
+  "fecha": "2026-10-28T15:06",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FUNO_2026_3_121617-261028-61c98deb_1793221589489.pdf"
+ },
+ "nombre": "Fibra Uno",
+ "precio": {
+  "fecha": "2026-12-15T14:59",
+  "moneda": "MXN",
+  "simbolo": "FUNO11.MX",
+  "valor": 35.73
+ },
+ "rendimiento": null,
+ "serie": "11",
+ "sitio": "http://funo.mx/",
+ "tipo": "Inmobiliaria"
+}

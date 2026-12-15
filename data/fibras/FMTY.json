@@ -1,0 +1,174 @@
+{
+ "avisos": [
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-12-08T18:05",
+   "id": 205900,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796774716503,
+   "puntos": [
+    "Contrato de formador de mercado con BTG Pactual extendido hasta el 9 de diciembre de 2027",
+    "Objetivo: mejorar bursatilidad y liquidez de los CBFIs para facilitar inversiones",
+    "Aviso publicado el 8 de diciembre de 2026 por Banco Invex como fiduciario del fideicomiso F/2157",
+    "CBFIs con clave de pizarra FMTY 14; Fibra Mty es administrada internamente por Administrador Fibra Mty, S.C."
+   ],
+   "resumen": "Fibra Mty informó que extendió su contrato de formación de mercado con BTG Pactual Casa de Bolsa, S.A. de C.V., el cual estará vigente hasta el 9 de diciembre de 2027. La medida busca mejorar la bursatilidad y liquidez de sus CBFIs (clave FMTY 14).",
+   "titulo": "FIBRA MTY ANUNCIA EXTENSIÓN DEL CONTRATO DE FORMADOR DE MERCADO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122247_FMTY_2026_122247-261208-51b912ac_1796774716503.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-12-07T15:01",
+   "id": 205879,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796677299181,
+   "puntos": [
+    "Saldo principal a amortizar: USD$215,000,000.00 de los CEBURES \"FMTY 20D\".",
+    "Fecha de amortización: 15 de diciembre de 2026, a valor nominal más intereses ordinarios devengados.",
+    "La Emisión se colocó el 3 de noviembre de 2020 y tuvo una primera reapertura el 15 de julio de 2021.",
+    "El pago se realizará a través de las oficinas del Indeval en Paseo de la Reforma No. 255, piso 3, Ciudad de México, mediante su sistema electrónico de transferencia."
+   ],
+   "resumen": "Fibra Mty informó que tiene la intención de realizar la amortización anticipada total voluntaria de sus certificados bursátiles fiduciarios de largo plazo con clave de pizarra \"FMTY 20D\", cuyo saldo principal es de 215 millones de dólares, el próximo 15 de diciembre de 2026. La amortización se hará a valor nominal más los intereses ordinarios devengados a esa fecha, conforme a lo previsto en el Título de la Emisión.",
+   "titulo": "FIBRA MTY ANUNCIA LA AMORTIZACIÓN ANTICIPADA TOTAL VOLUNTARIA DE SUS CEBURES CON CLAVE DE PIZARRA \"FMTY 20D\" POR UN MONTO DE 215 MILLONES DE DÓLARES",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122221_FMTY_2026_122221-261207-626ed829_1796677299181.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-11-27T15:26",
+   "id": 205829,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795814779052,
+   "puntos": [
+    "Precio de venta de los siete inmuebles: 911.4 millones de pesos más el IVA correspondiente a las construcciones.",
+    "Se vendieron dos inmuebles de oficinas en Monterrey, Nuevo León, y cinco propiedades comerciales en el estado de Chihuahua.",
+    "Los recursos podrán destinarse a inversión en propiedades industriales y/o a la recompra de CBFIs, sin exceder el monto autorizado por la Asamblea de Tenedores del 28 de abril de 2026.",
+    "La venta da seguimiento a los eventos relevantes publicados el 20 de agosto de 2025 y el 23 de diciembre de 2025."
+   ],
+   "resumen": "Fibra Mty concluyó la venta de dos inmuebles de oficinas en Monterrey y un portafolio comercial de cinco propiedades en Chihuahua, por un precio total de 911.4 millones de pesos más IVA. La operación está en línea con el valor razonable de mercado al 3T26 y forma parte de las acciones para optimizar el portafolio.",
+   "titulo": "FIBRA MTY CONCLUYE EXITOSAMENTE LA VENTA DE DOS INMUEBLES DE OFICINAS Y UN PORTAFOLIO COMERCIAL POR APROXIMADAMENTE 910 MILLONES DE PESOS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122153_FMTY_2026_122153-261127-47c53ef0_1795814779052.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-11-18T17:53",
+   "id": 205776,
+   "importante": false,
+   "ingles": false,
+   "ms": 1795046011471,
+   "puntos": [
+    "Crédito sindicado liderado por Banorte: el monto comprometido sube de US$215 a US$575 millones, con tasa SOFR 1 mes + 145 puntos base (10 pb menos que la sobretasa original de 155 pb) y plazo de 5 años con opción de extenderse hasta dos vec",
+    "Nuevo crédito bilateral con BBVA por US$250 millones, a SOFR 1 mes + 125 puntos base y plazo de 5 años.",
+    "Disposiciones simultáneas por US$535 millones (US$360 millones de la línea Banorte y US$175 millones de la línea BBVA) para sustituir nocionales de otras líneas; en BBVA la sobretasa aplicable baja 40 puntos base.",
+    "Fibra Mty señala que ambas operaciones cumplen con sus Lineamientos de Apalancamiento aplicables."
+   ],
+   "resumen": "Fibra Mty concretó dos financiamientos quirografarios por un monto principal conjunto de US$825 millones para extender el perfil de vencimientos de su deuda y reducir su costo financiero. Las operaciones implican disposiciones por US$535 millones para sustituir deuda existente en mejores condiciones, lo que busca mayor generación de flujo para los inversionistas.",
+   "titulo": "\"FIBRA MTY ANUNCIA MEJORA EN LAS CONDICIONES DE SU DEUDA MEDIANTE LA CELEBRACIÓN DE DOS CRÉDITOS POR UN MONTO TOTAL DE US$ 825 MILLONES DE DÓLARES\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121997_FMTY_2026_121997-261118-5e24f264_1795046011471.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-11-13T15:26",
+   "id": 205754,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794605216260,
+   "puntos": [
+    "Monto aproximado de la transacción: 22 millones de dólares",
+    "Portafolio industrial ubicado en Santa Catarina, Nuevo León",
+    "Adquisición liquidada mediante recursos de la caja",
+    "Términos y condiciones informados previamente el 19 de octubre de 2026"
+   ],
+   "resumen": "Fibra Mty concluyó exitosamente la adquisición de un portafolio industrial en Santa Catarina, Nuevo León, por un monto aproximado de 22 millones de dólares. La operación fue liquidada con recursos de la caja y se realizó en los términos informados el 19 de octubre de 2026.",
+   "titulo": "FIBRA MTY ANUNCIA QUE HA CONCLUIDO EXITOSAMENTE LA ADQUISICIÓN DE UN PORTAFOLIO INDUSTRIAL EN NUEVO LEÓN, POR UN MONTO APROXIMADO DE 22 MILLONES DE DÓLARES",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121972_FMTY_2026_121972-261113-f902bc28_1794605216260.pdf"
+  },
+  {
+   "categoria": "calificacion",
+   "con_ia": true,
+   "fecha": "2026-11-11T15:18",
+   "id": 205724,
+   "importante": false,
+   "ingles": false,
+   "ms": 1794431929535,
+   "puntos": [
+    "Fitch incrementó la calificación corporativa en escala global de BBB- a BBB, con perspectiva estable.",
+    "La Segunda Oferta Pública de los CBFIs de Fibra Macquarie alcanzó una participación del 98.12%.",
+    "La agencia citó la internalización de la administración como parte del fortalecimiento del perfil crediticio.",
+    "El aviso fue publicado el 11 de noviembre de 2026 a través de Banco Invex como fiduciario del fideicomiso F/2157 (clave FMTY 14)."
+   ],
+   "resumen": "Fitch Ratings subió la calificación crediticia corporativa en escala global de Fibra Mty de BBB- a BBB con perspectiva estable. La mejora se atribuye al fortalecimiento del perfil crediticio tras concluir la segunda oferta pública de CBFIs de Fibra Macquarie, con una participación de 98.12%, y concretar la internalización de su administración.",
+   "titulo": "FITCH INCREMENTA CALIFICACIÓN CREDITICIA CORPORATIVA EN ESCALA GLOBAL DE FIBRA MTY DE BBB- A BBB",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121930_FMTY_2026_121930-261111-a3c135da_1794431929535.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-11-04T14:39",
+   "id": 205683,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793824744183,
+   "puntos": [
+    "Cierre ocurrido el 4 de noviembre de 2026, tras satisfacerse todas las condiciones suspensivas del Contrato de Internalización.",
+    "Surtió efectos la renuncia de MAM como administrador de Fibra Macquarie (FIBRAMQ) y se terminó el contrato de administración previo.",
+    "Administrador Fibra Mty, S.C. fue nombrado nuevo administrador de Fibra Macquarie y se celebró un nuevo contrato de administración en la misma fecha.",
+    "Se firmó un contrato de prestación de servicios de transición e integración con MAM para apoyo durante el período de transición."
+   ],
+   "resumen": "Fibra Mty informó que el 4 de noviembre de 2026 cerró la operación del Contrato de Internalización con Macquarie Asset Management México (MAM) y Macquarie Infrastructure and Real Assets Holdings Pty Limited, al haberse cumplido todas las condiciones suspensivas. Con ello, Fibra Mty asume plenamente la administración de Fibra Macquarie México (BMV: FIBRAMQ) y MAM renunció como administrador de ésta.",
+   "titulo": "FIBRA MTY INFORMA SOBRE EL CIERRE DEL ACUERDO PARA LA INTERNALIZACIÓN DE LA ADMINISTRACIÓN DE FIBRA MACQUARIE",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121869_FMTY_2026_121869-261104-535a3d93_1793824744183.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-11-03T14:10",
+   "id": 205666,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793736619125,
+   "puntos": [
+    "Se recibieron cartas de aceptación por 133,497,285 CBFIs en circulación de Fibra Macquarie que no eran propiedad de Fibra Mty al lanzamiento de la Segunda OPA.",
+    "Fibra Mty incrementó su participación en Fibra Macquarie a 98.12% de la totalidad de sus CBFIs en circulación.",
+    "La Segunda OPA se lanzó hasta por el 100% de los CBFIs de Fibra Macquarie (BMV: FIBRAMQ) no propiedad de Fibra Mty y fue anunciada previamente el 30 de septiembre de 2026.",
+    "El anuncio de la consumación se publicó el 3 de noviembre de 2026; el documento no menciona precio ni monto de la operación."
+   ],
+   "resumen": "Fibra Mty informó que se consumó exitosamente la Segunda OPA de adquisición y suscripción recíproca sobre los CBFIs de Fibra Macquarie México que aún no poseía, tras cumplirse todas las condiciones. Con las cartas de aceptación recibidas, Fibra Mty elevó su participación en Fibra Macquarie a 98.12% de los CBFIs en circulación.",
+   "titulo": "FIBRA MTY ANUNCIA LA CONSUMACIÓN EXITOSA DE LA SEGUNDA OFERTA PÚBLICA DE ADQUISICIÓN POR LOS CBFls DE FIBRA MACQUARIE MÉXICO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121848_FMTY_2026_121848-261103-8999a0e6_1793736619125.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 84708634287,
+ "cbfis": 5084551878,
+ "clave": "FMTY",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205648,
+  "fecha": "2026-10-30T15:04",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_3_121817-261030-d9d85f65_1793394273429.pdf"
+ },
+ "nombre": "Fibra Mty",
+ "precio": {
+  "fecha": "2026-12-15T14:59",
+  "moneda": "MXN",
+  "simbolo": "FMTY14.MX",
+  "valor": 16.66
+ },
+ "rendimiento": null,
+ "serie": "14",
+ "sitio": "http://www.fibramty.com/",
+ "tipo": "Inmobiliaria"
+}

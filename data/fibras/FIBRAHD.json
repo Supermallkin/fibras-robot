@@ -1,0 +1,84 @@
+{
+ "avisos": [
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-12-11T17:02",
+   "id": 205937,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797030178355,
+   "puntos": [
+    "Financiamiento contratado y dispuesto con Banco Santander México, cuyo monto no se detalla en el aviso",
+    "Adquisición del complemento del portafolio de propiedades industriales en Sonora; no se revela el precio ni el número de propiedades",
+    "El aviso fue publicado el 11 de diciembre de 2026",
+    "Fibra Plus es la empresa controladora desde la OPA de octubre de 2021 (70.9% de los CBFIs), aunque Fibra HD sigue cotizando y reportando de forma independiente"
+   ],
+   "resumen": "Fibra HD informó que cerró exitosamente la contratación y disposición de un financiamiento con Banco Santander México y la adquisición del complemento de su portafolio de propiedades industriales en Sonora. La operación forma parte de su estrategia de especialización, crecimiento y consolidación del portafolio industrial, orientada a fortalecer ingresos y dividendos.",
+   "titulo": "FIBRA HD ANUNCIA EL CIERRE DE FINANCIAMIENTO Y LA ADQUISICIÓN DEL COMPLEMENTO DE SU PORTAFOLIO INDUSTRIAL EN SONORA",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122296_FIBRAHD_2026_122296-261211-c6105d99_1797030178355.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-08-24T18:10",
+   "id": 204920,
+   "importante": true,
+   "ingles": false,
+   "ms": 1787616608159,
+   "puntos": [
+    "El Índice de cobertura de servicio de la deuda se incrementó de 1.33x a 2.17x.",
+    "El EBITDA del 2T26 subió a 24,188,000 MXN y el del 2T25 a 100,640,000 MXN; el acumulado 2026 quedó en 105,853,000 MXN y el de 2025 en 209,823,000 MXN.",
+    "La Utilidad operativa estimada se incrementó a 490,550,000 MXN; la amortización estimada de intereses bajó a 190,410,099 MXN y la amortización programada de capital a 99,530,735 MXN.",
+    "En el Estado de Resultados se cambió el nombre del rubro de EBITDA por el de \"Utilidad Operativa\"; el aviso fue publicado el 24/08/2026."
+   ],
+   "resumen": "Fibra HD (FIBRAHD, FHD15) anunció la retransmisión de su reporte del segundo trimestre de 2026 para corregir el Índice de cobertura de servicio de la deuda y el EBITDA de algunos periodos. La emisora señala que la información financiera ya reportada a la BMV no tiene cambios que impacten los valores, más allá de los ajustes descritos.",
+   "titulo": "RETRANSMISIÓN DE INFORMACIÓN DE FIBRA HD",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120516_FIBRAHD_2026_120516-260824-5e59fea8_1787616608159.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-07-21T18:47",
+   "id": 204198,
+   "importante": false,
+   "ingles": false,
+   "ms": 1784681221292,
+   "puntos": [
+    "El Comité Técnico aprobó el nombramiento en su sesión del 20 de julio de 2026 y el aviso se publicó el 21 de julio de 2026.",
+    "Mario del Bosque Martínez tiene más de 20 años de experiencia en los sectores inmobiliario y legal y participó en la adquisición, desarrollo y administración de más de 640 mil metros cuadrados, principalmente en la región centro de México.",
+    "Fue socio del fondo O'Donnell (BMV: ODOCK18) y formó parte de su Comité Técnico y Comité de Inversión, participando en un portafolio logístico de aproximadamente 265 mil metros cuadrados en la Ciudad de México.",
+    "Es licenciado en Derecho por la Universidad Iberoamericana, con maestría (LL.M.) por Northwestern University y estudios en negocios por Kellogg School of Management."
+   ],
+   "resumen": "Fibra HD informó que su Comité Técnico aprobó el nombramiento del Lic. Mario del Bosque Martínez como Director General del Fideicomiso, con base en la recomendación de los Comités de Nominaciones y de Compensaciones. El nombramiento se da en el marco de una nueva etapa de Fibra HD orientada a su especialización como vehículo inmobiliario industrial.",
+   "titulo": "CAMBIOS EN EL EQUIPO DIRECTIVO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119528_FIBRAHD_2026_119528-260721-c6012cbd_1784681221292.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 953052383,
+ "cbfis": 437179992,
+ "clave": "FIBRAHD",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205462,
+  "fecha": "2026-10-27T11:56",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAHD_2026_3_121511-261027-675f3fc5_1793123793683.pdf"
+ },
+ "nombre": "Fibra HD",
+ "precio": {
+  "fecha": "2026-12-15T10:56",
+  "moneda": "MXN",
+  "simbolo": "FIBRAHD15.MX",
+  "valor": 2.18
+ },
+ "rendimiento": null,
+ "serie": "15",
+ "sitio": "https://www.fibrahd.com.mx/",
+ "tipo": "Inmobiliaria"
+}

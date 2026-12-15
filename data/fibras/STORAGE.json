@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BMV",
+ "capitalizacion": 6346830549,
+ "cbfis": 260543126,
+ "clave": "STORAGE",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205406,
+  "fecha": "2026-10-23T10:05",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_STORAGE_2026_3_121416-261023-a335a616_1792771558569.pdf"
+ },
+ "nombre": "Fibra Storage",
+ "precio": {
+  "fecha": "2026-12-11T14:01",
+  "moneda": "MXN",
+  "simbolo": "STORAGE18.MX",
+  "valor": 24.36
+ },
+ "rendimiento": null,
+ "serie": "18",
+ "sitio": "http://www.fibrastorage.com/",
+ "tipo": "Inmobiliaria"
+}

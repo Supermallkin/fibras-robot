@@ -1,0 +1,174 @@
+{
+ "avisos": [
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-12-01T16:56",
+   "id": 251462,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796165760000,
+   "puntos": [
+    "Intereses devengados de FHipo en octubre de 2026: $55,708,866.21.",
+    "Intereses devengados de la cartera bursatilizada: $50,214,702.79.",
+    "Total de intereses devengados en el mes: $105,923,569.00.",
+    "Al 31 de octubre de 2026 había 373,350,259 CBFIs en circulación."
+   ],
+   "resumen": "FHipo informó que los intereses devengados de su portafolio durante octubre de 2026 sumaron $105,923,569.00. El reporte precisa que estos montos no equivalen necesariamente a lo que se distribuirá a los tenedores y se publica para fines fiscales de inversionistas personas morales.",
+   "titulo": "COMUNICADO SOBRE LOS INTERESES DEVENGADOS DEL FIDEICOMISO HIPOTECARIO (FHIPO) DEL MES DE OCTUBRE 2026",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_107436_1796165760932.pdf"
+  },
+  {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "fecha": "2026-11-18T18:54",
+   "id": 250975,
+   "importante": false,
+   "ingles": false,
+   "ms": 1795049669000,
+   "puntos": [
+    "Movimientos inusitados en la operación de los CBFIs FHIPO 14 el 18 de noviembre de 2026",
+    "Podrían relacionarse con la adquisición de 40,708,000 CBFIs por CH Asset Management, S.A.P.I. de C.V., subsidiaria de FHIPO",
+    "La operación se da conforme a las políticas de adquisición de CBFIs FHIPO 14 y al programa de adquisiciones aprobados por los órganos de gobierno de FHIPO",
+    "FHIPO indica que no tiene conocimiento de participación de miembros de su comité técnico o directivos relevantes; difundirá información complementaria a más tardar el día hábil siguiente"
+   ],
+   "resumen": "FHIPO informó que los movimientos inusitados en la operación de los CBFIs FHIPO 14 del 18 de noviembre de 2026 podrían estar relacionados con la adquisición de 40,708,000 CBFIs por parte de CH Asset Management, S.A.P.I. de C.V., subsidiaria de FHIPO, conforme a sus políticas y programa de adquisiciones aprobados. La fiduciaria, Banco Invex, señaló que no tiene conocimiento de que hayan participado miembros del comité técnico o directivos relevantes en dichos movimientos.",
+   "titulo": "MOVIMIENTOS INUSITADOS EN LA VARIACIÓN DEL VOLUMEN CONSOLIDADO DE OPERACIÓN DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS (\"CBFIS\") FHIPO 14",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106941_1795049670039.pdf"
+  },
+  {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "fecha": "2026-11-13T18:23",
+   "id": 250884,
+   "importante": false,
+   "ingles": false,
+   "ms": 1794615819000,
+   "puntos": [
+    "Aclaración sobre movimientos inusitados en los CBFIs FHIPO 14 (Serie 14, Fideicomiso 2061) el 13 de noviembre de 2026.",
+    "FHIPO desconoce las causas del movimiento y las atribuye a condiciones propias del mercado.",
+    "No se identificó participación de miembros del Comité Técnico o directivos relevantes, ni operaciones del fondo de recompra.",
+    "La aclaración se realizó a solicitud de BIVA con fundamento en el artículo 106 de la Ley del Mercado de Valores; el fiduciario es Banco Invex y el asesor, CH Asset Management."
+   ],
+   "resumen": "FHIPO informó que los movimientos inusitados en la operación de los CBFIs FHIPO 14 del 13 de noviembre de 2026 no tienen causa conocida por parte del fideicomiso y corresponden a condiciones propias del mercado. Aclaró que no hubo participación de miembros de su Comité Técnico o directivos relevantes ni operaciones del fondo de recompra.",
+   "titulo": "MOVIMIENTOS INUSITADOS EN LA VARIACIÓN DEL VOLUMEN CONSOLIDADO DE OPERACIÓN DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS (\"CBFIS\") FHIPO 14",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106850_1794615820240.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T17:49",
+   "id": 250740,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794354599000,
+   "puntos": [
+    "Monto total de la distribución 3T26: $133,000,000.00 pesos.",
+    "Distribución de intereses: $35,508,202.77 pesos, equivalente a 0.0951069455934139 pesos por CBFI.",
+    "Reembolso de capital: $97,491,797.23 pesos, equivalente a 0.2611269039724973 pesos por CBFI.",
+    "Monto total por CBFI: 0.3562338495659112 pesos; fecha ex-derecho: 18 de noviembre de 2026; fecha de pago: 19 de noviembre de 2026."
+   ],
+   "resumen": "FHipo anunció que el 19 de noviembre de 2026 realizará la distribución correspondiente al tercer trimestre de 2026 por un total de $133,000,000 pesos. Los certificados comenzarán a operar ex-derecho el 18 de noviembre de 2026.",
+   "titulo": "COMUNICADO SOBRE LA DISTRIBUCIÓN DEL FIDEICOMISO HIPOTECARIO (FHIPO)",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106702_1794354599879.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T17:23",
+   "id": 250733,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794352996000,
+   "puntos": [
+    "Monto total a distribuir: MXN $35,508,202.77.",
+    "Monto por título: MXN $0.095106945593413.",
+    "Títulos de pago: 373,350,259.",
+    "Fecha de pago: 19/11/2026; fecha ex-derecho y de registro: 18/11/2026."
+   ],
+   "resumen": "FHipo anunció una distribución en efectivo de la serie 14 correspondiente a la utilidad neta a distribuir del tercer trimestre de 2026. El pago se realizará el 19 de noviembre de 2026 y la fecha ex-derecho y de registro es el 18 de noviembre de 2026.",
+   "titulo": "Distribución en efectivo serie 14 19/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/BINVEX/Distribucion_en_efectivo_-_FIBRAs_106696_1794352996037.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T17:23",
+   "id": 250734,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794352996000,
+   "puntos": [
+    "Monto total a distribuir: MXN $97,491,797.23.",
+    "Monto por título: MXN $0.2611269039724973.",
+    "Títulos considerados: 373,350,259.",
+    "Fecha de pago: 19/11/2026; fecha ex-derecho y registro: 18/11/2026."
+   ],
+   "resumen": "FHIPO anunció una distribución por reembolso de capital de la serie 14 correspondiente al tercer trimestre de 2026. El pago se realizará el 19 de noviembre de 2026 y la fecha ex-derecho y de registro es el 18 de noviembre de 2026.",
+   "titulo": "Reembolso serie 14 19/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_106695_1794352996027.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-11-10T12:04",
+   "id": 250714,
+   "importante": false,
+   "ingles": false,
+   "ms": 1794333897000,
+   "puntos": [
+    "Serie: 00125; tipo de valor: certificados bursátiles de corto plazo para ICS.",
+    "Tipo de pago: Final; fecha de amortización: 12/11/2026.",
+    "Número de títulos a amortizar: 1,000,000; monto de amortización: $100,000,000.00.",
+    "Amortización anticipada: No; fecha de publicación: 10/11/2026."
+   ],
+   "resumen": "Banco Invex, S.A., Institución de Banca Múltiple, Invex Grupo Financiero, informó la amortización final de la serie 00125 de certificados bursátiles de corto plazo para ICS, identificada con la clave de cotización FHIPO. La amortización será por 1,000,000 títulos y un monto de $100,000,000.00, con fecha de amortización 12/11/2026.",
+   "titulo": "Amortización serie 00125",
+   "url": "https://www.biva.mx/storage/information-send/AMORTIZACION/BMULTI/Amortizaciones_106676_1794333897330.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-11-10T12:03",
+   "id": 250713,
+   "importante": false,
+   "ingles": false,
+   "ms": 1794333811000,
+   "puntos": [
+    "Serie 00125, tipo de valor 93 - Certificados Bursátiles de Corto Plazo para ICS, cupón número 13",
+    "Periodo de intereses de 28 días: del 15/10/2026 al 12/11/2026",
+    "Tasa de interés de 7.3800% y fecha de pago de intereses el 12/11/2026",
+    "Importe de intereses de $574,000.00"
+   ],
+   "resumen": "Banco Invex, S.A. (Invex Grupo Financiero) publicó un aviso a tenedores sobre el pago de intereses del certificado bursátil de corto plazo serie 00125, con clave de cotización FHIPO. El pago de intereses corresponde al cupón 13 y se realizará el 12 de noviembre de 2026 por un importe de $574,000.00.",
+   "titulo": "Aviso a tenedores serie 00125",
+   "url": "https://www.biva.mx/storage/information-send/ATENEDORES/BMULTI/Aviso_a_tenedores_106675_1794333811240.pdf"
+  }
+ ],
+ "bolsa": "BIVA",
+ "capitalizacion": 5353842714,
+ "cbfis": 373350259,
+ "clave": "FHIPO",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 250239,
+  "fecha": "2026-10-29T16:36",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFTRIM/BINVEX/ReporteTrimestral_3T_2026_FHIPO_2061_1793313400683.pdf"
+ },
+ "nombre": "FHipo",
+ "precio": {
+  "fecha": "2026-12-15T13:37",
+  "moneda": "MXN",
+  "simbolo": "FHIPO14.MX",
+  "valor": 14.34
+ },
+ "rendimiento": null,
+ "serie": "14",
+ "sitio": "http://www.fhipo.com/",
+ "tipo": "Hipotecaria"
+}

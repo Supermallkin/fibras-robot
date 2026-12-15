@@ -1,0 +1,466 @@
+{
+ "actualizado": "2026-12-15T17:56",
+ "categorias": {
+  "adquisicion": "Compra o venta",
+  "anual": "Informe anual",
+  "asamblea": "Asamblea",
+  "calificacion": "Calificación",
+  "deuda": "Deuda",
+  "directivos": "Directivos",
+  "distribucion": "Distribución",
+  "inusitados": "Movimientos inusitados",
+  "oferta": "Oferta / emisión",
+  "otro": "Aviso",
+  "recompra": "Recompra",
+  "trimestral": "Resultados"
+ },
+ "con_ia": true,
+ "errores": [
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta",
+  "IA sin respuesta"
+ ],
+ "fibras": [
+  {
+   "bolsa": "BMV",
+   "clave": "FCFE",
+   "nombre": "CFE Fibra E",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 23.93,
+   "rendimiento": null,
+   "tipo": "Fibra E (energía)",
+   "ultimo": {
+    "categoria": "oferta",
+    "fecha": "2026-11-20T18:06",
+    "titulo": "CFE FIBRA E ANUNCIA EL EJERCICIO TOTAL DE LAS OPCIONES DE SOBREASIGNACIÓN DE SU OFERTA GLOBAL DE CBFEs"
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FHIPO",
+   "nombre": "FHipo",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 14.34,
+   "rendimiento": null,
+   "tipo": "Hipotecaria",
+   "ultimo": {
+    "categoria": "otro",
+    "fecha": "2026-12-01T16:56",
+    "titulo": "COMUNICADO SOBRE LOS INTERESES DEVENGADOS DEL FIDEICOMISO HIPOTECARIO (FHIPO) DEL MES DE OCTUBRE 2026"
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FMX",
+   "nombre": "FIBRAeMX",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 32.91,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "otro",
+    "fecha": "2026-12-11T13:29",
+    "titulo": "PRESENTACIÓN DE SOLICITUD DE MODIFICACIÓN Y PRÓRROGA DE LA CONCESIÓN DE LAS CARRETERAS SAN LUIS POTOSÍ-RIOVERDE Y SAN LUIS POTOSÍ-VILLA DE ARRIAGA"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "DANHOS",
+   "nombre": "Fibra Danhos",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 28.55,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "distribucion",
+    "fecha": "2026-10-23T12:31",
+    "titulo": "DECLARACIÓN DISTRIBUCIÓN 3T26"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIDEAL",
+   "nombre": "Fibra E IDEAL",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 68.85,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "inusitados",
+    "fecha": "2026-08-28T15:15",
+    "titulo": "MOVIMIENTOS INUSITADOS OPERADOS EL 27 DE AGOSTO DE 2026 POR LOS CBEFS EMITIDOS POR FIDEAL 20"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FEXI",
+   "nombre": "Fibra EXI",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 17.28,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "trimestral",
+    "fecha": "2026-11-04T16:55",
+    "titulo": "Reenvío Reporte Trimestral 3Q-2026"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "EDUCA",
+   "nombre": "Fibra Educa",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 50.0,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "distribucion",
+    "fecha": "2026-11-27T13:43",
+    "titulo": "ALCANCE AL EVENTO RELEVANTE PUBLICADO EL 12 DE NOVIEMBRE DE 2026, RELATIVO AL TERCER ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO."
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FGAP",
+   "nombre": "Fibra GAP",
+   "ocupacion": null,
+   "periodo": "",
+   "precio": 20.45,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "asamblea",
+    "fecha": "2026-12-11T11:16",
+    "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 26 22/12/2026"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIBRAHD",
+   "nombre": "Fibra HD",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 2.18,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "adquisicion",
+    "fecha": "2026-12-11T17:02",
+    "titulo": "FIBRA HD ANUNCIA EL CIERRE DE FINANCIAMIENTO Y LA ADQUISICIÓN DEL COMPLEMENTO DE SU PORTAFOLIO INDUSTRIAL EN SONORA"
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FIHO",
+   "nombre": "Fibra Hotel",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 7.5,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-09-14T16:54",
+    "titulo": "Aviso a tenedores serie 19"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "INFRAEX",
+   "nombre": "Fibra Infraex",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": null,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FINN",
+   "nombre": "Fibra Inn",
+   "ocupacion": "59.4%",
+   "periodo": "3T26",
+   "precio": 4.67,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "inusitados",
+    "fecha": "2026-12-04T10:32",
+    "titulo": "Fibra Inn Amplía la Información sobre los Movimientos Inusitados en la Negociación de sus CBFIs con Clave de Pizarra FINN13"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIBRAMQ",
+   "nombre": "Fibra Macquarie",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 44.1,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "asamblea",
+    "fecha": "2026-12-04T17:41",
+    "titulo": "ASUNTOS A TRATAR EN LA ASAMBLEA EXTRAORDINARIA Y ORDINARIA DE TENEDORES DE LOS CBFIS DE FECHA 21 DIC"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FMTY",
+   "nombre": "Fibra Mty",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 16.66,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "otro",
+    "fecha": "2026-12-08T18:05",
+    "titulo": "FIBRA MTY ANUNCIA EXTENSIÓN DEL CONTRATO DE FORMADOR DE MERCADO"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "NEXT",
+   "nombre": "Fibra Next",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 97.71,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FNOVA",
+   "nombre": "Fibra Nova",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 43.55,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "trimestral",
+    "fecha": "2026-10-29T17:22",
+    "titulo": "FNOVA 17 anuncia el monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de JULIO a SEPTIEMBRE de 2026."
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "FORION",
+   "nombre": "Fibra Orión",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 1250.0,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "inusitados",
+    "fecha": "2026-12-11T07:56",
+    "titulo": "ACLARACIÓN SOBRE MOVIMIENTOS INUSITADOS DE FORION 20"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "PLIFE",
+   "nombre": "Fibra Park Life",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 227.0,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FPLUS",
+   "nombre": "Fibra Plus",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 5.34,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "trimestral",
+    "fecha": "2026-10-27T17:59",
+    "titulo": "Fibra Plus Reporta Resultados del 3T26"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIBRAPL",
+   "nombre": "Fibra Prologis",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 86.96,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-11-27T13:42",
+    "titulo": "FIBRA Prologis Reestructura su Línea de Crédito, Duplica su Capacidad a US$1,000 Millones y Reduce el Margen de Financiamiento"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FSHOP",
+   "nombre": "Fibra Shop",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 12.5,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-12-09T10:18",
+    "titulo": "FIBRASHOP ANUNCIA LA LIQUIDACIÓN DEL BONO FSHOP 17-2"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FSITES",
+   "nombre": "Fibra Sites",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 26.0,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FSOCIAL",
+   "nombre": "Fibra Social",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": null,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": {
+    "categoria": "otro",
+    "fecha": "2026-07-31T06:53",
+    "titulo": "Informe de sostenibilidad 2025"
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "SOMA",
+   "nombre": "Fibra Soma",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 46.4,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "STORAGE",
+   "nombre": "Fibra Storage",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 24.36,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FUNO",
+   "nombre": "Fibra Uno",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 35.73,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-10-26T07:17",
+    "titulo": "INTERCAMBIO DE BONOS"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIBRAUP",
+   "nombre": "Fibra Upsite",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 31.04,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-12-08T15:03",
+    "titulo": "Fibra Upsite obtiene línea de crédito con Bancomext por hasta USD $180 millones"
+   }
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FVIA",
+   "nombre": "Fibra Vía",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 20.0,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BMV",
+   "clave": "FIEMEX",
+   "nombre": "Fiemex",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": null,
+   "rendimiento": null,
+   "tipo": "Fibra E (energía)",
+   "ultimo": {
+    "categoria": "asamblea",
+    "fecha": "2026-12-03T11:45",
+    "titulo": "CONVOCATORIA ASAMBLEA DE TENEDORES DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS DE INVERSIÓN EN ENERGÍA E INFRAESTRUCTURA IDENTIFICADOS CON LAS CLAVES DE PIZARRA \"FIEMEX 25D\" Y \"FIEMEX 25-2D\""
+   }
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "PALX",
+   "nombre": "Patria Lexington Fibra",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": null,
+   "rendimiento": null,
+   "tipo": "Inmobiliaria",
+   "ultimo": null
+  },
+  {
+   "bolsa": "BIVA",
+   "clave": "XFRA",
+   "nombre": "Xinfra Fibra E",
+   "ocupacion": null,
+   "periodo": "3T26",
+   "precio": 19.5,
+   "rendimiento": null,
+   "tipo": "Fibra E (infraestructura)",
+   "ultimo": null
+  }
+ ],
+ "revisado": "2026-12-15T17:56",
+ "ultimo_id": 266789,
+ "version": 1
+}

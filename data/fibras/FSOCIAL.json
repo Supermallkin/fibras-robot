@@ -1,0 +1,79 @@
+{
+ "avisos": [
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-31T06:53",
+   "id": 204784,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785502435000,
+   "puntos": [
+    "Título del aviso: Informe de sostenibilidad 2025.",
+    "Emisor: Fibra Social (FSOCIAL, Fibra E de infraestructura).",
+    "Fecha del aviso: 31 de julio de 2026.",
+    "Sin datos financieros ni montos identificables en el texto disponible."
+   ],
+   "resumen": "Fibra Social (FSOCIAL, Fibra E de infraestructura) publicó su Informe de sostenibilidad 2025, con fecha de aviso del 31 de julio de 2026. El documento disponible no muestra montos, fechas de pago ni datos financieros verificables para el inversionista.",
+   "titulo": "Informe de sostenibilidad 2025",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/_FSOCIAL_2025_120226-260731-d250130e.html"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-06-30T16:43",
+   "id": 204052,
+   "importante": true,
+   "ingles": false,
+   "ms": 1782859425698,
+   "puntos": [
+    "Monto total de la distribución: $1,600,000,000.00 M.N.",
+    "Monto por certificado: $5.2561076216944 pesos.",
+    "El 100% de la distribución corresponde a reembolso de capital.",
+    "Fecha del pago: 30 de junio de 2026."
+   ],
+   "resumen": "Fibra Social (FSOCIAL 23) informó que el 30 de junio de 2026 el Fideicomiso Emisor realizó un pago de distribución a los tenedores de certificados por $1,600,000,000.00 M.N. El monto por certificado fue de $5.2561076216944 pesos, correspondiente en su totalidad a reembolso de capital.",
+   "titulo": "Pago de distribuciones",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119187_FSOCIAL_2026_119187-260630-f93c1dca_1782859425698.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-06-19T16:45",
+   "id": 203984,
+   "importante": false,
+   "ingles": false,
+   "ms": 1781909133705,
+   "puntos": [
+    "Monto del crédito: hasta $1,100,000,000.00 (mil cien millones de pesos).",
+    "Acreditante y banco estructurador: BBVA México, S.A., Institución de Banca Múltiple, Grupo Financiero BBVA México.",
+    "Fecha del evento: 19 de junio de 2026.",
+    "Destino: usos corporativos del Fideicomiso; autorizado por el Comité Técnico."
+   ],
+   "resumen": "FSOCIAL informó que celebró un contrato de crédito simple con BBVA México por hasta $1,100,000,000.00 M.N. Los recursos se destinarán a usos corporativos del fideicomiso y la contratación fue autorizada por el Comité Técnico.",
+   "titulo": "FSOCIAL anuncia contratación de deuda",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119063_FSOCIAL_2026_119063-260619-65c87a04_1781909133705.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": null,
+ "cbfis": 304407770,
+ "clave": "FSOCIAL",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205505,
+  "fecha": "2026-10-28T10:18",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSOCIAL-5394_2026_3_121577-261028-dc5e04fe_1793204332556.pdf"
+ },
+ "nombre": "Fibra Social",
+ "precio": null,
+ "rendimiento": null,
+ "serie": "23",
+ "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
+ "tipo": "Fibra E (infraestructura)"
+}

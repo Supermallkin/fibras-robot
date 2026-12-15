@@ -1,0 +1,29 @@
+{
+ "avisos": [],
+ "bolsa": "BIVA",
+ "capitalizacion": 13242539954,
+ "cbfis": 679104613,
+ "clave": "XFRA",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 250287,
+  "fecha": "2026-10-30T11:15",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_XFRA_F4640_1793380536171.pdf"
+ },
+ "nombre": "Xinfra Fibra E",
+ "precio": {
+  "fecha": "2026-10-02T10:04",
+  "moneda": "MXN",
+  "simbolo": "XFRA22.MX",
+  "valor": 19.5
+ },
+ "rendimiento": null,
+ "serie": "22",
+ "sitio": "https://invex.com/",
+ "tipo": "Fibra E (infraestructura)"
+}

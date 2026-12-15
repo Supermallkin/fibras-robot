@@ -1,0 +1,151 @@
+{
+ "avisos": [
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-12-08T15:03",
+   "id": 205893,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796763797146,
+   "puntos": [
+    "Línea de crédito con Bancomext ampliada hasta USD $180,000,000.00",
+    "Disposición del 27 de noviembre de 2026 por USD $144,500,000.00",
+    "USD $110,846,618.40 a tasa fija de 6.75% para refinanciar deuda previa con Bancomext; USD $33,653,381.60 a SOFR 1M + 200 puntos base para nuevos proyectos",
+    "Plazo de vencimiento de hasta siete años: primeros dos años solo intereses y después pagos mensuales de principal e intereses con calendario de amortización de 25 años"
+   ],
+   "resumen": "Fibra Upsite amplió su línea de crédito paraguas con Bancomext hasta USD $180 millones y el 27 de noviembre de 2026 dispuso USD $144.5 millones, destinados a refinanciar deuda existente con el mismo banco y a financiar el desarrollo de nuevos proyectos. La operación le permitió refinanciar pasivos y obtener recursos adicionales para crecimiento.",
+   "titulo": "Fibra Upsite obtiene línea de crédito con Bancomext por hasta USD $180 millones",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122238_FIBRAUP_2026_122238-261208-9c3644be_1796763797146.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-13T13:10",
+   "id": 205748,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794597037849,
+   "puntos": [
+    "Monto total del reembolso: USD$5,589,710.6 (cinco millones quinientos ochenta y nueve mil setecientos diez dólares 60/100)",
+    "Monto por CBFI: USD$0.11 (once centavos de dólar)",
+    "Fecha de Registro y Fecha Ex-Date: 23 de noviembre de 2026; Fecha de Pago: 24 de noviembre de 2026",
+    "Número total de CBFIs con derecho al pago: 50,815,551 (serie 18); aprobado por el Comité Técnico el 26 de octubre de 2026"
+   ],
+   "resumen": "Fibra Upsite anunció un reembolso de capital a los tenedores de sus CBFIs, aprobado por el Comité Técnico el 26 de octubre de 2026, por un monto total de USD$5,589,710.6, equivalente a USD$0.11 por CBFI. El pago se realizará el 24 de noviembre de 2026, con fecha de registro y ex-date el 23 de noviembre de 2026, a través de los mecanismos establecidos (SD INDEVAL).",
+   "titulo": "Fibra Upsite informa Rembolso de Capital",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121960_FIBRAUP_2026_121960-261113-1014f840_1794597037849.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-11T18:00",
+   "id": 205728,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794441612995,
+   "puntos": [
+    "Monto por CBFI: USD$0.55; monto total del segundo pago: USD$27,948,553.05.",
+    "Fecha de pago: 20 de noviembre de 2026; fecha de registro y ex-date: 26 de diciembre de 2025.",
+    "CBFIs con derecho al pago: 50,815,551.",
+    "El Comité Técnico, en sesión del 26 de octubre de 2026, dejó sin efecto la condición suspensiva que había diferido el pago (antes anunciado para el 31 de diciembre de 2026)."
+   ],
+   "resumen": "Fibra Upsite informó que el segundo pago del reembolso de capital por USD$0.55 por CBFI se realizará el 20 de noviembre de 2026, tras quedar sin efecto la condición suspensiva que lo había diferido. El pago total asciende a USD$27,948,553.05 y cubre 50,815,551 CBFIs.",
+   "titulo": "Fibra Upsite informa sobre el segundo pago del reembolso de capital.",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121939_FIBRAUP_2026_121939-261111-8646bb22_1794441612995.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": false,
+   "fecha": "2026-10-27T18:18",
+   "id": 205490,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793146706881,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "REPORTE DE RESULTADOS 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121557_FIBRAUP_2026_121557-261027-be33703a_1793146706881.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-10-27T18:18",
+   "id": 205489,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793146702478,
+   "puntos": [
+    "Fecha de publicación: 27/10/2026",
+    "Clave de cotización: FIBRAUP",
+    "Serie: 18; fideicomiso número 3218",
+    "Tipo de evento relevante: Otros eventos relevantes"
+   ],
+   "resumen": "Fibra Upsite publicó un aviso de evento relevante identificado como información suplementaria del 3T 26, con fecha de publicación 27/10/2026. El documento no incluye montos, resultados ni datos operativos o financieros adicionales.",
+   "titulo": "INFORMACIÓN SUPLEMENTARIA 3T 26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121558_FIBRAUP_2026_121558-261027-17af3d27_1793146702478.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-27T16:48",
+   "id": 204520,
+   "importante": true,
+   "ingles": false,
+   "ms": 1785192498391,
+   "puntos": [
+    "Ingresos operativos totales del 2T26 por Ps.73,522,427 (-5.0% vs 2T25); en dólares USD$8,321,646 (+6.8%).",
+    "Ingreso Operativo Neto por arrendamiento de Ps.68,517,817 (-5.4%) con margen ION de 93.2%, y margen ION ajustado de 92.2%.",
+    "FFO del trimestre de Ps.13,739,271, equivalente a Ps.0.257 por CBFI (-11.7%); CBFIs en circulación 53,444,497.",
+    "Utilidad neta del 2T26 de Ps.61,159,363 (-42.3%) y ocupación del portafolio del 100% con vencimiento promedio de contratos de 5.8 años."
+   ],
+   "resumen": "Fibra Upsite reportó resultados del 2T26 con ingresos operativos totales de Ps.73.5 millones, una baja de 5.0% en pesos frente al 2T25 explicada por el efecto cambiario, ya que en dólares los ingresos crecieron 6.8%. El portafolio se mantiene 100% ocupado, con contratos en dólares y vencimiento promedio de 5.8 años, y la Fibra mencionó que un proceso de capitalización podría concretarse en el 4T26, sujeto a condiciones de mercado y autorizaciones.",
+   "titulo": "REPORTE DE RESULTADOS 2T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119738_FIBRAUP_2026_119738-260727-fb38a876_1785192498391.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-27T16:48",
+   "id": 204519,
+   "importante": true,
+   "ingles": false,
+   "ms": 1785192492570,
+   "puntos": [
+    "Ingresos operativos totales de Ps. 73,522,427 en 2T26, una caída de 5.0% frente a 2T25; ingresos por arrendamiento de Ps. 66,536,140 (-8.6%).",
+    "Utilidad neta del periodo de Ps. 61,159,363 (-42.3%) y utilidad neta por CBFI de Ps. 1.144; FFO atribuible de Ps. 13,739,271 y FFO por CBFI de Ps. 0.257.",
+    "NAV por CBFI de Ps. 77.53 frente a Ps. 85.60 en 2T25; valor de propiedades de inversión de Ps. 5,147.2 millones y deuda de largo plazo de Ps. 1,898.4 millones.",
+    "Portafolio de 10 propiedades con 205,337 m2 de SBA y 100% de ocupación; reserva territorial de 624,719 m2 y 53,444,497 CBFIs en circulación (-5.0%)."
+   ],
+   "resumen": "Fibra Upsite presentó su información suplementaria del 2T26, con ingresos operativos de Ps. 73.5 millones (-5.0% anual) y una utilidad neta de Ps. 61.2 millones (-42.3%), mientras que el FFO por CBFI bajó a Ps. 0.257 y el NAV por CBFI se ubicó en Ps. 77.53. El portafolio suma 205,337 m2 de SBA con 100% de ocupación y una reserva territorial de 624,719 m2.",
+   "titulo": "INFORMACIÓNSUPLEMENTARIA 2T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119739_FIBRAUP_2026_119739-260727-aae55dbf_1785192492570.pdf"
+  }
+ ],
+ "bolsa": "BMV",
+ "capitalizacion": 1658917187,
+ "cbfis": 53444497,
+ "clave": "FIBRAUP",
+ "ficha": {
+  "con_ia": false,
+  "datos": {},
+  "doc_id": 205487,
+  "fecha": "2026-10-27T17:54",
+  "otros": [],
+  "periodo": "3T26",
+  "puntos_clave": [],
+  "resumen": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAUP_2026_3_121553-261027-5cf5bfed_1793145242130.pdf"
+ },
+ "nombre": "Fibra Upsite",
+ "precio": {
+  "fecha": "2026-11-25T13:35",
+  "moneda": "MXN",
+  "simbolo": "FIBRAUP18.MX",
+  "valor": 31.04
+ },
+ "rendimiento": null,
+ "serie": "18",
+ "sitio": "http://fibra-upsite.com/",
+ "tipo": "Inmobiliaria"
+}

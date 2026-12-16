@@ -146,26 +146,82 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 35217244405,
+ "capitalizacion": 35233190633,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. 495.2 millones",
+   "area_rentable": "3,420 mil m2",
+   "deuda_total": "US$1,316.5 millones",
+   "distribucion_por_cbfi": "Ps. 2.45 por certificado (guía 2026)",
+   "ffo": "Ps. 641.5 millones",
+   "ingresos": "US$75.5 millones",
+   "ltv": "33.8%",
+   "margen_noi": "82.6%",
+   "noi": "US$62.4 millones",
+   "ocupacion": "92.6%",
+   "plazo_contratos": "2.8 años (industrial); 4.0 años (comercial)",
+   "propiedades": "246 propiedades industriales y 17 comerciales",
+   "renta_promedio": "US$6.92 por m2 mensual (industrial)"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205410,
   "fecha": "2026-10-23T13:58",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA",
+    "valor": "US$55.8 millones (+3.0% A/A)"
+   },
+   {
+    "nombre": "FFO por certificado",
+    "valor": "Ps. 0.8046"
+   },
+   {
+    "nombre": "AFFO por certificado",
+    "valor": "Ps. 0.6211"
+   },
+   {
+    "nombre": "Margen AFFO",
+    "valor": "38.1%"
+   },
+   {
+    "nombre": "Ocupación industrial",
+    "valor": "92.6%"
+   },
+   {
+    "nombre": "Ocupación comercial",
+    "valor": "92.5%"
+   },
+   {
+    "nombre": "Volumen de arrendamiento industrial",
+    "valor": "aproximadamente 1.6 millones de pies cuadrados"
+   },
+   {
+    "nombre": "Retención de clientes UDM industrial",
+    "valor": "72.0%"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos consolidados trimestrales récord de US$75.5 millones, +6.9% A/A",
+   "NOI consolidado récord de US$62.4 millones (excl. rentas lineales), +5.2% A/A",
+   "NOI industrial récord de US$53.4 millones, +4.8% A/A; margen industrial de 86.1%",
+   "Ocupación consolidada de 92.6% al cierre, vs 94.7% en 3T25 (-211 pb)",
+   "FFO de Ps. 641.5 millones (-9.0% A/A) y AFFO de Ps. 495.2 millones (-10.6% A/A)",
+   "Reafirma guía de distribución 2026 de Ps. 2.45 por certificado; 797,311,397 certificados en circulación"
+  ],
+  "resumen": "FIBRA Macquarie reportó un trimestre con ingresos consolidados récord de US$75.5 millones (+6.9% A/A) y NOI consolidado récord de US$62.4 millones (+5.2% A/A), impulsado por el portafolio industrial. Sin embargo, en pesos el NOI y el EBITDA disminuyeron frente al 3T25, y el FFO y AFFO cayeron 9.0% y 10.6% respectivamente. La ocupación consolidada bajó a 92.6% desde 94.7%, con una menor retención de clientes industriales (72.0%). En el plano corporativo, avanzó la transacción con FIBRA MTY: los tenedores aprobaron el cambio de administrador y FIBRA MTY lanzó una oferta por el 100% de los CBFIs restantes. La fibra reafirmó su guía de distribución de Ps. 2.45 por certificado para 2026.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_3_121426-261023-4b14790c_1792785494173.pdf"
  },
  "nombre": "Fibra Macquarie",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:30",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 44.17
+  "valor": 44.19
  },
  "rendimiento": null,
  "serie": "12",

@@ -74,26 +74,72 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26061195344,
+ "capitalizacion": 26124681812,
  "cbfis": 793580857,
  "clave": "FMX",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "Ps. 3,670 millones",
+   "ltv": "9.0%",
+   "valor_propiedades": "Ps. 40,732 millones"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 250310,
   "fecha": "2026-10-30T12:27",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Monto máximo del crédito revolvente",
+    "valor": "Ps. 4,600 millones"
+   },
+   {
+    "nombre": "Línea para cartas de crédito",
+    "valor": "Ps. 700 millones"
+   },
+   {
+    "nombre": "Primera disposición de deuda",
+    "valor": "Ps. 3,670 millones (22 de julio de 2026)"
+   },
+   {
+    "nombre": "Precio de colocación CBFEs Serie A (oferta global feb 2026)",
+    "valor": "Ps. 27.50 por CBFE"
+   },
+   {
+    "nombre": "Monto total de la oferta global (sin CBFEs de Contraprestaci",
+    "valor": "Ps. 6,315,656,985.00"
+   },
+   {
+    "nombre": "CBFEs Serie A en circulación al terminar la oferta global (s",
+    "valor": "647,825,642 CBFEs Serie A (considerando 100% de opciones de sobreasignación)"
+   },
+   {
+    "nombre": "Recursos netos de la oferta global",
+    "valor": "Ps. 6,041,901,328.73 (considerando 100% de opciones de sobreasignación)"
+   },
+   {
+    "nombre": "Límite máximo de endeudamiento",
+    "valor": "50% del valor de valuación de activos totales"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "El 20 de mayo de 2026 se celebró un contrato de crédito revolvente por hasta Ps. 4,600 millones, con vencimiento a cinco años.",
+   "Al 30 de septiembre de 2026 se realizó la primera disposición por Ps. 3,670 millones, con fecha 22 de julio de 2026.",
+   "El indicador de deuda con recurso / valuación de activos se ubicó en 9.0%, versus un límite máximo de 50%.",
+   "La valuación de los activos proforma 3T26 se estimó en Ps. 40,732 millones, incluyendo GANA al 49%, CIBSA y META.",
+   "En febrero de 2026 se completó una oferta global de CBFEs Serie A con precio de Ps. 27.50 por CBFE.",
+   "El fideicomiso no reporta ingresos, NOI, FFO ni distribuciones en este trimestre."
+  ],
+  "resumen": "En el tercer trimestre de 2026, FIBRAeMX realizó su primera disposición de deuda por Ps. 3,670 millones bajo un contrato de crédito revolvente firmado en mayo de 2026. El nivel de apalancamiento se ubicó en 9.0% respecto a la valuación de activos, muy por debajo del límite del 50%. La oferta global de CBFEs de febrero de 2026 reforzó el capital del fideicomiso. No se reportan ingresos, NOI ni distribuciones en el documento.",
   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_FMX_4863_1793384880165.pdf"
  },
  "nombre": "FIBRAeMX",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:42",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 32.84
+  "valor": 32.92
  },
  "rendimiento": null,
  "serie": "23",

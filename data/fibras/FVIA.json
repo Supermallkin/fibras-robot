@@ -96,14 +96,58 @@
  "cbfis": 1350626469,
  "clave": "FVIA",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "ingresos": "$2,879.7 millones (acumulado 2026)"
+  },
+  "distribucion_frecuencia": "anual",
+  "distribucion_num": null,
   "doc_id": 205604,
   "fecha": "2026-10-29T16:26",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Aforo total 3T26",
+    "valor": "247,182 vehículos"
+   },
+   {
+    "nombre": "Variación aforo total vs 3T25",
+    "valor": "2.90%"
+   },
+   {
+    "nombre": "Ingresos por método de participación (acumulado)",
+    "valor": "$1,910.9 millones"
+   },
+   {
+    "nombre": "Utilidad neta del trimestre",
+    "valor": "$1,013.5 millones"
+   },
+   {
+    "nombre": "Utilidad neta integral consolidada acumulada",
+    "valor": "$2,979.4 millones"
+   },
+   {
+    "nombre": "Activos totales al 30-sep-2026",
+    "valor": "$41,655.7 millones"
+   },
+   {
+    "nombre": "Pasivos totales al 30-sep-2026",
+    "valor": "$4,031.5 millones"
+   },
+   {
+    "nombre": "Patrimonio al 30-sep-2026",
+    "valor": "$37,624.1 millones"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Aforo total de 247,182 vehículos en el 3T26, un incremento de 2.90% respecto al 3T25.",
+   "Ingresos por método de participación de $1,910.9 millones, +35% anual, por mayores tarifas y aforo en Paquete Michoacán.",
+   "Utilidad neta de $1,013.5 millones en el trimestre, +30% anual; utilidad neta integral consolidada acumulada de $2,979.4 millones.",
+   "Colocación del 100% de la emisión de CBFEs por $11,500 millones; PINFRA suscribió $11,086.1 millones y las afores $413.9 millones.",
+   "Primera llamada de capital por $905.4 millones liquidada el 14 de agosto de 2026; segunda llamada por $1,100.7 millones liquidada el 27 de octubre de 2026.",
+   "Modificación al Título de Concesión de CAMSA para ampliar de 2 a 4 carriles aproximadamente 80 km, con inversión estimada de $6,375 millones."
+  ],
+  "resumen": "Fibra Vía reportó un trimestre con crecimiento operativo: el aforo total de sus autopistas aumentó 2.90% anual, con incrementos en la mayoría de los tramos. Los ingresos por método de participación ascendieron a $1,910.9 millones, un alza de 35% anual, impulsados por mayores tarifas y aforo en el Paquete Michoacán. La utilidad neta del trimestre fue de $1,013.5 millones, 30% superior al 3T25. Se colocó el 100% de una emisión adicional de CBFEs por $11,500 millones, con lo que PINFRA incrementó su participación. El fideicomiso no tiene deuda contratada a nivel fideicomiso, aunque CAMSA mantiene adeudos reflejados en el anexo.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_3_121725-261029-8169a38a_1793312774496.pdf"
  },
  "nombre": "Fibra Vía",

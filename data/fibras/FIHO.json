@@ -77,28 +77,81 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 5922791565,
+ "capitalizacion": 5954379787,
  "cbfis": 789705542,
  "clave": "FIHO",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. $65 millones",
+   "distribucion_por_cbfi": "Ps. $0.1555 por CBFI",
+   "ingresos": "Ps. $1,204 millones",
+   "ltv": "29.1%",
+   "ocupacion": "55.8%",
+   "propiedades": "84 hoteles en operación"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.1555,
   "doc_id": 249674,
   "fecha": "2026-10-21T19:18",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA",
+    "valor": "Ps. $228 millones"
+   },
+   {
+    "nombre": "Habitaciones totales",
+    "valor": "12,300"
+   },
+   {
+    "nombre": "Hoteles administrados",
+    "valor": "80"
+   },
+   {
+    "nombre": "Hoteles arrendados",
+    "valor": "4"
+   },
+   {
+    "nombre": "Inversión acumulada en The Ritz-Carlton Cancún",
+    "valor": "Ps. $919 millones"
+   },
+   {
+    "nombre": "Avance de obra The Ritz-Carlton Cancún",
+    "valor": "35%"
+   },
+   {
+    "nombre": "Gasto financiero de desarrollos sin flujo",
+    "valor": "aproximadamente Ps. $17 millones"
+   },
+   {
+    "nombre": "Variación de ocupación año contra año",
+    "valor": "-411 puntos base"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ocupación del portafolio de 55.8%, una de las más bajas para un trimestre fuera de la pandemia.",
+   "Tarifa efectiva del portafolio disminuyó 2.2% año contra año.",
+   "La Ciudad de México mostró el mejor desempeño con crecimiento en tarifa efectiva de 9.1%.",
+   "El 27% del portafolio registró ocupaciones por debajo del 50%.",
+   "El hotel de Mexicali reabrió como Holiday Inn Mexicali en agosto tras reposicionamiento y cambio de marca.",
+   "El desarrollo de The Ritz-Carlton Cancún, Punta Nizuc, continúa con avance de obra del 35% y una inversión acumulada de FibraHotel de Ps. $919 millones."
+  ],
+  "resumen": "El tercer trimestre de 2026 mostró una demanda hotelera débil en México, con resultados por debajo del año anterior. La tarifa efectiva del portafolio disminuyó 2.2% año contra año, debido a una caída de 411 puntos base en la ocupación, que se ubicó en 55.8%, y un incremento de 5.0% en la tarifa promedio. Los ingresos del trimestre fueron de Ps. $1,204 millones, el EBITDA de Ps. $228 millones y el AFFO de Ps. $65 millones. La distribución del trimestre será de Ps. $0.1555 por CBFI. La posición de balance se mantiene sólida con un LTV de 29.1%.",
   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_3T_2026-09-30_FIHO_1792631899090.pdf"
  },
  "nombre": "Fibra Hotel",
  "precio": {
-  "fecha": "2026-12-15T14:08",
+  "fecha": "2026-12-16T08:47",
   "moneda": "MXN",
   "simbolo": "FIHO12.MX",
-  "valor": 7.5
+  "valor": 7.54
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 0.622,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 8.25
+ },
  "serie": "12",
  "sitio": "http://www.fibrahotel.mx/esp/",
  "tipo": "Inmobiliaria"

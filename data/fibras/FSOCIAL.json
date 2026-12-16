@@ -60,14 +60,61 @@
  "cbfis": 304407770,
  "clave": "FSOCIAL",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "distribucion_por_cbfi": "$5.2561 pesos por certificado (pago del 30 de junio de 2026)",
+   "ingresos": "$1,349 millones de pesos (ingresos por servicios y otros, consolidado enero-sept",
+   "plazo_contratos": "hasta octubre de 2032",
+   "propiedades": "2 centros penitenciarios"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": 5.2561,
   "doc_id": 205505,
   "fecha": "2026-10-28T10:18",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "UAFIDA Sarre (enero-septiembre 2026)",
+    "valor": "$709 millones de pesos"
+   },
+   {
+    "nombre": "UAFIDA Pápagos (enero-septiembre 2026)",
+    "valor": "$749 millones de pesos"
+   },
+   {
+    "nombre": "Margen UAFIDA Sarre",
+    "valor": "58.2%"
+   },
+   {
+    "nombre": "Margen UAFIDA Pápagos",
+    "valor": "59.7%"
+   },
+   {
+    "nombre": "Deductivas aplicadas por PyRS (enero-septiembre 2026)",
+    "valor": "0.12% equivalente a $3.3 millones de pesos"
+   },
+   {
+    "nombre": "Deductivas no trasladadas a proveedores",
+    "valor": "0.018% equivalente a $460 mil pesos"
+   },
+   {
+    "nombre": "Ganancia neta al 30 de septiembre de 2026",
+    "valor": "$788,303"
+   },
+   {
+    "nombre": "Monto total de la oferta inicial",
+    "valor": "$6,088,155,400.00"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "El portafolio inicial está conformado por dos centros penitenciarios con plazos remanentes de prestación de servicios hasta octubre de 2032.",
+   "El Fideicomiso participa con 97.77% en Pápagos Servicios para la Infraestructura y 97.77% en Sarre Infraestructura y Servicios.",
+   "Los ingresos por servicios y otros de las sociedades elegibles sumaron $1,349 millones de pesos de enero a septiembre de 2026, comparado con $1,318 millones en 2025.",
+   "Los ingresos por financiamiento sumaron $1,124 millones de pesos en el mismo periodo de 2026, frente a $1,090 millones en 2025.",
+   "El 30 de junio de 2026 se pagó una distribución de $1,600,000, equivalente a $5.2561 pesos por certificado, 100% reembolso de capital.",
+   "El 19 de junio de 2026 se celebró un contrato de crédito simple con BBVA México por hasta $1,100,000, dispuesto en su totalidad el 24 de junio de 2026 para usos corporativos."
+  ],
+  "resumen": "Fibra Social (FSOCIAL 23) es una Fibra E enfocada en infraestructura social penitenciaria, con dos centros penitenciarios operados por Pápagos y Sarre. En el trimestre no se reportan cambios relevantes en los activos; los ingresos por servicios y financiamiento de las sociedades elegibles crecieron ligeramente respecto a 2025. Se realizaron dos distribuciones a tenedores: una en enero por $205,000 y otra en junio por $1,600,000, ambas 100% reembolso de capital. En junio se contrató deuda con BBVA México por hasta $1,100,000, dispuesta en su totalidad. Al 30 de septiembre de 2026 se reporta una ganancia neta de $788,303.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSOCIAL-5394_2026_3_121577-261028-dc5e04fe_1793204332556.pdf"
  },
  "nombre": "Fibra Social",

@@ -24,14 +24,56 @@
  "cbfis": 380080600,
  "clave": "FIDEAL",
  "ficha": {
-  "con_ia": false,
+  "con_ia": true,
   "datos": {},
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205611,
   "fecha": "2026-10-29T17:51",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Aforo Chamapa-La Venta (acumulado 3T26)",
+    "valor": "44,211"
+   },
+   {
+    "nombre": "Aforo Libramiento de Toluca (acumulado 3T26)",
+    "valor": "29,830"
+   },
+   {
+    "nombre": "Aforo Arco Norte (acumulado 3T26)",
+    "valor": "28,406"
+   },
+   {
+    "nombre": "Aforo Tijuana-Mexicali (acumulado 3T26)",
+    "valor": "17,480"
+   },
+   {
+    "nombre": "Utilidad de operación del fideicomiso (acumulado 3T26)",
+    "valor": "Ps. 2,348,930 miles"
+   },
+   {
+    "nombre": "Intereses devengados a cargo (acumulado 3T26)",
+    "valor": "Ps. 986,253 miles"
+   },
+   {
+    "nombre": "Longitud total Arco Norte",
+    "valor": "223 kilómetros"
+   },
+   {
+    "nombre": "Longitud total Chamapa-La Venta",
+    "valor": "10.8 kilómetros"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos de peaje acumulados al 3T26: Chamapa-La Venta Ps. 1,110,634 miles (+12.44%), Libramiento de Toluca Ps. 770,221 miles (+11.27%), Arco Norte Ps. 4,898,453 miles (+5.01%) y Tijuana-Mexicali Ps. 685,957 miles (+6.67%).",
+   "En el 3T26 (julio-septiembre) los ingresos de peaje crecieron en las cuatro autopistas: Chamapa-La Venta +6.45%, Libramiento de Toluca +15.86%, Arco Norte +11.03% y Tijuana-Mexicali +6.54%.",
+   "Utilidad del periodo del fideicomiso al 3T26: Ps. 1,357,192 miles, frente a Ps. 973,384 miles en 2025.",
+   "Participación en resultados de inversiones permanentes: Ps. 2,354,389 miles al 3T26 vs. Ps. 2,179,457 miles en 2025.",
+   "Anticipos de resultado fiscal de Sociedades Elegibles acumulados a septiembre 2026: Ps. 1,935,450 miles.",
+   "Participación del fideicomiso en el capital: Concesionaria de Vías Troncales 56.55%, CFC Concesiones 44.06%, Arco Norte 39.92% y Tijuana-Mexicali 9.33%."
+  ],
+  "resumen": "Fibra E IDEAL reportó resultados acumulados al 3T26 con ingresos de peaje al alza en sus cuatro autopistas, destacando Chamapa-La Venta (+12.44%) y Libramiento de Toluca (+11.27%). La participación en resultados de inversiones permanentes creció a Ps. 2,354,389 miles y la utilidad del periodo subió a Ps. 1,357,192 miles. El fideicomiso recibió anticipos de resultado fiscal de las Sociedades Elegibles por Ps. 1,935,450 miles acumulados a septiembre 2026. El aforo de Arco Norte mostró una ligera baja acumulada (-0.33%), aunque sus ingresos crecieron 5.01%.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_3_121741-261029-020fda9b_1793317886283.pdf"
  },
  "nombre": "Fibra E IDEAL",

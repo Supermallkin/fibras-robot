@@ -5,14 +5,51 @@
  "cbfis": 3386768698,
  "clave": "FSITES",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "ingresos": "Ps. 2,259.0 millones",
+   "propiedades": "16,435 sitios"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205448,
   "fecha": "2026-10-26T17:00",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA",
+    "valor": "Ps. 2,135.2 millones"
+   },
+   {
+    "nombre": "Margen EBITDA",
+    "valor": "94.5%"
+   },
+   {
+    "nombre": "Ingresos por Torre",
+    "valor": "Ps. 1,679.8 millones (74.4%)"
+   },
+   {
+    "nombre": "Participación de mercado",
+    "valor": "37%"
+   },
+   {
+    "nombre": "Localidades con cobertura",
+    "valor": "aproximadamente 2,000 localidades en 32 entidades federativas"
+   },
+   {
+    "nombre": "Empleados del Administrador",
+    "valor": "255 colaboradores (103 sindicalizados)"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Distribución aprobada por 642.3 millones de pesos para el 3T26.",
+   "Ingresos totales de 2,259.0 millones de pesos en el trimestre.",
+   "Ingresos por Torre representaron 74.4% del total (1,679.8 millones de pesos).",
+   "EBITDA de 2,135.2 millones de pesos con margen de 94.5%.",
+   "Portafolio de 16,435 sitios generando ingresos al 30 de septiembre de 2026.",
+   "Participación de mercado estimada de 37% con base en número de torres."
+  ],
+  "resumen": "En el tercer trimestre de 2026, Fibra Sites reportó ingresos de 2,259.0 millones de pesos, con un EBITDA de 2,135.2 millones de pesos y un margen de 94.5%. El portafolio alcanzó 16,435 sitios generando ingresos al cierre del trimestre. El Comité Técnico aprobó una distribución de 642.3 millones de pesos correspondiente al resultado fiscal del trimestre. La mayoría de los ingresos provino de Ingresos por Torre (74.4%).",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_3_121485-261026-00f7254d_1793055619555.pdf"
  },
  "nombre": "Fibra Sites",

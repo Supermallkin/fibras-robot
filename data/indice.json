@@ -15,19 +15,13 @@
   "trimestral": "Resultados"
  },
  "con_ia": true,
+ "consumo": {
+  "consultas": 23,
+  "tokens_entrada": 579292,
+  "tokens_salida": 20054
+ },
  "errores": [
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta",
-  "IA sin respuesta"
+  "trimestrales FGAP: no se pudo bajar https://www.biva.mx/emisoras/banco-informacion?size=12&page=0&clave=FGAP&tipoInformacion=17: HTTP Error 404: "
  ],
  "fibras": [
   {
@@ -36,8 +30,8 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 23.97,
-   "rendimiento": 15.81,
+   "precio": 23.95,
+   "rendimiento": 15.83,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -52,7 +46,7 @@
    "ocupacion": null,
    "periodo": "3T26",
    "precio": 14.34,
-   "rendimiento": null,
+   "rendimiento": 9.93,
    "tipo": "Hipotecaria",
    "ultimo": {
     "categoria": "otro",
@@ -66,7 +60,7 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 32.84,
+   "precio": 32.92,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -79,9 +73,9 @@
    "bolsa": "BMV",
    "clave": "DANHOS",
    "nombre": "Fibra Danhos",
-   "ocupacion": null,
+   "ocupacion": "90.2%",
    "periodo": "3T26",
-   "precio": 28.64,
+   "precio": 28.66,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -111,7 +105,7 @@
    "nombre": "Fibra EXI",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 17.28,
+   "precio": 17.0,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -124,10 +118,10 @@
    "bolsa": "BMV",
    "clave": "EDUCA",
    "nombre": "Fibra Educa",
-   "ocupacion": null,
+   "ocupacion": "100%",
    "periodo": "3T26",
    "precio": 50.0,
-   "rendimiento": null,
+   "rendimiento": 5.23,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "distribucion",
@@ -156,7 +150,7 @@
    "nombre": "Fibra HD",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 2.18,
+   "precio": 2.17,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -169,10 +163,10 @@
    "bolsa": "BIVA",
    "clave": "FIHO",
    "nombre": "Fibra Hotel",
-   "ocupacion": null,
+   "ocupacion": "55.8%",
    "periodo": "3T26",
-   "precio": 7.5,
-   "rendimiento": null,
+   "precio": 7.54,
+   "rendimiento": 8.25,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -201,7 +195,7 @@
    "nombre": "Fibra Inn",
    "ocupacion": "59.4%",
    "periodo": "3T26",
-   "precio": 4.67,
+   "precio": 4.68,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -214,9 +208,9 @@
    "bolsa": "BMV",
    "clave": "FIBRAMQ",
    "nombre": "Fibra Macquarie",
-   "ocupacion": null,
+   "ocupacion": "92.6%",
    "periodo": "3T26",
-   "precio": 44.17,
+   "precio": 44.19,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -229,10 +223,10 @@
    "bolsa": "BMV",
    "clave": "FMTY",
    "nombre": "Fibra Mty",
-   "ocupacion": null,
+   "ocupacion": "93.9%",
    "periodo": "3T26",
-   "precio": 16.65,
-   "rendimiento": null,
+   "precio": 16.59,
+   "rendimiento": 5.12,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "otro",
@@ -244,9 +238,9 @@
    "bolsa": "BMV",
    "clave": "NEXT",
    "nombre": "Fibra Next",
-   "ocupacion": null,
+   "ocupacion": "97.8%",
    "periodo": "3T26",
-   "precio": 96.56,
+   "precio": 97.97,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -304,9 +298,9 @@
    "bolsa": "BMV",
    "clave": "FPLUS",
    "nombre": "Fibra Plus",
-   "ocupacion": null,
+   "ocupacion": "94.07%",
    "periodo": "3T26",
-   "precio": 5.34,
+   "precio": 5.4,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -321,7 +315,7 @@
    "nombre": "Fibra Prologis",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 86.9,
+   "precio": 86.56,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -334,10 +328,10 @@
    "bolsa": "BMV",
    "clave": "FSHOP",
    "nombre": "Fibra Shop",
-   "ocupacion": null,
+   "ocupacion": "94%",
    "periodo": "3T26",
    "precio": 12.5,
-   "rendimiento": null,
+   "rendimiento": 6.78,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -392,7 +386,7 @@
    "nombre": "Fibra Storage",
    "ocupacion": "82.4%",
    "periodo": "3T26",
-   "precio": 24.36,
+   "precio": 24.38,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -405,10 +399,10 @@
    "bolsa": "BMV",
    "clave": "FUNO",
    "nombre": "Fibra Uno",
-   "ocupacion": null,
+   "ocupacion": "95.6%",
    "periodo": "3T26",
-   "precio": 35.62,
-   "rendimiento": null,
+   "precio": 35.12,
+   "rendimiento": 7.74,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "trimestral",
@@ -420,7 +414,7 @@
    "bolsa": "BMV",
    "clave": "FIBRAUP",
    "nombre": "Fibra Upsite",
-   "ocupacion": null,
+   "ocupacion": "100%",
    "periodo": "3T26",
    "precio": 31.04,
    "rendimiento": null,
@@ -465,7 +459,7 @@
    "bolsa": "BIVA",
    "clave": "PALX",
    "nombre": "Patria Lexington Fibra",
-   "ocupacion": null,
+   "ocupacion": "100%",
    "periodo": "3T26",
    "precio": null,
    "rendimiento": null,
@@ -492,7 +486,7 @@
    }
   }
  ],
- "revisado": "2026-12-16T08:20",
+ "revisado": "2026-12-16T09:14",
  "ultimo_id": 266789,
  "version": 1
 }

@@ -109,14 +109,63 @@
  "cbfis": 28082400,
  "clave": "PALX",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "area_rentable": "459,835 m2",
+   "ingresos": "$8,735,000 pesos",
+   "ocupacion": "100%",
+   "plazo_contratos": "15 años (plazo remanente 11.3 años)",
+   "propiedades": "1 propiedad (Gear Alimentos)",
+   "valor_propiedades": "$377,672,000 pesos (último avalúo, noviembre 2025)"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 249984,
   "fecha": "2026-10-27T19:11",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Ingresos por arrendamiento",
+    "valor": "$7,644,000 pesos"
+   },
+   {
+    "nombre": "Ingresos por intereses netos",
+    "valor": "$1,099,000 pesos"
+   },
+   {
+    "nombre": "Pérdida cambiaria",
+    "valor": "$8,000 pesos"
+   },
+   {
+    "nombre": "Gastos de administración",
+    "valor": "$6,968,000 pesos"
+   },
+   {
+    "nombre": "Activo total",
+    "valor": "$523,128,000 pesos"
+   },
+   {
+    "nombre": "Pasivo total",
+    "valor": "$6,997,000 pesos"
+   },
+   {
+    "nombre": "Capital",
+    "valor": "$516,131,000 pesos"
+   },
+   {
+    "nombre": "Superficie productiva",
+    "valor": "146,603 m2"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos totales del 3T26: $8,735,000 pesos, una caída de 18.8% vs. 3T25.",
+   "Ingresos por arrendamiento: $7,644,000 pesos; ingresos por intereses netos: $1,099,000 pesos; pérdida cambiaria: $8,000 pesos.",
+   "Gastos de administración: $6,968,000 pesos, +56.2% vs. 3T25.",
+   "Activo total: $523,128,000 pesos; pasivo total: $6,997,000 pesos; capital: $516,131,000 pesos.",
+   "Única propiedad: Gear Alimentos, con ABR de 459,835 m2 y ocupación del 100%.",
+   "No se realizaron distribuciones a los tenedores de CBFIs en el 3T26."
+  ],
+  "resumen": "Patria Lexington Fibra reportó ingresos totales por $8,735,000 pesos en el 3T26, una disminución de 18.8% vs. el 3T25, debido a un menor tipo de cambio, un apoyo al arrendatario por $998,000 pesos y menores tasas de rendimiento en inversiones. Los gastos de administración ascendieron a $6,968,000 pesos, un incremento de 56.2% vs. el 3T25. El activo total fue de $523,128,000 pesos, con un pasivo total de $6,997,000 pesos y capital de $516,131,000 pesos. La única propiedad en portafolio es Gear Alimentos, con ocupación del 100% y un contrato de arrendamiento con plazo remanente de 11.3 años. No se realizaron distribuciones en el 3T26.",
   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_PALX_1793149896454.pdf"
  },
  "nombre": "Patria Lexington Fibra",

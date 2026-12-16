@@ -110,26 +110,72 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 24937628596,
+ "capitalizacion": 24533546651,
  "cbfis": 1443149803,
  "clave": "FEXI",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "Ps. 19,643,830 miles",
+   "distribucion_por_cbfi": "Ps. 0.4217",
+   "ingresos": "Ps. 4,357,889 miles"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": 0.4217,
   "doc_id": 205690,
   "fecha": "2026-11-04T16:55",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Utilidad neta acumulada",
+    "valor": "Ps. 683,057 miles"
+   },
+   {
+    "nombre": "UAFIDA total de las concesiones",
+    "valor": "Ps. 3,543 miles"
+   },
+   {
+    "nombre": "Certificados en circulación",
+    "valor": "1,443,604,803"
+   },
+   {
+    "nombre": "TPDA total de las concesiones",
+    "valor": "46,356"
+   },
+   {
+    "nombre": "Deuda de las sociedades elegibles",
+    "valor": "Ps. 19,643,830 miles"
+   },
+   {
+    "nombre": "Saldo insoluto crédito FEXI",
+    "valor": "Ps. 765,932 miles"
+   },
+   {
+    "nombre": "Saldo insoluto notas PGIM",
+    "valor": "Ps. 2,800,000 miles"
+   },
+   {
+    "nombre": "Monto de la distribución pagada",
+    "valor": "Ps. 489,000 miles"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Adquisición del 41.35% del capital social de CIBSA (51% de derechos económicos) el 16 de abril de 2026, incorporando la concesión Salamanca-León.",
+   "Emisión subsecuente de 277,344,350 CBFEs a Ps. 15.50 cada uno, con recursos brutos de aproximadamente Ps. 4,298,837 miles.",
+   "Prepago de Ps. 4,547,000 al crédito con Goldman Sachs el 22 de junio de 2026, dejando un saldo insoluto de Ps. 765,932.",
+   "Pago de distribución de Ps. 489,000 miles (Ps. 0.4217 por certificado) el 25 de mayo de 2026, 100% reembolso de capital.",
+   "Ingresos totales de las concesiones por Ps. 4,357,889 miles en el periodo enero-septiembre 2026, un aumento de Ps. 908,206 miles respecto a 2025.",
+   "Renovación del contrato de formador de mercado con BTG Pactual por un año adicional hasta agosto de 2027."
+  ],
+  "resumen": "Fibra EXI concluyó el tercer trimestre de 2026 con la adquisición de la autopista Salamanca-León (CIBSA) y una emisión subsecuente de certificados por 277.3 millones, cuyos recursos se usaron para prepagar deuda. Los ingresos de las concesiones crecieron a Ps. 4,357,889 miles en los primeros nueve meses, impulsados por la incorporación de CIBSA y el alza en AQSA. La utilidad neta acumulada fue de Ps. 683,057 miles. Se pagó una distribución de Ps. 0.4217 por certificado en mayo de 2026.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_3_121875-261104-bc5bfc59_1793832948601.pdf"
  },
  "nombre": "Fibra EXI",
  "precio": {
-  "fecha": "2026-12-15T13:57",
+  "fecha": "2026-12-16T08:48",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.28
+  "valor": 17.0
  },
  "rendimiento": null,
  "serie": "21",

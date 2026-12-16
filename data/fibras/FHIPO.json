@@ -150,14 +150,61 @@
  "cbfis": 373350259,
  "clave": "FHIPO",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "Ps. 5,081.7 millones",
+   "distribucion_por_cbfi": "Ps. 0.356",
+   "ingresos": "Ps. 280.3 millones",
+   "ltv": "55.05%"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.356,
   "doc_id": 250239,
   "fecha": "2026-10-29T16:36",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Índice de capitalización",
+    "valor": "62.4%"
+   },
+   {
+    "nombre": "Índice de deuda a capital (balance)",
+    "valor": "0.6x"
+   },
+   {
+    "nombre": "Índice de deuda a capital (consolidado)",
+    "valor": "1.2x"
+   },
+   {
+    "nombre": "Cartera vencida consolidada",
+    "valor": "5.86%"
+   },
+   {
+    "nombre": "Cobertura de reservas sobre cartera vencida",
+    "valor": "0.56x"
+   },
+   {
+    "nombre": "Cobertura de reservas sobre pérdida esperada",
+    "valor": "1.37x"
+   },
+   {
+    "nombre": "Saldo total de la cartera consolidada",
+    "valor": "Ps. 14,845.2 millones"
+   },
+   {
+    "nombre": "Número de créditos totales",
+    "valor": "40,652"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Distribución estimada del 3T26 de Ps. 0.356 por CBFI, con rendimiento anualizado de 10.3%.",
+   "Margen financiero del 57.5% sobre ingresos por intereses, +0.7 pp vs 3T25.",
+   "Margen financiero ajustado por reservas del 47.1%, +10.8 pp vs 3T25.",
+   "Cartera consolidada de Ps. 14,845.2 millones con 40,652 créditos, -3.9% vs 2T26.",
+   "Índice de capitalización de 62.4% y deuda a capital en balance de 0.6x; consolidado 1.2x.",
+   "Exposición a tasas flotantes de la deuda consolidada de 28.8%."
+  ],
+  "resumen": "FHipo cerró el 3T26 con una distribución estimada de Ps. 0.356 por CBFI, equivalente a un rendimiento anualizado de 10.3%. El margen financiero como porcentaje de los ingresos por intereses fue de 57.5%, un incremento de 0.7 puntos porcentuales respecto al 3T25, mientras que el margen financiero ajustado por reservas alcanzó 47.1%, un crecimiento de 10.8 puntos porcentuales. La cartera consolidada disminuyó 3.9% respecto al 2T26, ubicándose en Ps. 14,845.2 millones con 40,652 créditos, debido principalmente a la amortización natural del portafolio. El índice de capitalización se mantuvo en 62.4% y el índice de deuda a capital en balance fue de 0.6x.",
   "url": "https://www.biva.mx/storage/information-send/IFTRIM/BINVEX/ReporteTrimestral_3T_2026_FHIPO_2061_1793313400683.pdf"
  },
  "nombre": "FHipo",
@@ -167,7 +214,11 @@
   "simbolo": "FHIPO14.MX",
   "valor": 14.34
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 1.424,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 9.93
+ },
  "serie": "14",
  "sitio": "http://www.fhipo.com/",
  "tipo": "Hipotecaria"

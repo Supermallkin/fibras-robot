@@ -127,14 +127,66 @@
  "cbfis": 53444497,
  "clave": "FIBRAUP",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "Ps. 2,006,175,215",
+   "ffo": "Ps. 12,605,497",
+   "ingresos": "Ps. 71,868,776",
+   "ltv": "33.65%",
+   "margen_noi": "92.7%",
+   "noi": "Ps. 66,644,092",
+   "ocupacion": "100%",
+   "plazo_contratos": "5.4 años",
+   "valor_propiedades": "Ps. 5,165,321,231"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205487,
   "fecha": "2026-10-27T17:54",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Reembolso de capital aprobado (segundo pago)",
+    "valor": "US$0.55 por CBFI (US$27.9 millones)"
+   },
+   {
+    "nombre": "Nuevo reembolso de capital aprobado",
+    "valor": "US$0.11 por CBFI (US$5.6 millones)"
+   },
+   {
+    "nombre": "Pérdida cambiaria del trimestre",
+    "valor": "Ps. 43,699,380"
+   },
+   {
+    "nombre": "Pérdida cambiaria no realizada",
+    "valor": "Ps. 42,545,082"
+   },
+   {
+    "nombre": "UAFIDA del trimestre",
+    "valor": "Ps. 38,022,807"
+   },
+   {
+    "nombre": "Tasa promedio de deuda",
+    "valor": "5.64%"
+   },
+   {
+    "nombre": "Índice de cobertura",
+    "valor": "5.39 veces"
+   },
+   {
+    "nombre": "Índice de apalancamiento",
+    "valor": "4.59 veces"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos operativos totales de Ps.71,868,776 en el 3T26, una disminución de 3.4% en pesos pero un crecimiento de 4.7% en dólares (US$4,142,772).",
+   "Ingreso operativo neto por arrendamiento de Ps.66,644,092, con margen ION de 92.7% vs. 93.4% en 3T25.",
+   "FFO del trimestre de Ps.12,605,497, equivalente a Ps.0.236 por CBFI (Ps.0.248 con derechos económicos).",
+   "Pérdida neta de Ps.29,939,586 en el 3T26, comparada con utilidad neta de Ps.147,258,274 en 3T25, por pérdida cambiaria y ausencia de ingreso no recurrente.",
+   "Ocupación del portafolio del 100% al cierre del trimestre, con plazo promedio de contratos de 5.4 años y todos denominados en dólares.",
+   "El Comité Técnico aprobó el segundo pago del reembolso de capital por US$0.55 por CBFI (US$27.9 millones) y un nuevo reembolso de US$0.11 por CBFI (US$5.6 millones)."
+  ],
+  "resumen": "Fibra Upsite reportó resultados operativos estables en el 3T26, con ingresos operativos totales de Ps.71,868,776, una disminución de 3.4% en pesos explicada por el efecto cambiario, aunque en dólares crecieron 4.7%. El ingreso operativo neto por arrendamiento fue de Ps.66,644,092 con margen de 92.7%, y el FFO alcanzó Ps.12,605,497 (Ps.0.236 por CBFI). La pérdida neta del trimestre fue de Ps.29,939,586, principalmente por una pérdida cambiaria no realizada de Ps.42,545,082 y la ausencia del ingreso no recurrente por recuperación de cuentas incobrables registrado en el 3T25. La ocupación se mantuvo en 100% y el Comité Técnico aprobó reembolsos de capital por US$0.55 y US$0.11 por CBFI.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAUP_2026_3_121553-261027-5cf5bfed_1793145242130.pdf"
  },
  "nombre": "Fibra Upsite",

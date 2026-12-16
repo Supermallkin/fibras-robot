@@ -141,26 +141,72 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 41428625755,
+ "capitalizacion": 42033579797,
  "cbfis": 429045420,
  "clave": "NEXT",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "area_rentable": "8.2 millones de m²",
+   "ocupacion": "97.8%",
+   "propiedades": "222 propiedades (446 edificios)"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": null,
   "doc_id": 205440,
   "fecha": "2026-10-26T15:10",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Cap rate estabilizado portafolio Saturno",
+    "valor": "9.0%"
+   },
+   {
+    "nombre": "Cap rate estabilizado en desarrollo portafolio Saturno",
+    "valor": "7.25%"
+   },
+   {
+    "nombre": "Yield on cost en desarrollo portafolio Saturno",
+    "valor": "10%"
+   },
+   {
+    "nombre": "Valor de la operación portafolio Saturno",
+    "valor": "Ps. $9,445 millones"
+   },
+   {
+    "nombre": "Composición del pago portafolio Saturno",
+    "valor": "17% en efectivo, 44% con CBFIs y 39% de deuda asumida"
+   },
+   {
+    "nombre": "Incremento de deuda total vs. 2T26",
+    "valor": "Ps. $6,804.2 millones"
+   },
+   {
+    "nombre": "Intercambio de bonos internacionales",
+    "valor": "~US$ 1.1 mil millones"
+   },
+   {
+    "nombre": "Nuevos bonos internacionales",
+    "valor": "2036 (US$ 573 mm) y 2056 (US$ 544 mm)"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Adquisición del portafolio Saturno (Tulte Park II y Tulti Park V) finalizada el 30 de septiembre de 2026 por Ps. $9,445 millones; ingresos se consolidan en 4T26.",
+   "Consolidación en 3T26 de los ingresos de las adquisiciones Atlas (cap rate 8.94%) y Triple Home Run (cap rate estabilizado 9.32%).",
+   "Incremento en la distribución de 6.8% vs. 2T26; pago el 09 de noviembre de 2026.",
+   "Crecimiento en AFFO Controlado de 12.3% vs. 2T26 por consolidación de THR y Atlas.",
+   "Deuda total aumentó Ps. $6,804.2 millones vs. 2T26.",
+   "Intercambio de bonos internacionales 2032, 2034, 2044 y 2056 por ~US$ 1.1 mil millones en dos nuevos bonos: 2036 (US$ 573 mm) y 2056 (US$ 544 mm)."
+  ],
+  "resumen": "Fibra NEXT consolidó en el 3T26 los ingresos de las adquisiciones Atlas y Triple Home Run, y finalizó la adquisición del portafolio Saturno, cuyos ingresos se consolidarán en el 4T26. La distribución aumentó 6.8% vs. 2T26 y el AFFO Controlado creció 12.3% vs. 2T26. La deuda total aumentó Ps. $6,804.2 millones vs. 2T26, principalmente por la asunción de deuda de Saturno, el fondeo de desarrollos y el financiamiento de IVA. En octubre de 2026 se realizó el intercambio de bonos internacionales por ~US$ 1.1 mil millones, extendiendo el vencimiento promedio de la deuda en aproximadamente 2 años.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_3_121471-261026-24e1584b_1793049022351.pdf"
  },
  "nombre": "Fibra Next",
  "precio": {
-  "fecha": "2026-12-15T14:58",
+  "fecha": "2026-12-16T08:30",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 96.56
+  "valor": 97.97
  },
  "rendimiento": null,
  "serie": "25",

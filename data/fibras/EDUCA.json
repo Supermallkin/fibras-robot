@@ -150,14 +150,69 @@
  "cbfis": 1227773165,
  "clave": "EDUCA",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. 802,940 miles",
+   "area_rentable": "632,655 m²",
+   "deuda_total": "Ps. 10,405,628 miles (deuda financiera no circulante neta)",
+   "distribucion_por_cbfi": "Ps. 0.653986",
+   "ffo": "Ps. 817,965 miles",
+   "ingresos": "Ps. 1,111,111 miles",
+   "margen_noi": "87.04%",
+   "noi": "Ps. 967,106 miles",
+   "ocupacion": "100%",
+   "plazo_contratos": "15 años forzosos",
+   "propiedades": "77 inmuebles",
+   "valor_propiedades": "Ps. 42,036,445 miles"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.653986,
   "doc_id": 205635,
   "fecha": "2026-10-30T11:52",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "1,227,762,833"
+   },
+   {
+    "nombre": "Contratos de arrendamiento",
+    "valor": "41"
+   },
+   {
+    "nombre": "Arrendatarios",
+    "valor": "5"
+   },
+   {
+    "nombre": "Superficie adquirida en Silao",
+    "valor": "50.66 hectáreas"
+   },
+   {
+    "nombre": "Precio de adquisición del inmueble",
+    "valor": "Ps. 468,000 miles"
+   },
+   {
+    "nombre": "Monto de emisión BVS Serie 26",
+    "valor": "Ps. 3,999,999 miles"
+   },
+   {
+    "nombre": "Demanda de BVS Serie 26",
+    "valor": "1.79 veces el monto colocado"
+   },
+   {
+    "nombre": "Participación de Nacer Global en CBFIs",
+    "valor": "64.14%"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos por arrendamiento del 3T26 disminuyeron 0.84% anual a $1,111,111 miles.",
+   "NOI del 3T26 fue de $967,106 miles, una ligera baja de 0.02% anual; margen NOI de 87.04%.",
+   "AFFO del 3T26 creció 2.04% a $802,940 miles, equivalente a $0.653986 por CBFI.",
+   "Se emitió BVS Serie 26 por $3,999,999 miles, con demanda de 1.79 veces el monto colocado.",
+   "Se adquirió un inmueble de 50.66 hectáreas en Silao, Guanajuato, por $468,000 miles más gastos de $17,876 miles.",
+   "Se aprobó un fondo de recompra de CBFIs por hasta $100,000 miles y una emisión de CBFIs en tesorería por hasta $500,000 miles."
+  ],
+  "resumen": "En el 3T26, Fibra Educa reportó ingresos por arrendamiento de $1,111,111 miles, una disminución de 0.84% anual, debido principalmente a la reducción temporal de rentas por reconversión de activos. El NOI fue de $967,106 miles, prácticamente sin cambio (-0.02%), con un margen NOI de 87.04%. El AFFO aumentó 2.04% a $802,940 miles, impulsado por el desempeño operativo. La compañía realizó una emisión de Bonos Vinculados a la Sostenibilidad por $3,999,999 miles y adquirió un terreno en Silao, Guanajuato. Se anunció la distribución más alta desde el inicio de operaciones, con un pago por CBFI de $0.653986.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_3_121791-261030-9571dce8_1793382766402.pdf"
  },
  "nombre": "Fibra Educa",
@@ -167,7 +222,11 @@
   "simbolo": "EDUCA18.MX",
   "valor": 50.0
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 2.6159,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 5.23
+ },
  "serie": "18",
  "sitio": "http://fibraeduca.com/",
  "tipo": "Inmobiliaria"

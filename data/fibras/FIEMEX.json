@@ -42,14 +42,58 @@
  "cbfis": 43608448,
  "clave": "FIEMEX",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "propiedades": "12 centrales de ciclo combinado y 1 central eólica"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205565,
   "fecha": "2026-10-29T10:18",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Pérdida integral al 30 de septiembre de 2026",
+    "valor": "USD$135,001"
+   },
+   {
+    "nombre": "Deuda adicional contratada (Financiamiento CAPEX)",
+    "valor": "USD$300,000"
+   },
+   {
+    "nombre": "Línea de crédito contingente (Financiamiento Capex LC)",
+    "valor": "hasta USD$100,000"
+   },
+   {
+    "nombre": "Distribución FIEMEX 25-2D (reembolso de capital)",
+    "valor": "USD$64,099"
+   },
+   {
+    "nombre": "Distribución FIEMEX 25D (reembolso de capital)",
+    "valor": "USD$68,856"
+   },
+   {
+    "nombre": "Pago de Iberdrola al fideicomiso por defectos físicos",
+    "valor": "USD$111,000"
+   },
+   {
+    "nombre": "Pago de Enertek a Iberdrola por controversias PPAs",
+    "valor": "USD$8,006,582.64 más IVA"
+   },
+   {
+    "nombre": "Pago de MDN a Iberdrola por controversias PPAs",
+    "valor": "USD$27,993,417.36 más IVA"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "El 30 de enero de 2026 el fideicomiso incurrió en deuda adicional por USD$300,000 para CAPEX y capital de trabajo.",
+   "El 15 de junio de 2026 se celebró una línea de crédito contingente por hasta USD$100,000 para cartas de crédito stand-by, sin disposiciones al 30 de septiembre de 2026.",
+   "El 13 de marzo de 2026 se pagó una distribución por reembolso de capital: USD$64,099 (FIEMEX 25-2D) y USD$68,856 (FIEMEX 25D).",
+   "Iberdrola pagó USD$111,000 al fideicomiso por reclamaciones de defectos físicos de activos adquiridos.",
+   "Enertek y MDN pagaron a Iberdrola USD$8,006,582.64 y USD$27,993,417.36, respectivamente, más IVA, por controversias de PPAs.",
+   "La multa de MDN se resolvió con una nueva resolución de la CNE por MXN$17,376,000, pagada en junio de 2026, concluyendo el asunto."
+  ],
+  "resumen": "Fibra FIEMEX, Fibra E de energía, reporta el periodo enero-septiembre de 2026 con una pérdida integral de USD$135,001. En el trimestre destacan la contratación de deuda adicional por USD$300,000 para CAPEX y capital de trabajo, y una línea de crédito contingente por hasta USD$100,000 para cartas de crédito stand-by, sin disposiciones al cierre. Se realizó una distribución de efectivo por reembolso de capital el 13 de marzo de 2026: USD$64,099 para FIEMEX 25-2D y USD$68,856 para FIEMEX 25D. Se firmaron acuerdos con Iberdrola que incluyeron un pago de USD$111,000 al fideicomiso y pagos de Enertek y MDN a Iberdrola por controversias de PPAs. La multa de MDN quedó concluida tras pagarse MXN$17,376,000 en junio de 2026.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_3_121670-261029-a2dc7ec2_1793290704519.pdf"
  },
  "nombre": "Fiemex",

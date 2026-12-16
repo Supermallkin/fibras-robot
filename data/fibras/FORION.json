@@ -145,14 +145,59 @@
  "cbfis": 5831682,
  "clave": "FORION",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "distribucion_por_cbfi": "Ps. 8.5886436487581",
+   "ingresos": "Ps. 269,000,000 por dividendos y Ps. 2,498,356,205 por cambios en el valor razon"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": 8.5886436487581,
   "doc_id": 250337,
   "fecha": "2026-10-30T14:47",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Gastos del Fideicomiso (acumulado al 30 de septiembre de 202",
+    "valor": "Ps. 96,226,631"
+   },
+   {
+    "nombre": "Resultado integral de financiamiento",
+    "valor": "Ps. (117,758,027)"
+   },
+   {
+    "nombre": "Resultado neto del periodo",
+    "valor": "Ps. 2,553,371,547"
+   },
+   {
+    "nombre": "Distribuciones recibidas desde Sociedades Elegibles (total h",
+    "valor": "Ps. 3,191,966,943.08"
+   },
+   {
+    "nombre": "Distribuciones a Tenedores (total histórico)",
+    "valor": "Ps. 2,364,500,000.00"
+   },
+   {
+    "nombre": "Peaje no percibido por AGSA durante la toma (estimado por pe",
+    "valor": "más de 400 millones de pesos"
+   },
+   {
+    "nombre": "Monto total emitido (CBFEs iniciales y adicionales)",
+    "valor": "Ps. 50,000,000,000.00"
+   },
+   {
+    "nombre": "Límite máximo de apalancamiento",
+    "valor": "50% del valor contable de los activos del Patrimonio del Fideicomiso"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Cuarto ejercicio de derechos: 1,457,848 CBFEs suscritos y pagados por Ps. 1,401,356,390 el 28 de abril de 2026.",
+   "Adquisición del 99.9999% de Concesionaria Autopista Libramiento Hermosillo, con 35.2 km en camino abierto y 6.0 km en estructuras y entronques.",
+   "Nuevo contrato de crédito con Banco Multiva por hasta Ps. 2,500,000,000, suscrito el 29 de abril de 2026.",
+   "Distribución a tenedores el 25 de septiembre de 2026 por Ps. 50,000,000, equivalente a Ps. 8.5886436487581 por CBFE.",
+   "Incidente de inejecución 9/2026 resuelto el 22 de julio de 2026: se ordena devolver el dinero indebidamente percibido durante el rescate carretero de AGSA.",
+   "CBFEs en circulación: 5,831,682; CBFEs en tesorería: 44,168,318."
+  ],
+  "resumen": "Fibra Orión reportó un desempeño operativo estable en el tercer trimestre de 2026, con sus activos carreteros y el parque eólico operando conforme a los parámetros técnicos y contractuales previstos. En el trimestre se concretó el cuarto ejercicio de derechos por 1,457,848 CBFEs, con recursos por Ps. 1,401,356,390, y se adquirió el 99.9999% de Concesionaria Autopista Libramiento Hermosillo, además de prepagar el crédito de 2023. Se firmó un nuevo contrato de crédito por hasta Ps. 2,500 millones. Persiste la controversia de AGSA: el 22 de julio de 2026 se resolvió el incidente de inejecución 9/2026 ordenando la devolución de recursos, pero el peaje no percibido, estimado en más de 400 millones de pesos, aún no se ha restituido. El 25 de septiembre de 2026 se distribuyeron Ps. 50,000,000 a tenedores, equivalentes a Ps. 8.5886436487581 por CBFE.",
   "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_3T_2026-09-30_FORION_4235_1793393295859.pdf"
  },
  "nombre": "Fibra Orión",

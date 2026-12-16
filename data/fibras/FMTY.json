@@ -146,28 +146,90 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 84657788769,
+ "capitalizacion": 84352715656,
  "cbfis": 5084551878,
  "clave": "FMTY",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. 1,026.2 millones",
+   "area_rentable": "5,577,288 m2",
+   "deuda_total": "Ps. 39,141.8 millones",
+   "distribucion_por_cbfi": "Ps. 0.2124",
+   "ffo": "Ps. 1,175.6 millones",
+   "ingresos": "Ps. 1,881.3 millones",
+   "ltv": "33.4%",
+   "margen_noi": "86.0%",
+   "nav_por_cbfi": "Ps. 13.57",
+   "noi": "Ps. 1,618.7 millones",
+   "ocupacion": "93.9%",
+   "plazo_contratos": "3.9 años",
+   "propiedades": "382",
+   "renta_promedio": "US$6.7 en naves industriales",
+   "valor_propiedades": "Ps. 102,361.4 millones"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.2124,
   "doc_id": 205648,
   "fecha": "2026-10-30T15:04",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "4,804,828.304 miles"
+   },
+   {
+    "nombre": "Actividad de arrendamiento industrial",
+    "valor": "237,354 m2"
+   },
+   {
+    "nombre": "Plazo promedio de arrendamiento industrial",
+    "valor": "3.5 años"
+   },
+   {
+    "nombre": "Lease spreads en renovaciones industriales",
+    "valor": "cercanos al 15%"
+   },
+   {
+    "nombre": "Reserva territorial Fibra Mty",
+    "valor": "1,210,765 m2"
+   },
+   {
+    "nombre": "Reserva territorial potencial Fibra Macquarie",
+    "valor": "aproximadamente 765,200 m2"
+   },
+   {
+    "nombre": "Tasa de retención de ingresos",
+    "valor": "84.1%"
+   },
+   {
+    "nombre": "CAPEX en propiedades de inversión (9M26)",
+    "valor": "Ps. 410.2 millones"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Adquisición del 80.69% de Fibra Macquarie el 29 de mayo de 2026, consolidando 246 propiedades industriales y 8 comerciales.",
+   "Lanzamiento de la segunda OPA por hasta el 100% de los CBFIs restantes de Fibra Macquarie, ofreciendo 3.20 CBFIs de Fibra Mty o Ps. 44.00 en efectivo por CBFI.",
+   "Ingresos totales de Ps. 1,881.3 millones, un incremento de 124.1% respecto al 3T25.",
+   "Margen de ION de 86.0% y margen de UAFIDA ajustada de 77.7%, afectados por la consolidación de Fibra Macquarie; excluyendo este efecto, los márgenes serían 90.5% y 82.4%.",
+   "Distribución total de Ps. 1,020.7 millones, equivalente a Ps. 0.2124 por CBFI, incluyendo el 100% del AFFO de Fibra Mty y el 98.6% del AFFO de Fibra Macquarie.",
+   "Nivel de endeudamiento de 33.4%, dentro del rango objetivo de 25%-35%, con una tasa de interés promedio ponderada de 5.2% y plazo promedio de 3.2 años."
+  ],
+  "resumen": "Fibra Mty cerró el 3T26 con un crecimiento significativo tras la adquisición del control de Fibra Macquarie, consolidando su portafolio a 382 propiedades y un ABR de 5,577,288 m2. Los ingresos totales alcanzaron Ps. 1,881.3 millones, un aumento de 124.1% anual, mientras que el ION y la UAFIDA ajustada crecieron 110.2% y 106.1%, respectivamente. La ocupación se ubicó en 93.9%, y se lanzó una segunda OPA por el resto de Fibra Macquarie para avanzar en la internalización de su administración. El nivel de endeudamiento subió a 33.4% y se distribuyeron Ps. 1,020.7 millones, equivalentes a Ps. 0.2124 por CBFI.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_3_121817-261030-d9d85f65_1793394273429.pdf"
  },
  "nombre": "Fibra Mty",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:50",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.65
+  "valor": 16.59
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 0.8496,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 5.12
+ },
  "serie": "14",
  "sitio": "http://www.fibramty.com/",
  "tipo": "Inmobiliaria"

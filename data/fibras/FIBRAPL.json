@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 144966954539,
+ "capitalizacion": 144399765074,
  "cbfis": 1668204310,
  "clave": "FIBRAPL",
  "ficha": {
@@ -211,10 +211,10 @@
  },
  "nombre": "Fibra Prologis",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:49",
   "moneda": "MXN",
   "simbolo": "FIBRAPL14.MX",
-  "valor": 86.9
+  "valor": 86.56
  },
  "rendimiento": null,
  "serie": "14",

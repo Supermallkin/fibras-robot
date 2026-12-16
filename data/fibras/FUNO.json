@@ -141,28 +141,84 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 136738903186,
+ "capitalizacion": 134819491294,
  "cbfis": 3838823784,
  "clave": "FUNO",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. 2,674.1 millones",
+   "deuda_total": "Ps. 156,382.2 millones",
+   "distribucion_por_cbfi": "Ps. 0.6800",
+   "ffo": "Ps. 2,788.6 millones",
+   "ingresos": "Ps. 8,397.0 millones",
+   "margen_noi": "84.1%",
+   "noi": "Ps. 6,374.2 millones",
+   "ocupacion": "95.6%",
+   "renta_promedio": "Ps. 211.9 por m2"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.68,
   "doc_id": 205532,
   "fecha": "2026-10-28T15:06",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "3,838,823,784 CBFIs"
+   },
+   {
+    "nombre": "FFO por CBFI",
+    "valor": "Ps. 0.7264"
+   },
+   {
+    "nombre": "AFFO por CBFI",
+    "valor": "Ps. 0.6966"
+   },
+   {
+    "nombre": "Rentas por cobrar netas",
+    "valor": "Ps. 2,809.4 millones"
+   },
+   {
+    "nombre": "GLA desocupado (excluyendo In Service)",
+    "valor": "555,483 m2"
+   },
+   {
+    "nombre": "GLA In Service",
+    "valor": "159,191 m2"
+   },
+   {
+    "nombre": "Diez arrendatarios más grandes (% GLA)",
+    "valor": "21.9%"
+   },
+   {
+    "nombre": "Empleados",
+    "valor": "368 empleados"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos totales de Ps. 8,397.0 millones, +6.0% vs. 2T26 y +11.6% vs. 3T25.",
+   "Ocupación total del portafolio operativo de 95.6%, -10 pbs vs. 2T26; comercial 94.1%, oficinas 79.7%, otros 99.3%, industrial 97.8% e In Service 60.8%.",
+   "NOI de Ps. 6,374.2 millones, +8.0% vs. 2T26 y +14.2% vs. 3T25; margen NOI de 84.1% sobre ingresos de propiedades.",
+   "FFO de Ps. 2,788.6 millones (+8.9% vs. 2T26) y AFFO de Ps. 2,674.1 millones (+7.9% vs. 2T26).",
+   "Distribución trimestral de Ps. 2,610.4 millones o Ps. 0.6800 por CBFI, 97.6% del AFFO, pagadera el 9 de noviembre de 2026.",
+   "Deuda total de Ps. 156,382.2 millones, vs. Ps. 148,876.2 millones en el trimestre anterior, por consolidación de deuda de NEXT y emisiones de bonos."
+  ],
+  "resumen": "Fibra Uno reportó ingresos totales de Ps. 8,397.0 millones en el 3T26, un incremento de 6.0% vs. el 2T26 y de 11.6% vs. el 3T25, impulsado por la consolidación de Fibra NEXT, ingresos variables y ajustes por inflación. La ocupación total del portafolio operativo fue de 95.6%, una disminución de 10 pbs respecto al trimestre anterior, con desempeño mixto por segmento. El NOI alcanzó Ps. 6,374.2 millones, con un margen de 84.1% sobre ingresos de propiedades, y el FFO fue de Ps. 2,788.6 millones, un aumento de 8.9% trimestral. La distribución trimestral fue de Ps. 0.6800 por CBFI, equivalente al 97.6% del AFFO generado.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FUNO_2026_3_121617-261028-61c98deb_1793221589489.pdf"
  },
  "nombre": "Fibra Uno",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:52",
   "moneda": "MXN",
   "simbolo": "FUNO11.MX",
-  "valor": 35.62
+  "valor": 35.12
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 2.72,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 7.74
+ },
  "serie": "11",
  "sitio": "http://funo.mx/",
  "tipo": "Inmobiliaria"

@@ -150,14 +150,59 @@
  "cbfis": 679104613,
  "clave": "XFRA",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "ingresos": "$456.7 millones de pesos",
+   "valor_propiedades": "$15,353.9 millones de pesos"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 250287,
   "fecha": "2026-10-30T11:15",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Activos totales al 30 de septiembre de 2026",
+    "valor": "$16,286.1 millones de pesos"
+   },
+   {
+    "nombre": "Pasivos totales al 30 de septiembre de 2026",
+    "valor": "$841.7 millones de pesos"
+   },
+   {
+    "nombre": "Patrimonio al 30 de septiembre de 2026",
+    "valor": "$15,444.5 millones de pesos"
+   },
+   {
+    "nombre": "Efectivo y equivalentes al 30 de septiembre de 2026",
+    "valor": "$865.3 millones de pesos"
+   },
+   {
+    "nombre": "CBFEs Serie A en circulación",
+    "valor": "679,104,513 CBFEs Serie A"
+   },
+   {
+    "nombre": "CBFEs Serie A en tesorería",
+    "valor": "920,895,487 CBFEs Serie A"
+   },
+   {
+    "nombre": "Participación en Agua de Puebla",
+    "valor": "25.15% del capital social"
+   },
+   {
+    "nombre": "Capacidad de generación de PemCorp",
+    "valor": "aproximadamente 131.7 MW"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos del trimestre por $456.7 millones, integrados principalmente por dividendos de sociedades promovidas por $486.1 millones y una disminución en el valor razonable de activos financieros de $30.4 millones.",
+   "Utilidad neta del trimestre de $451.9 millones, frente a una pérdida de $30.9 millones en el 3T25.",
+   "Gastos de administración y mantenimiento del trimestre por $20.8 millones, menores a los $23.3 millones del 3T25.",
+   "Al 30 de septiembre de 2026, los activos totales sumaron $16,286.1 millones, un aumento de 2.8% anual.",
+   "El pasivo total se redujo a $841.7 millones, desde $1,494.7 millones en septiembre de 2025, principalmente por el pago del precio contingente de Sociedades Huinalá.",
+   "El patrimonio ascendió a $15,444.5 millones, comparado con $14,352.8 millones en septiembre de 2025."
+  ],
+  "resumen": "En el 3T26 el fideicomiso reportó ingresos por $456.7 millones, principalmente por dividendos de sociedades promovidas por $486.1 millones, compensados por una disminución en el valor razonable de activos financieros de $30.4 millones. Los gastos de administración y mantenimiento fueron de $20.8 millones, con un resultado de financiamiento favorable de $15.5 millones y una participación en resultados de asociadas de $0.5 millones. El resultado neto del trimestre fue una utilidad de $451.9 millones, comparado con una pérdida de $30.9 millones en el 3T25. Al 30 de septiembre de 2026, los activos totales ascendieron a $16,286.1 millones, un incremento de 2.8% respecto al mismo periodo de 2025, mientras que el pasivo disminuyó a $841.7 millones y el patrimonio aumentó a $15,444.5 millones.",
   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_XFRA_F4640_1793380536171.pdf"
  },
  "nombre": "Xinfra Fibra E",

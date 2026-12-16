@@ -150,14 +150,58 @@
  "cbfis": 472698649,
  "clave": "INFRAEX",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "distribucion_por_cbfi": "$0.52 por CBFE Serie B"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.52,
   "doc_id": 205558,
   "fecha": "2026-10-28T18:22",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Fondos en fideicomiso",
+    "valor": "$197.6 MDP"
+   },
+   {
+    "nombre": "Participación en Promovidas",
+    "valor": "$240.0 MDP"
+   },
+   {
+    "nombre": "Gastos de operación del trimestre",
+    "valor": "$17.8 MDP"
+   },
+   {
+    "nombre": "Resultado neto del trimestre",
+    "valor": "($10.3) MDP"
+   },
+   {
+    "nombre": "Distribuciones acumuladas 2026",
+    "valor": "$984.8 MDP"
+   },
+   {
+    "nombre": "Participación en Proyecto Vialidad",
+    "valor": "90.00%"
+   },
+   {
+    "nombre": "Participación en Proyecto Durango",
+    "valor": "50.59%"
+   },
+   {
+    "nombre": "Participación en Proyecto Michoacán",
+    "valor": "50.59%"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Pérdida neta de $10.3 MDP en el 3T26, afectada por pago de ISR de $105.9 MDP y actualización/recargos de $130.7 MDP por revisión del SAT del ejercicio 2018.",
+   "Participación en Promovidas de $240.0 MDP, un aumento de 36.1% vs. 3T25.",
+   "Distribución de $0.52 por CBFE Serie B ($245.8 MDP) pagada el 9 de septiembre de 2026.",
+   "Distribuciones acumuladas al 3T26 de $984.8 MDP ($2.08 por CBFE), récord para el mismo periodo en los últimos 4 años.",
+   "Fondos en fideicomiso de $197.6 MDP al cierre de septiembre, una disminución neta de $102.6 MDP vs. 2T26.",
+   "Gastos de operación del trimestre de $17.8 MDP, una disminución de 13.5% vs. 3T25."
+  ],
+  "resumen": "En el 3T26, Fibra Infraex reportó una pérdida neta de $10.3 MDP, principalmente por un evento extraordinario derivado del cierre de revisión de gabinete del SAT del ejercicio 2018, que implicó un pago de ISR de $105.9 MDP más actualización y recargos de $130.7 MDP. La participación en Promovidas ascendió a $240.0 MDP, un incremento de 36.1% contra el 3T25. Se realizó una distribución de $0.52 por CBFE Serie B, equivalente a $245.8 MDP, pagada el 9 de septiembre de 2026. Acumulado al cierre de septiembre, las distribuciones suman $984.8 MDP ($2.08 por CBFE), cifra récord para el mismo periodo de los últimos cuatro años. Los fondos en fideicomiso disminuyeron a $197.6 MDP, una reducción neta de $102.6 MDP respecto al 2T26.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_3_121655-261028-5c3e81ae_1793233340308.pdf"
  },
  "nombre": "Fibra Infraex",

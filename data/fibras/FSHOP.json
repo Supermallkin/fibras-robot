@@ -150,24 +150,81 @@
  "cbfis": 677498809,
  "clave": "FSHOP",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "area_rentable": "695,226 m2",
+   "distribucion_por_cbfi": "$0.2119 por CBFI",
+   "ffo": "$209.32 millones de pesos",
+   "ingresos": "$704.45 millones de pesos",
+   "margen_noi": "74.45%",
+   "noi": "$524.44 millones de pesos",
+   "ocupacion": "94%",
+   "plazo_contratos": "aproximadamente 5 años",
+   "propiedades": "19 Bienes Inmuebles en operación",
+   "valor_propiedades": "$31,066 millones de pesos"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.2119,
   "doc_id": 205321,
   "fecha": "2026-10-20T12:03",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA",
+    "valor": "$504.44 millones de pesos"
+   },
+   {
+    "nombre": "Utilidad neta ajustada",
+    "valor": "$202.52 millones de pesos"
+   },
+   {
+    "nombre": "Crecimiento utilidad neta ajustada",
+    "valor": "23.19%"
+   },
+   {
+    "nombre": "Ocupación portafolio estabilizado",
+    "valor": "96%"
+   },
+   {
+    "nombre": "Distribución anualizada",
+    "valor": "$0.8476 por CBFI"
+   },
+   {
+    "nombre": "Energía renovable",
+    "valor": "46.9%"
+   },
+   {
+    "nombre": "Reducción intensidad energética",
+    "valor": "10.9%"
+   },
+   {
+    "nombre": "Contratos firmados",
+    "valor": "2,100"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos consolidados alcanzaron un máximo histórico de $704.45 millones de pesos, +7.33% anual.",
+   "NOI de $524.44 millones de pesos con margen de 74.45%; EBITDA de $504.44 millones.",
+   "FFO de $209.32 millones de pesos, +23.03% anual, equivalente a $0.2119 por CBFI.",
+   "Ocupación promedio del portafolio de 94%; ocupación del portafolio estabilizado de 96%.",
+   "Dos financiamientos aprobados: crédito sindicado BBVA por hasta $7,300 millones y Banco del Bajío por $1,250 millones, a formalizar en noviembre.",
+   "Fitch Ratings elevó la calificación de largo plazo a AA-(mex) con perspectiva estable."
+  ],
+  "resumen": "FibraShop reportó en el 3T26 ingresos consolidados récord de $704.45 millones de pesos, un crecimiento anual de 7.33%, con un NOI de $524.44 millones y margen de 74.45%. El FFO alcanzó $209.32 millones (+23.03% anual) y la utilidad neta ajustada creció 23.19% a $202.52 millones. La ocupación promedio del portafolio fue de 94% (96% en portafolio estabilizado). Se aprobaron dos financiamientos para refinanciar deuda y Fitch elevó la calificación a AA-(mex). El Comité Técnico decretó una distribución de $0.2119 por CBFI.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_3_121252-261020-af8f82e0_1792519423319.pdf"
  },
  "nombre": "Fibra Shop",
  "precio": {
-  "fecha": "2026-12-15T14:51",
+  "fecha": "2026-12-16T08:48",
   "moneda": "MXN",
   "simbolo": "FSHOP13.MX",
   "valor": 12.5
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 0.8476,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 6.78
+ },
  "serie": "13",
  "sitio": "http://www.fibrashop.mx/",
  "tipo": "Inmobiliaria"

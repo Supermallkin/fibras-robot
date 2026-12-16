@@ -146,26 +146,76 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 46500105167,
+ "capitalizacion": 46532577308,
  "cbfis": 1623607024,
  "clave": "DANHOS",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "Ps. 1,178 millones",
+   "area_rentable": "1,321,900 m2",
+   "distribucion_por_cbfi": "Ps. 0.45 por CBFI",
+   "ingresos": "Ps. 2,063 millones",
+   "noi": "Ps. 1,599 millones",
+   "ocupacion": "90.2%",
+   "propiedades": "18 propiedades en operación"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": 0.45,
   "doc_id": 205391,
   "fecha": "2026-10-22T16:51",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "ARB total portafolio operación y desarrollo",
+    "valor": "1,533,501 m2"
+   },
+   {
+    "nombre": "Ocupación portafolio total operación y desarrollo",
+    "valor": "88.9%"
+   },
+   {
+    "nombre": "ARB portafolio en desarrollo",
+    "valor": "211,581 m2"
+   },
+   {
+    "nombre": "Ocupación portafolio en desarrollo",
+    "valor": "80.4%"
+   },
+   {
+    "nombre": "Cajones de estacionamiento portafolio en operación",
+    "valor": "36,195"
+   },
+   {
+    "nombre": "Variación AFFO vs. 3T25",
+    "valor": "7.1%"
+   },
+   {
+    "nombre": "Variación ingresos totales vs. 3T25",
+    "valor": "8.6%"
+   },
+   {
+    "nombre": "Variación NOI vs. 3T25",
+    "valor": "7.1%"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos totales de Ps. 2,063 millones en el 3T26, +8.6% vs. 3T25.",
+   "NOI de Ps. 1,599 millones, +7.1% vs. 3T25.",
+   "AFFO de Ps. 1,178 millones, +7.1% vs. 3T25, equivalente a Ps. 0.73 por CBFI con derechos económicos.",
+   "Distribución aprobada de Ps. 0.45 por CBFI.",
+   "Portafolio en operación: 18 propiedades, 1,321,900 m² de ARB, ocupación de 90.2%.",
+   "Portafolio total operación y desarrollo: 1,533,501 m² de ARB, ocupación de 88.9%."
+  ],
+  "resumen": "Fibra Danhos reportó ingresos totales de Ps. 2,063 millones y NOI de Ps. 1,599 millones en el 3T26, con crecimientos de 8.6% y 7.1% respectivamente frente al 3T25. El AFFO alcanzó Ps. 1,178 millones, un alza de 7.1%, equivalente a Ps. 0.73 por CBFI con derechos económicos. El Comité Técnico aprobó mantener una distribución de Ps. 0.45 por CBFI. El portafolio en operación cerró con 18 propiedades, 1,321,900 m² de ARB y una ocupación de 90.2%. La compañía continúa avanzando en desarrollos industriales, el hotel The Ritz-Carlton en Cancún y el centro comercial Parque Oaxaca.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_3_121397-261022-bfd23fd3_1792709484198.pdf"
  },
  "nombre": "Fibra Danhos",
  "precio": {
-  "fecha": "2026-12-15T14:59",
+  "fecha": "2026-12-16T08:46",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 28.64
+  "valor": 28.66
  },
  "rendimiento": null,
  "serie": "13",

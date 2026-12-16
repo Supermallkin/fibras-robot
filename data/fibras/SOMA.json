@@ -150,14 +150,62 @@
  "cbfis": 949927381,
  "clave": "SOMA",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "MXN$290 millones",
+   "ingresos": "MXN$1,189 millones",
+   "ltv": "29.6%",
+   "noi": "MXN$900 millones",
+   "propiedades": "21 propiedades"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 250351,
   "fecha": "2026-10-30T15:26",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Distribución total pagada en el trimestre",
+    "valor": "MXN$750 millones"
+   },
+   {
+    "nombre": "Crecimiento de ingresos vs 3T25",
+    "valor": "34%"
+   },
+   {
+    "nombre": "Crecimiento de NOI vs 3T25",
+    "valor": "40%"
+   },
+   {
+    "nombre": "Índice de cobertura de servicio de la deuda",
+    "valor": "4.4x"
+   },
+   {
+    "nombre": "Top 5 arrendatarios como % de ingresos por renta",
+    "valor": "22.2%"
+   },
+   {
+    "nombre": "Top 5 arrendatarios como % de ARB",
+    "valor": "26.70%"
+   },
+   {
+    "nombre": "Propiedades en operación",
+    "valor": "16"
+   },
+   {
+    "nombre": "Propiedades en desarrollo",
+    "valor": "5"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos de MXN$1,189 millones, un crecimiento de 34% respecto al 3T25.",
+   "NOI de MXN$900 millones, un incremento de 40% frente al 3T25.",
+   "AFFO de MXN$290 millones en el trimestre.",
+   "Pago de distribución de MXN$750 millones como reembolso de capital el 16 de julio.",
+   "Nivel de endeudamiento de 29.6% (total deuda/total activo), sin vencimientos importantes hasta 2029.",
+   "Publicación del informe voluntario de sostenibilidad 2025 el 27 de agosto."
+  ],
+  "resumen": "Fibra SOMA reportó un sólido crecimiento en el 3T26, con ingresos de MXN$1,189 millones (+34% vs 3T25) y NOI de MXN$900 millones (+40%). El AFFO alcanzó MXN$290 millones. La compañía pagó una distribución de MXN$750 millones como reembolso de capital el 16 de julio. El nivel de endeudamiento se mantuvo en 29.6% (deuda total/activo total), sin vencimientos importantes hasta 2029. Se esperan aperturas de 3 proyectos de desarrollo en el 4T26.",
   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_SOMA_1793395622795.pdf"
  },
  "nombre": "Fibra Soma",

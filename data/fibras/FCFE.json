@@ -69,7 +69,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 48760738026,
+ "capitalizacion": 48842243648,
  "cbfis": 2037640536,
  "clave": "FCFE",
  "ficha": {
@@ -135,12 +135,12 @@
   "fecha": "2026-12-15T14:59",
   "moneda": "MXN",
   "simbolo": "FCFE18.MX",
-  "valor": 23.93
+  "valor": 23.97
  },
  "rendimiento": {
   "anualizado": 3.7908,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 15.84
+  "pct": 15.81
  },
  "serie": "18",
  "sitio": "http://www.cfecapital.com.mx/",

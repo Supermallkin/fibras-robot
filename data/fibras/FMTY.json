@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 84708634287,
+ "capitalizacion": 84657788769,
  "cbfis": 5084551878,
  "clave": "FMTY",
  "ficha": {
@@ -165,7 +165,7 @@
   "fecha": "2026-12-15T14:59",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.66
+  "valor": 16.65
  },
  "rendimiento": null,
  "serie": "14",

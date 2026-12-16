@@ -36,8 +36,8 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 23.93,
-   "rendimiento": 15.84,
+   "precio": 23.97,
+   "rendimiento": 15.81,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -66,7 +66,7 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 32.91,
+   "precio": 32.84,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -81,7 +81,7 @@
    "nombre": "Fibra Danhos",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 28.55,
+   "precio": 28.64,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -216,7 +216,7 @@
    "nombre": "Fibra Macquarie",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 44.1,
+   "precio": 44.17,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -231,7 +231,7 @@
    "nombre": "Fibra Mty",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 16.66,
+   "precio": 16.65,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -246,7 +246,7 @@
    "nombre": "Fibra Next",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 97.71,
+   "precio": 96.56,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -259,7 +259,7 @@
    "bolsa": "BIVA",
    "clave": "FNOVA",
    "nombre": "Fibra Nova",
-   "ocupacion": null,
+   "ocupacion": "100%",
    "periodo": "3T26",
    "precio": 43.55,
    "rendimiento": null,
@@ -289,7 +289,7 @@
    "bolsa": "BMV",
    "clave": "PLIFE",
    "nombre": "Fibra Park Life",
-   "ocupacion": null,
+   "ocupacion": "81.9%",
    "periodo": "3T26",
    "precio": 227.0,
    "rendimiento": null,
@@ -321,7 +321,7 @@
    "nombre": "Fibra Prologis",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 86.96,
+   "precio": 86.9,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -407,7 +407,7 @@
    "nombre": "Fibra Uno",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 35.73,
+   "precio": 35.62,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -492,7 +492,7 @@
    }
   }
  ],
- "revisado": "2026-12-15T23:49",
+ "revisado": "2026-12-16T08:20",
  "ultimo_id": 266789,
  "version": 1
 }

@@ -150,14 +150,63 @@
  "cbfis": 593980572,
  "clave": "FNOVA",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "area_rentable": "738,203 metros cuadrados",
+   "ffo": "$386.6 millones de pesos (FFO ajustado)",
+   "ingresos": "$441.2 millones de pesos",
+   "ocupacion": "100%",
+   "plazo_contratos": "7.1 años en promedio (vigencia remanente)",
+   "propiedades": "126 propiedades"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 249906,
   "fecha": "2026-10-26T18:43",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA trimestral",
+    "valor": "$479.6 millones de pesos"
+   },
+   {
+    "nombre": "Crecimiento EBITDA trimestral vs. mismo periodo año anterior",
+    "valor": "21.9%"
+   },
+   {
+    "nombre": "Crecimiento ingresos acumulados en dólares",
+    "valor": "18.2%"
+   },
+   {
+    "nombre": "Crecimiento EBITDA acumulado en dólares",
+    "valor": "27.0%"
+   },
+   {
+    "nombre": "Distribución en efectivo del periodo",
+    "valor": "$369.5 millones de pesos"
+   },
+   {
+    "nombre": "Portafolio agroindustrial",
+    "valor": "2,118 hectáreas"
+   },
+   {
+    "nombre": "Concentración Grupo Bafar en renta total anualizada",
+    "valor": "38.3%"
+   },
+   {
+    "nombre": "Concentración Visteon y Lauréate Education México en renta t",
+    "valor": "7.9% y 7.1%, respectivamente"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Portafolio al 30 de septiembre de 2026: 126 propiedades con 738,203 m2 de ABR y ocupación del 100%.",
+   "En el trimestre se registró la baja de una propiedad de oficinas con 6,512 m2 de ABR.",
+   "Ingresos totales por $441.2 millones de pesos y FFO ajustado de $386.6 millones de pesos.",
+   "EBITDA trimestral de $479.6 millones de pesos, con crecimiento de 21.9% anual.",
+   "En dólares, ingresos acumulados +18.2% y EBITDA acumulado +27.0%.",
+   "Vigencia remanente promedio de los contratos de arrendamiento de 7.1 años."
+  ],
+  "resumen": "Fibra Nova cerró el 3T26 con un portafolio de 738,203 metros cuadrados de área bruta rentable distribuidos en 126 propiedades y una ocupación del 100%, tras la baja de una propiedad del segmento de oficinas de 6,512 metros cuadrados. Los ingresos totales alcanzaron $441.2 millones de pesos y el FFO ajustado $386.6 millones de pesos, mientras el EBITDA se ubicó en $479.6 millones de pesos con un crecimiento del 21.9% contra el mismo trimestre del año anterior. Los resultados en pesos se vieron limitados por la apreciación cambiaria frente al dólar; en términos denominados en dólares los ingresos acumulados crecieron 18.2% y el EBITDA acumulado 27.0%. La vigencia remanente promedio de los contratos fue de 7.1 años y se destacó una distribución en efectivo por $369.5 millones de pesos.",
   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_FNOVA_1793061838651.pdf"
  },
  "nombre": "Fibra Nova",

@@ -109,14 +109,65 @@
  "cbfis": 6600224,
  "clave": "PLIFE",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "Sin deuda financiera",
+   "ffo": "MXN$7,097 miles",
+   "ingresos": "MXN$10,703 miles",
+   "ltv": "0.0%",
+   "noi": "MXN$6,988 miles",
+   "ocupacion": "81.9%",
+   "propiedades": "4 inmuebles (tras la aportación efectiva del 1 de octubre de 2026)",
+   "valor_propiedades": "MXN$408,425 miles"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205404,
   "fecha": "2026-10-23T09:10",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Efectivo y equivalentes de efectivo al 30 de septiembre de 2",
+    "valor": "MXN$128,474 miles (vs. MXN$192,165 miles al 30 de junio de 2026)"
+   },
+   {
+    "nombre": "Pago de primera distribución",
+    "valor": "MXN$6,745 miles"
+   },
+   {
+    "nombre": "Depósitos de seriedad reembolsables por operaciones de inver",
+    "valor": "MXN$53,550 miles"
+   },
+   {
+    "nombre": "IVA acreditable",
+    "valor": "MXN$58,645 miles"
+   },
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "3,065,906 CBFIs"
+   },
+   {
+    "nombre": "Utilidad por acción del trimestre",
+    "valor": "MXN$2.31"
+   },
+   {
+    "nombre": "Utilidad de operación del trimestre",
+    "valor": "MXN$4,592 miles"
+   },
+   {
+    "nombre": "Portafolio tras la aportación de High Park Querétaro",
+    "valor": "287 unidades y 20,279 m2 de ABR en Ciudad de México y Querétaro"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ocupación del portafolio de 81.9% durante el 3T26.",
+   "Ingresos totales por MXN$10,703 miles y NOI de MXN$6,988 miles en el trimestre.",
+   "Utilidad neta de MXN$7,097 miles, igual al FFO al no haber ajustes bajo metodología AMEFIBRA.",
+   "Resultados por CBFI: NOI MXN$2.28, FFO MXN$2.31 y AFFO MXN$2.27.",
+   "Sin deuda financiera y LTV de 0.0% al cierre del trimestre.",
+   "La CNA autorizó el 27 de agosto la concentración para la aportación de High Park Querétaro, efectiva el 1 de octubre de 2026."
+  ],
+  "resumen": "Fibra Park Life cerró el 3T26 con una ocupación de portafolio de 81.9% e ingresos totales por MXN$10,703 miles, un NOI de MXN$6,988 miles y una utilidad neta de MXN$7,097 miles que, al no registrar ajustes bajo la metodología AMEFIBRA, equivalió también al FFO. El 27 de agosto recibió la autorización de la CNA para la aportación de High Park Querétaro, última propiedad del portafolio inicial, la cual surtió efectos el 1 de octubre de 2026. La fibra no mantiene deuda financiera, con un LTV de 0.0%, y su efectivo y equivalentes bajaron a MXN$128,474 miles desde MXN$192,165 miles al 30 de junio de 2026, principalmente por depósitos de seriedad reembolsables por MXN$53,550 miles y el pago de la primera distribución por MXN$6,745 miles. Los resultados por CBFI fueron NOI de MXN$2.28, FFO de MXN$2.31 y AFFO de MXN$2.27.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_3_121414-261023-941531cb_1792768240246.pdf"
  },
  "nombre": "Fibra Park Life",

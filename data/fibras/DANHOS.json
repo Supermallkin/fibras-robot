@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 46353980535,
+ "capitalizacion": 46500105167,
  "cbfis": 1623607024,
  "clave": "DANHOS",
  "ficha": {
@@ -165,7 +165,7 @@
   "fecha": "2026-12-15T14:59",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 28.55
+  "valor": 28.64
  },
  "rendimiento": null,
  "serie": "13",

@@ -42,6 +42,7 @@ SOLO = [c for c in os.environ.get("SOLO", "").upper().split(",") if c]  # para p
 
 CDMX = dt.timezone(dt.timedelta(hours=-6))
 usos_ia = 0
+consumo = {"entrada": 0, "salida": 0}
 errores = []
 
 NOMBRES = {
@@ -328,7 +329,7 @@ def recorte_trimestral(s, tope=90_000):
 
 
 # ---------------------------------------------------------------- IA
-def ia(sistema, usuario, max_tokens=900):
+def ia(sistema, usuario, max_tokens=1200):
     """Devuelve un dict (JSON de la IA) o None."""
     global usos_ia
     if not LLAVE or usos_ia >= MAX_IA:
@@ -338,29 +339,53 @@ def ia(sistema, usuario, max_tokens=900):
         "model": MODELO,
         "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
         "response_format": {"type": "json_object"},
+        "thinking": {"type": "disabled"},     # sin "pensar": mas rapido, mas barato y no se corta el JSON
         "temperature": 0.1,
         "max_tokens": max_tokens,
     }).encode("utf-8")
-    for intento in range(3):
+    motivo = ""
+    for intento in range(2):
         try:
             req = urllib.request.Request(
                 "https://api.deepseek.com/chat/completions", data=cuerpo,
                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + LLAVE})
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=240) as r:
                 resp = json.loads(r.read().decode("utf-8"))
-            txt = resp["choices"][0]["message"]["content"]
-            return json.loads(txt)
+            u = resp.get("usage") or {}
+            consumo["entrada"] += u.get("prompt_tokens", 0)
+            consumo["salida"] += u.get("completion_tokens", 0)
+            ch = resp["choices"][0]
+            txt = (ch.get("message") or {}).get("content") or ""
+            m = re.search(r"\{.*\}", txt, re.S)
+            if not m:
+                motivo = "respuesta vacia (%s)" % ch.get("finish_reason")
+                return _falla(motivo)          # reintentar lo mismo solo gastaria saldo
+            try:
+                return json.loads(m.group(0))
+            except Exception:
+                return _falla("JSON cortado (%s)" % ch.get("finish_reason"))
         except urllib.error.HTTPError as e:
             cod = e.code
             if cod in (401, 402):
                 errores.append("DeepSeek rechazo la llave o no hay saldo (codigo %d)" % cod)
                 usos_ia = MAX_IA   # no seguir intentando
                 return None
-            time.sleep(5 * (intento + 1))
+            motivo = "codigo %d" % cod
+            if cod == 400:
+                try:
+                    motivo += " " + e.read().decode("utf-8", "replace")[:160]
+                except Exception:
+                    pass
+                return _falla(motivo)
+            time.sleep(8 * (intento + 1))
         except Exception as ex:  # noqa
-            time.sleep(5 * (intento + 1))
-            ultimo = ex
-    errores.append("IA sin respuesta")
+            motivo = type(ex).__name__ + " " + str(ex)[:80]
+            time.sleep(8 * (intento + 1))
+    return _falla(motivo)
+
+
+def _falla(motivo):
+    errores.append("IA: " + motivo)
     return None
 
 
@@ -418,7 +443,7 @@ def hacer_aviso(doc, tipo_fibra, nombre):
     if len(txt) < 200:
         return a
     r = ia(SIS_AVISO, f"Fibra: {nombre} ({doc['clave']}, {tipo_fibra})\nTitulo del aviso: {doc['titulo']}\n"
-                      f"Fecha: {a['fecha']}\n\nDOCUMENTO:\n{txt[:26000]}", 700)
+                      f"Fecha: {a['fecha']}\n\nDOCUMENTO:\n{txt[:26000]}", 1000)
     if r:
         a["resumen"] = str(r.get("resumen") or "").strip()[:700]
         a["puntos"] = [str(p).strip()[:240] for p in (r.get("puntos") or []) if str(p).strip()][:4]
@@ -445,7 +470,7 @@ def hacer_ficha(doc, tipo_fibra, nombre):
     if len(txt) < 800:
         return f
     r = ia(SIS_FICHA, f"Fibra: {nombre} ({doc['clave']}, tipo: {tipo_fibra})\n"
-                      f"Documento: {doc['titulo']}\n\nREPORTE:\n{txt}", 1600)
+                      f"Documento: {doc['titulo']}\n\nREPORTE:\n{txt}", 3000)
     if r:
         f["resumen"] = str(r.get("resumen") or "").strip()[:1200]
         f["puntos_clave"] = [str(p).strip()[:260] for p in (r.get("puntos_clave") or []) if str(p).strip()][:6]
@@ -525,9 +550,15 @@ def procesar(e, vistos):
         trim = []
     if trim:
         mejor = max(trim, key=lambda d: (periodo_trimestral(d["titulo"])[:2], d["ms"]))
-        falta_ia = LLAVE and not ficha.get("con_ia")
-        if mejor["id"] != ficha.get("doc_id") or falta_ia:
+        cambio = mejor["id"] != ficha.get("doc_id")
+        intentos = 0 if cambio else int(ficha.get("intentos", 0))
+        falta_ia = LLAVE and not ficha.get("con_ia") and intentos < 3
+        if cambio or falta_ia:
             nueva = hacer_ficha(mejor, e["tipo"], e["nombre"])
+            if not nueva["con_ia"]:
+                nueva["intentos"] = intentos + (1 if LLAVE else 0)
+                if not cambio:
+                    ficha["intentos"] = nueva["intentos"]
             if nueva["con_ia"] or not ficha or mejor["id"] != ficha.get("doc_id"):
                 if mejor["id"] != ficha.get("doc_id") and not primera:
                     nuevos_avisos.append({
@@ -619,9 +650,10 @@ def main():
         "con_ia": bool(LLAVE), "categorias": NOMBRE_CATEGORIA,
         "fibras": sorted(indice, key=lambda x: x["nombre"]),
         "errores": errores[-12:],
+        "consumo": {"consultas": usos_ia, "tokens_entrada": consumo["entrada"], "tokens_salida": consumo["salida"]},
     })
     guardar(os.path.join(DATA, "estado.json"), {"vistos": sorted(vistos)[-8000:]})
-    log(f"Listo. Avisos nuevos: {len(novedades)} | consultas a la IA: {usos_ia} | fallas: {fallas}")
+    log(f"Listo. Avisos nuevos: {len(novedades)} | consultas a la IA: {usos_ia} | tokens: {consumo} | fallas: {fallas}")
     for er in errores[-12:]:
         log("  aviso:", er)
     if fallas == len(emisoras):

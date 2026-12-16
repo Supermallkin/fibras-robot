@@ -1,6 +1,19 @@
 {
  "avisos": [
   {
+   "categoria": "trimestral",
+   "con_ia": false,
+   "fecha": "2026-10-28T15:06",
+   "id": 205531,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793221571602,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121620_FUNO_2026_121620-261028-ce4d84d4_1793221571602.pdf"
+  },
+  {
    "categoria": "deuda",
    "con_ia": true,
    "fecha": "2026-10-26T07:17",

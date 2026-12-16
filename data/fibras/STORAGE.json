@@ -1,5 +1,149 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-11-20T13:23",
+   "id": 205794,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795202616166,
+   "puntos": [
+    "Adquisición de un terreno identificado como \"Viaducto\" en Viaducto Miguel Alemán No. 63 Bis, Colonia Escandón, CDMX",
+    "Precio de la adquisición: $76 millones de pesos incluyendo gastos de cierre",
+    "Formalización mediante escritura pública el 17 de noviembre de 2026",
+    "Anuncio publicado el 20 de noviembre de 2026 por el fiduciario del fideicomiso CIB/572 (BMV: STORAGE 18)"
+   ],
+   "resumen": "Fibra Storage informó que el 17 de noviembre de 2026 formalizó mediante escritura pública la adquisición del terreno ubicado en Viaducto Miguel Alemán No. 63 Bis, Colonia Escandón, en CDMX. El precio de la operación fue de $76 millones de pesos incluyendo gastos de cierre.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN TERRENO IDENTIFICADO COMO \"VIADUCTO\" EN CDMX",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122031_STORAGE_2026_122031-261120-d8f3a4db_1795202616166.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-10-23T11:06",
+   "id": 205407,
+   "importante": true,
+   "ingles": false,
+   "ms": 1792775170737,
+   "puntos": [
+    "Al cierre del 3T26 contaba con 45 propiedades: 39 en operación (27 estabilizadas y 12 en estabilización) y 6 terrenos para futuro desarrollo.",
+    "Los ingresos totales del trimestre fueron P$228.2 millones, un crecimiento de 15.2% contra el mismo trimestre del año anterior; el NOI fue de P$179.7 millones con margen de 79.1% y el EBITDA de P$137.6 millones.",
+    "La ocupación terminó en 82.4% sobre el GLA disponible, comparada con 84.8% del trimestre anterior; la tarifa efectiva mensual fue de P$421.5 y el RevPaM de P$347.1.",
+    "Las Propiedades de Inversión alcanzaron un valor de P$8,741.9 millones, con una plusvalía reconocida de P$38.7 millones en el trimestre; el AMEFIBRA FFO Ajustado fue de P$108.8 millones."
+   ],
+   "resumen": "Fibra Storage presentó sus resultados del tercer trimestre de 2026, con crecimiento anual en ingresos, NOI, EBITDA y flujo operativo. El portafolio cerró con 45 propiedades y una ocupación de 82.4%, tras sumar nuevas sucursales y un terreno.",
+   "titulo": "FIBRA STORAGE ANUNCIA RESULTADOS DEL TERCER TRIMESTRE DE 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121418_STORAGE_2026_121418-261023-8d437458_1792775170737.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-09-23T17:37",
+   "id": 205136,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790206647913,
+   "puntos": [
+    "Apertura de la sucursal \"Eje Central\" el 21 de septiembre de 2026 en la Alcaldía Cuauhtémoc, CDMX.",
+    "Es la propiedad número 39 en operación del portafolio de Fibra Storage.",
+    "Terreno y construcciones son 100% propiedad del portafolio del fideicomiso CIB/572.",
+    "Aviso publicado el 23 de septiembre de 2026 a través de BIVA."
+   ],
+   "resumen": "Fibra Storage informó que el 21 de septiembre de 2026 inició operaciones su nueva sucursal \"Eje Central\", ubicada en la Alcaldía Cuauhtémoc, CDMX. Con esta apertura, el portafolio alcanza 39 propiedades en operación, con terreno y construcciones 100% propiedad del fideicomiso.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"EJE CENTRAL\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120947_STORAGE_2026_120947-260923-9b4425ae_1790206647913.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-09-17T13:28",
+   "id": 205075,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789673284287,
+   "puntos": [
+    "Inicio de operaciones de la sucursal \"Benítez\" el 14 de septiembre de 2026 en Tijuana, B.C.",
+    "Terreno y construcciones son 100% propiedad del portafolio de FIBRA Storage",
+    "Representa la propiedad número 38 en operación",
+    "Aviso publicado el 17 de septiembre de 2026 a través de la Bolsa Institucional de Valores (BIVA), fideicomiso CIB/572 (BMV: STORAGE 18)"
+   ],
+   "resumen": "Fibra Storage informó que el 14 de septiembre de 2026 inició operaciones su nueva sucursal \"Benítez\", ubicada en Tijuana, B.C. El terreno y las construcciones son 100% propiedad del portafolio y esta sucursal se convierte en la propiedad número 38 en operación.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"BENÍTEZ\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120786_STORAGE_2026_120786-260917-81c9d340_1789673284287.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-09-08T10:02",
+   "id": 205027,
+   "importante": true,
+   "ingles": false,
+   "ms": 1788883375422,
+   "puntos": [
+    "Inmueble adquirido: terreno en Avenida Venustiano Carranza, zona Centro de Monterrey, N.L.",
+    "Precio de adquisición: $67 millones de pesos incluyendo gastos de cierre",
+    "Fecha de formalización: 4 de septiembre de 2026 mediante escritura pública",
+    "Fideicomiso CIB/572, certificados bursátiles inmobiliarios con clave de cotización STORAGE 18 (BMV)"
+   ],
+   "resumen": "Fibra Storage informó que el 4 de septiembre de 2026 formalizó mediante escritura pública la adquisición de un terreno identificado como \"Carranza\", ubicado en Avenida Venustiano Carranza, zona Centro de Monterrey, Nuevo León. El precio de la adquisición fue de $67 millones de pesos incluyendo gastos de cierre.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN TERRENO IDENTIFICADO COMO \"CARRANZA\" EN MONTERREY, N.L.",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120691_STORAGE_2026_120691-260908-d1764c29_1788883375422.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-08-04T17:34",
+   "id": 204807,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785886485694,
+   "puntos": [
+    "Inicio de operaciones: 1 de agosto de 2026",
+    "Sucursal \"Cuemanco\" en la alcaldía Xochimilco, CDMX; primera bajo la marca \"Guardabox\" en la ciudad",
+    "Terreno y construcciones 100% propiedad de Fibra Storage",
+    "Representa la propiedad número 37 en operación del portafolio"
+   ],
+   "resumen": "Fibra Storage informó que el 1 de agosto de 2026 inició operaciones su nueva sucursal \"Cuemanco\", ubicada en la alcaldía Xochimilco, en la Ciudad de México. Es la primera sucursal bajo la marca \"Guardabox\" en CDMX y el terreno y las construcciones son 100% propiedad del portafolio.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"CUEMANCO\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120258_STORAGE_2026_120258-260804-486f278d_1785886485694.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-31T14:09",
+   "id": 204743,
+   "importante": true,
+   "ingles": false,
+   "ms": 1785528543485,
+   "puntos": [
+    "Ingresos totales 2T26: P$221.5 millones (+16.1% AsA), de los cuales P$211.5 millones son renta de minibodegas.",
+    "NOI de P$175.2 millones (margen 79.3%, +16.7% AsA); EBITDA de P$133.2 millones (margen 60.3%, +18.8% AsA); AMEFIBRA FFO Ajustado de P$104.0 millones (+12.4% AsA).",
+    "Portafolio: 44 propiedades, 36 en operación (26 estabilizadas y 10 en estabilización) y 8 terrenos; GLA construido de 211,948 m2 y ocupación de 84.8% vs. 83.9% del trimestre anterior.",
+    "Reporte Anual de Sostenibilidad 2025 bajo los estándares S1 y S2; tarifa efectiva mensual de P$407.7 (+6.6% AsA) y RevPaM de P$345.9 (+10.7% AsA)."
+   ],
+   "resumen": "Fibra Storage reportó sus resultados del segundo trimestre de 2026 (el aviso lo titula 2025 en el encabezado, pero el documento detalla 2T26), con ingresos totales de P$221.5 millones (+16.1% vs. año anterior) y un EBITDA de P$133.2 millones (+18.8% AsA). La fibra cerró con 44 propiedades (36 en operación, 8 terrenos), ocupación de 84.8% y anunció también su Reporte Anual de Sostenibilidad 2025 bajo S1 y S2.",
+   "titulo": "FIBRA STORAGE ANUNCIA SUS RESULTADOS DEL SEGUNDO TRIMESTRE 2025 Y SU REPORTE ANUAL DE SOSTENIBILIDAD 2025 BAJO S1 Y S2",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120160_STORAGE_2026_120160-260731-7dd61c83_1785528543485.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-31T01:46",
+   "id": 204739,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785483965000,
+   "puntos": [
+    "Tipo de documento: Reporte de Sostenibilidad 2025 de Fibra Storage (STORAGE)",
+    "Fecha del aviso: 31 de julio de 2026",
+    "No se identifican montos de distribución, precios de oferta ni datos de propiedades en el documento"
+   ],
+   "resumen": "Fibra Storage publicó su Informe de Sostenibilidad 2025, un documento de carácter no financiero sobre su desempeño ambiental, social y de gobierno corporativo. El aviso no contiene cifras financieras ni operativas relevantes para la valuación del fideicomiso.",
+   "titulo": "Informe de sostenibilidad 2025",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/_STORAGE_2025_120154-260731-4b805675.html"
+  }
+ ],
  "bolsa": "BMV",
  "capitalizacion": 6346830549,
  "cbfis": 260543126,

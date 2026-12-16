@@ -1,5 +1,150 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T17:35",
+   "id": 250739,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794353729000,
+   "puntos": [
+    "Monto por CBFE Serie A (XFRA22): $0.35 pesos, bajo el concepto de \"resultado fiscal\".",
+    "Monto total de la distribución: $237,686,579.55.",
+    "Fecha ex-derecho y de registro: 18 de noviembre de 2026; fecha de pago: 19 de noviembre de 2026.",
+    "El fiduciario emisor no retendrá ISR; la retención la hará el intermediario financiero conforme al régimen fiscal de cada tenedor."
+   ],
+   "resumen": "Xinfra anunció una distribución trimestral bajo el concepto de \"resultado fiscal\" de $0.35 pesos por CBFE Serie A (XFRA22), con fecha de pago el 19 de noviembre de 2026. El monto total a distribuir es de $237,686,579.55.",
+   "titulo": "\"XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22) \"",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106700_1794353729732.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T15:17",
+   "id": 250720,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794345424000,
+   "puntos": [
+    "Importe por título (CBFI): $0.35 MXN",
+    "Monto total de la distribución: $237,686,579.55 MXN",
+    "Títulos de pago: 679,104,513 CBFIs",
+    "Fecha ex-derecho y de registro: 18/11/2026; fecha de pago: 19/11/2026"
+   ],
+   "resumen": "Xinfra Fibra E (XFRA) anunció una distribución en efectivo de la serie 22 por $0.35 por CBFI, con pago el 19 de noviembre de 2026. El monto total asciende a $237,686,579.55 y proviene de dividendos recibidos de sociedades elegibles.",
+   "titulo": "Distribución en efectivo serie 22 19/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/BINVEX/Distribucion_en_efectivo_-_FIBRAs_106682_1794345424409.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-10-29T14:08",
+   "id": 250221,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793304536000,
+   "puntos": [
+    "Renuncia con efectos a partir del 28 de octubre de 2026, por motivos personales",
+    "Cargo renunciado: miembro independiente del Comité Técnico del Fideicomiso F/4640 (XFRA 22 y XFRA 22-2)",
+    "La designación quedó revocada de forma automática conforme a la Sección 4.2 inciso (e) del Contrato de Fideicomiso XINFRA",
+    "El aviso fue publicado el 29 de octubre de 2026 por Banco Invex como fiduciario, a petición de Promotora Mexpac como administrador"
+   ],
+   "resumen": "XINFRA informó que Alonso Pascual García Tamés renunció por motivos personales a su cargo de miembro independiente del Comité Técnico del fideicomiso F/4640, con efectos a partir del 28 de octubre de 2026. Conforme al contrato de fideicomiso, su designación quedó revocada de forma automática desde esa fecha y el administrador interno agradeció su gestión.",
+   "titulo": "XINFRA ANUNCIA LA RENUNCIA DE UN MIEMBRO INDEPENDIENTE DEL COMITÉ TÉCNICO",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106180_1793304537352.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-10-02T14:09",
+   "id": 248813,
+   "importante": false,
+   "ingles": false,
+   "ms": 1790971761000,
+   "puntos": [
+    "Fecha del aviso: 2 de octubre de 2026.",
+    "Lorena Barrientos Ávila deja la Dirección de Finanzas por motivos personales a partir de esa fecha.",
+    "León Barrí Colín asume funciones como Director de Administración también a partir del 2 de octubre de 2026.",
+    "Su nombramiento como Director de Finanzas se someterá a consideración de la Asamblea de Tenedores en la próxima sesión."
+   ],
+   "resumen": "Xinfra informó que Lorena Barrientos Ávila dejó el puesto de Directora de Finanzas por motivos personales a partir del 2 de octubre de 2026. León Barrí Colín asume funciones como Director de Administración desde esa misma fecha y su nombramiento como Director de Finanzas será sometido a la Asamblea de Tenedores en su próxima sesión.",
+   "titulo": "XINFRA ANUNCIA MOVIMIENTOS EN EL EQUIPO DE ADMINISTRACION",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104764_1790971762282.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-09-15T13:57",
+   "id": 248138,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789502262000,
+   "puntos": [
+    "Monto nocional total de la cobertura: USD 5,000,000.00",
+    "Instrumento: venta forward de dólares en posición propia",
+    "Plazo máximo de las operaciones: 422 días",
+    "Fecha del aviso: 15 de septiembre de 2026; fideicomiso F/4640, claves XFRA 22 y XFRA 22-2"
+   ],
+   "resumen": "Xinfra informó que cerró operaciones de cobertura de tipo de cambio mediante la venta forward de dólares en posición propia por un monto nocional total de 5 millones de dólares, a un plazo máximo de 422 días. La operación se realizó a través del fideicomiso F/4640, bajo el cual se emitieron los CBFIs XFRA 22 y XFRA 22-2.",
+   "titulo": "XINFRA ANUNCIA EL CIERRE DE OPERACIONES DE COBERTURA",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104077_1789502263259.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-08-12T14:00",
+   "id": 246917,
+   "importante": true,
+   "ingles": false,
+   "ms": 1786564839000,
+   "puntos": [
+    "Monto por CBFE Serie A (XFRA22): $0.35 pesos, bajo el concepto de \"Reembolso de Capital\".",
+    "Monto total de la distribución: $237,686,579.55 pesos.",
+    "Fecha de pago: 20 de agosto de 2026; fecha ex-derecho y fecha de registro: 19 de agosto de 2026.",
+    "El fiduciario emisor (Banco Invex) no efectuará retención de ISR; solo informará el monto a Indeval y las retenciones las hará el intermediario financiero custodio según el régimen fiscal de cada tenedor."
+   ],
+   "resumen": "Xinfra anunció una distribución trimestral bajo el concepto de \"Reembolso de Capital\" de $0.35 pesos por CBFE Serie A (XFRA22), con pago el 20 de agosto de 2026. El monto total a distribuir es de $237,686,579.55 pesos y la fecha ex-derecho y de registro es el 19 de agosto de 2026.",
+   "titulo": "XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22)",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_102847_1786564840189.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-08-12T11:40",
+   "id": 246902,
+   "importante": true,
+   "ingles": false,
+   "ms": 1786556431000,
+   "puntos": [
+    "Importe por título: $0.35; títulos del pago: 679,104,513.",
+    "Monto total de la distribución: $237,686,579.55.",
+    "Fecha ex-derecho y fecha de registro: 19 de agosto de 2026; fecha de pago: 20 de agosto de 2026.",
+    "Los recursos provienen de dividendos recibidos de sociedades elegibles por $237,686,579.55; se considera reembolso de capital para efectos fiscales."
+   ],
+   "resumen": "Xinfra Fibra E (XFRA) informó una distribución por reembolso de capital de la serie 22, con pago el 20 de agosto de 2026. El monto total es de $237,686,579.55 y equivale a $0.35 por certificado bursátil.",
+   "titulo": "Reembolso serie 22 20/08/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_102832_1786556431341.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-30T15:22",
+   "id": 246313,
+   "importante": false,
+   "ingles": false,
+   "ms": 1785446570000,
+   "puntos": [
+    "Emisiones GEI 2025: Alcance 1 0 tCO₂e; Alcance 2 5.53 tCO₂e; Alcance 3 252,310.09 tCO₂e, con más del 99% en la categoría 15 Inversiones.",
+    "El análisis climático identificó dos riesgos de prioridad alta: mayores exigencias de alineación climática del portafolio y descarbonización de la generación eléctrica.",
+    "Objetivo ESG: desarrollar y consolidar la estrategia durante 2026-2029, con año base 2026 y revisión en 2027.",
+    "El documento reporta $0 de gasto de capital, financiación e inversión aplicados a riesgos y oportunidades relacionados con el clima en el año actual."
+   ],
+   "resumen": "Xinfra Fibra E (XFRA/F4640, Banco Invex) publicó su Informe de Sostenibilidad 2025 bajo IFRS S1-S2. Reportó emisiones de GEI Alcance 1 de 0 tCO₂e, Alcance 2 de 5.53 tCO₂e y Alcance 3 de 252,310.09 tCO₂e, más del 99% por inversiones. Realizó por primera vez un análisis de riesgos y oportunidades climáticos, sin identificar asuntos de relevancia crítica.",
+   "titulo": "Informe de sostenibilidad 2025",
+   "url": "https://www.biva.mx/storage/information-send/SOSTENIBILIDADPDFFIDE/BINVEX/Informe_de_Sostenibilidad_2025_1_1785446536093.pdf"
+  }
+ ],
  "bolsa": "BIVA",
  "capitalizacion": 13242539954,
  "cbfis": 679104613,

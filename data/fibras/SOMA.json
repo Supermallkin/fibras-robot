@@ -1,5 +1,150 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-12-10T10:10",
+   "id": 252044,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796919056000,
+   "puntos": [
+    "Monto del crédito: MXN$4,000 millones y USD$150 millones.",
+    "Es un crédito sindicado revolvente, multitramo y multidivisa.",
+    "Sus condiciones financieras están vinculadas a indicadores de desempeño ambiental y social, como metas de descarbonización e inversión social.",
+    "Los recursos podrán usarse para fines corporativos generales; el aviso es del 10 de diciembre de 2026."
+   ],
+   "resumen": "Fibra SOMA concretó su primer préstamo vinculado a la sostenibilidad: un crédito sindicado revolvente, multitramo y multidivisa por MXN$4,000 millones y USD$150 millones, cuyas condiciones financieras dependen del cumplimiento de indicadores ambientales y sociales. Los recursos podrán destinarse a fines corporativos generales.",
+   "titulo": "FIBRA SOMA Crédito Revolvente",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108019_1796919056696.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-11T17:45",
+   "id": 250790,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794440711000,
+   "puntos": [
+    "Monto total de la distribución: $750,000,000 (setecientos cincuenta millones de pesos), pagadera de forma prorrata según los Certificados que cada tenedor posea.",
+    "Fecha de pago: 20 de noviembre de 2026, en oficinas de S.D. Indeval (Paseo de la Reforma No. 255, 2º y 3er piso, Col. Cuauhtémoc, CDMX), de lunes a viernes de 9:30 a 13:00 horas.",
+    "Aprobada por el Comité Técnico el 30 de octubre de 2026, con opinión favorable del Comité de Auditoría y Prácticas Societarias y aprobación del Comité de Inversiones con la totalidad de votos de los Miembros Independientes.",
+    "Se paga como reembolso de capital conforme a la Cláusula 16.4 incisos (a)(e) y (h) del Contrato de Fideicomiso; no se considera dividendo y no se apega al artículo 187 de la Ley del Impuesto Sobre la Renta."
+   ],
+   "resumen": "Fibra Soma avisó a los tenedores de los Certificados Bursátiles Fiduciarios Inmobiliarios clave \"SOMA 21\" que, tras la aprobación del Comité Técnico del 30 de octubre de 2026, se decretó una distribución por reembolso de capital de $750,000,000 de forma prorrata entre los Certificados en circulación, pagadera el 20 de noviembre de 2026.",
+   "titulo": "AVISO A LOS TENEDORES DE LOS CERTIFICADOS",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106753_1794440711678.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-11-10T16:29",
+   "id": 250724,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794349781000,
+   "puntos": [
+    "Monto total de la distribución: $750,000,000 MXN, en concepto de reembolso de capital (no dividendo).",
+    "Importe por título: $0.7895340370234 MXN sobre 949,927,381 títulos.",
+    "Fecha de pago: 20 de noviembre de 2026; fecha de registro y ex-derecho: 19 de noviembre de 2026.",
+    "Pago en S.D. INDEVAL; aprobado por el Comité Técnico el 30 de octubre de 2026 conforme a la Cláusula 16.4 del contrato de fideicomiso."
+   ],
+   "resumen": "Fibra Soma (SOMA) avisó el decreto de una distribución en concepto de reembolso de capital por $750,000,000 MXN, aprobada por el Comité Técnico el 30 de octubre de 2026. El pago se realizará el 20 de noviembre de 2026 a los tenedores de los certificados bursátiles fiduciarios inmobiliarios serie 21, con registro y fecha ex-derecho el 19 de noviembre de 2026.",
+   "titulo": "Reembolso serie 21 20/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/FACTIN/Reembolso_-_FIBRAs_106686_1794349781367.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-10-30T19:45",
+   "id": 250385,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793411106000,
+   "puntos": [
+    "Ingresos por MXN$1,189 millones (+34%) y EBITDA de MXN$813 millones (+41%) en el 3T26; margen NOI de 76% y margen EBITDA de 68%",
+    "Distribución de MXN$750 millones pagada el 16 de julio bajo el concepto de reembolso de capital (no se reporta como distribución por CBFI; distribución por CBFI del trimestre: $0.00)",
+    "Crédito puente para el proyecto Reforma firmado el 21 de agosto por hasta MXN$1,700 millones; deuda total de MXN$26,496 millones y nivel de endeudamiento de 29.6%",
+    "Portafolio de 21 propiedades con cerca de 874,000 m2 (634,000 m2 en operación y 240,000 m2 en desarrollo); ocupación de 99% y lease spread de 7%-8%; 940,374,798 CBFIs en circulación al 30 de septiembre de 2026"
+   ],
+   "resumen": "Fibra SOMA reportó resultados del tercer trimestre de 2026 con ingresos de MXN$1,189 millones (+34% vs 3T25), NOI de MXN$900 millones (+40%) y AFFO de MXN$290 millones (+122%), con una ocupación de 99% y 1,623 arrendatarios. El 16 de julio pagó una distribución de MXN$750 millones como reembolso de capital a tenedores de CBFIs y firmó un crédito puente de hasta MXN$1,700 millones para el proyecto Reforma.",
+   "titulo": "REPORTE TRIMESTRAL 3Q 2026",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106343_1793411113499.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-10-14T20:18",
+   "id": 249357,
+   "importante": true,
+   "ingles": false,
+   "ms": 1792030716000,
+   "puntos": [
+    "El Valor de Suscripción Inicial de $55.00 por CBFI se ajustó a $50.21 por CBFI mediante la Fórmula de Ajuste de Valor.",
+    "Se entregarán y traspasarán 9,552,583 CBFIs adicionales a la totalidad de los Participantes del Aumento.",
+    "La entrega está prevista para el 21 de octubre de 2026, a prorrata del número de CBFIs Iniciales suscritos y pagados por cada participante.",
+    "El Aumento fue aprobado por el Comité Técnico y conforme a resoluciones de la Asamblea de Tenedores del 19 de agosto de 2025."
+   ],
+   "resumen": "Fibra SOMA informó que, al no realizarse el pago de la Distribución Mínima del Primer Periodo Anual del Aumento, el Valor de Suscripción Inicial de $55.00 por CBFI se redujo a $50.21 por CBFI. En consecuencia, se entregarán 9,552,583 CBFIs adicionales a los Participantes del Aumento el 21 de octubre de 2026, a prorrata de los CBFIs Iniciales suscritos y pagados.",
+   "titulo": "Entrega de los CBFIs adicionales",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_105310_1792030717391.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-09-04T12:39",
+   "id": 247841,
+   "importante": false,
+   "ingles": false,
+   "ms": 1788547190000,
+   "puntos": [
+    "Se cancelarán 49,482,836 CBFIs adquiridos por el fondo de recompra, según acuerdo de asamblea del 24 de abril de 2026.",
+    "La CNBV autorizó la actualización de la inscripción en el Registro Nacional de Valores mediante oficio 153/5134/2026 del 2 de septiembre de 2026.",
+    "Fecha de pago del canje: 14 de septiembre de 2026; fecha de registro y ex-derecho: 11 de septiembre de 2026.",
+    "Se canjeará el macrotítulo de CBFIs depositado en S.D. Indeval por un nuevo macrotítulo."
+   ],
+   "resumen": "Fibra Soma informó un canje de certificados bursátiles fiduciarios inmobiliarios serie 21 derivado de la cancelación de 49,482,836 CBFIs adquiridos por su fondo de recompra, aprobada en asamblea del 24 de abril de 2026. La CNBV autorizó la actualización de la inscripción y la Emisora canjeará el macrotítulo depositado en Indeval por uno nuevo.",
+   "titulo": "Canje serie 21 14/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/CFIBRAS/FACTIN/Canje_-_FIBRAs_103776_1788547198960.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-09-04T12:38",
+   "id": 247839,
+   "importante": false,
+   "ingles": false,
+   "ms": 1788547131000,
+   "puntos": [
+    "Se cancelan 49,482,836 CBFIs adquiridos por el fondo de recompra de la Emisora, acuerdo tomado en asamblea de tenedores del 24 de abril de 2026.",
+    "La CNBV autorizó la actualización de la inscripción en el Registro Nacional de Valores mediante oficio 153/5134/2026 del 2 de septiembre de 2026.",
+    "El canje del macrotítulo por el nuevo título definitivo será el 14 de septiembre de 2026.",
+    "El canje se lleva a cabo ante Indeval, en Paseo de la Reforma 255, 3er piso, Col. Cuauhtémoc, CDMX."
+   ],
+   "resumen": "Fibra Soma informó que, conforme a lo aprobado en la asamblea de tenedores del 24 de abril de 2026, se cancelarán 49,482,836 CBFIs que estaban en el fondo de recompra y se actualizará la inscripción de los certificados en el Registro Nacional de Valores. El canje del macrotítulo por uno nuevo se realizará el 14 de septiembre de 2026 ante Indeval.",
+   "titulo": "SOMA Aviso de Canje",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_103775_1788547132157.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-04T12:20",
+   "id": 247836,
+   "importante": false,
+   "ingles": false,
+   "ms": 1788546017000,
+   "puntos": [
+    "Se cancelan 49,482,836 CBFIs adquiridos por el fondo de recompra de la Emisora, cifra aprobada en asamblea del 24 de abril de 2026",
+    "La CNBV autorizó la actualización de la inscripción en el Registro Nacional de Valores mediante oficio 153/5134/2026 del 2 de septiembre de 2026",
+    "Fecha ex-derecho y de registro: 11 de septiembre de 2026; fecha de pago/canje: 14 de septiembre de 2026",
+    "El evento consiste en canjear el macrotítulo depositado en S.D. Indeval por un nuevo macrotítulo; cupón de pago 0, sin lugar de pago distinto a Indeval"
+   ],
+   "resumen": "Fibra Soma informó el canje del macrotítulo de sus CBFIs serie \"SOMA 21\" para reflejar la cancelación de 49,482,836 CBFIs que había adquirido su fondo de recompra, acuerdo aprobado en la asamblea de tenedores del 24 de abril de 2026. La CNBV autorizó el 2 de septiembre de 2026 la actualización de la inscripción de los CBFIs en el Registro Nacional de Valores, y el canje se realizará el 14 de septiembre de 2026.",
+   "titulo": "Canje serie 21 14/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/CFIBRAS/FACTIN/Canje_-_FIBRAs_103772_1788546017093.pdf"
+  }
+ ],
  "bolsa": "BIVA",
  "capitalizacion": 44076630478,
  "cbfis": 949927381,

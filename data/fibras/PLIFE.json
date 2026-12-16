@@ -1,5 +1,109 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-12-09T17:00",
+   "id": 205912,
+   "importante": true,
+   "ingles": false,
+   "ms": 1796857238340,
+   "puntos": [
+    "Contraprestación de $367,279,880.00 M.N. más el IVA correspondiente, liquidada con CBFIs previamente en tesorería.",
+    "La operación no implicó la emisión de nuevos CBFIs.",
+    "El portafolio queda con seis propiedades y aproximadamente 22,773 m² de área bruta rentable (ABR).",
+    "La incorporación de los otros dos inmuebles del Portafolio Objetivo se prevé para una etapa posterior, sujeta al cumplimiento de condiciones."
+   ],
+   "resumen": "Fibra Park Life concluyó la incorporación de dos propiedades residenciales en la Ciudad de México mediante una Aportación Parcial de su Portafolio Objetivo, aprobada por la Asamblea de Tenedores del 5 de noviembre de 2026. La contraprestación fue de $367,279,880.00 M.N. más IVA, pagada con CBFIs que estaban en tesorería, sin emitir nuevos CBFIs.",
+   "titulo": "Fibra Park Life concluye la Aportación Parcial del Portafolio Objetivo",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122262_PLIFE_2026_122262-261209-c6e506f2_1796857238340.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "fecha": "2026-10-29T11:03",
+   "id": 205577,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793293410470,
+   "puntos": [
+    "Precio de la adquisición hasta $1,535,849,920 M.N., con pago de hasta 6,981,136 CBFIs a un valor de referencia de $220.00 por CBFI (precio de la Oferta Pública Inicial)",
+    "Portafolio Objetivo: Activo Central Park (Guadalajara, 5,084.6 m2 ABR, 50 unidades), Activo Lamartine (Polanco, 1,866 m2, 45 unidades), Activo Paradox (Santa Fe, 9,262 m2, 113 unidades) y Activo San Pedro de los Pinos (626.62 m2, 12 unidade",
+    "El Comité Técnico aprobó y recomendó la adquisición el 22 de octubre de 2026 y la convocatoria a la Asamblea de Tenedores se publicó el 26 de octubre de 2026; las cartas de intención se firmaron el 8 de septiembre de 2026",
+    "Actualmente hay 25,000,000 de CBFIs: 6,600,224 en circulación y 18,399,776 en tesorería; el Activo Querétaro (198 unidades, ~15,855 m2 ABR) surtió efectos el 1 de octubre de 2026"
+   ],
+   "resumen": "Fibra Park Life publicó un folleto informativo de reestructuración societaria para someter a la Asamblea de Tenedores la adquisición de un portafolio de 4 inmuebles residenciales en Ciudad de México y Guadalajara, propiedad indirecta de una parte relacionada. El precio podría llegar hasta $1,535,849,920 y se pagaría con hasta 6,981,136 CBFIs ya emitidos que están en tesorería, valuados a $220 por CBFI. La operación representa aproximadamente el 233% del promedio de los activos totales consolidados de los últimos 12 meses.",
+   "titulo": "Folleto Informativo de Reestructuración Societaria",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121682_PLIFE_2026_121682-261029-eed91db8_1793293410470.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": false,
+   "fecha": "2026-10-23T09:15",
+   "id": 205405,
+   "importante": false,
+   "ingles": false,
+   "ms": 1792768546004,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "REPORTE DE RESULTADOS 3T 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121415_PLIFE_2026_121415-261023-00a1bf72_1792768546004.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-10-05T09:16",
+   "id": 205210,
+   "importante": true,
+   "ingles": false,
+   "ms": 1791213376852,
+   "puntos": [
+    "Inmueble con 198 unidades en renta y aproximadamente 15,855 m² de área bruta rentable (ABR).",
+    "Contraprestación: 3,534,318 CBFIs de tesorería valuados a $220.00 M.N. cada uno, equivalente a $777,549,960.00 M.N. más IVA.",
+    "La operación no implicó emisión de nuevos CBFIs; quedan 6,600,224 CBFIs en circulación y 18,399,776 en tesorería.",
+    "El portafolio queda con 4 propiedades, 287 unidades residenciales y aproximadamente 20,279 m² de ABR, ampliando su presencia a Querétaro."
+   ],
+   "resumen": "Fibra Park Life concluyó la adquisición e incorporación de Park Life Querétaro (antes High Park Querétaro), un activo residencial en Centro Sur, Querétaro, tras la autorización de concentración de la Comisión Nacional Antimonopolio el 27 de agosto de 2026. La contraprestación se pagó con 3,534,318 CBFIs de tesorería a un valor de referencia de $220.00 por CBFI, sin emitir nuevos certificados.",
+   "titulo": "Fibra Park Life concluye la adquisición de Park Life Querétaro",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121067_PLIFE_2026_121067-261005-039534ce_1791213376852.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-24T17:37",
+   "id": 204306,
+   "importante": true,
+   "ingles": false,
+   "ms": 1784936276533,
+   "puntos": [
+    "Distribución de MXN$2.20 por CBFI pagada el 21 de julio de 2026, resultado de las utilidades del 2T26.",
+    "OPI por 1,218,178 CBFIs con monto de colocación de $267,999,160 pesos y sobresuscripción de 1.1x; inicio de cotización el 1 de abril de 2026.",
+    "Portafolio inicial de 3 propiedades en CDMX (Condesa, Polanco y Santa Fe) con 89 unidades, 4,424 m² de ABR y 75.4% de ocupación.",
+    "NOI por CBFI de MXN$2.41 y FFO por CBFI de MXN$2.83; LTV de 0% y 3,065,906 CBFIs en circulación."
+   ],
+   "resumen": "Fibra Park Life (PLIFE26) reportó sus resultados no auditados del 2T26, su primer trimestre como emisora listada en la BMV desde el 1 de abril de 2026. El fideicomiso generó ingresos por MXN$10,625 miles, un NOI de MXN$7,398 miles con margen de 69.6% y una utilidad neta de MXN$8,688 miles, y realizó su primera distribución de MXN$2.20 por CBFI el 21 de julio de 2026.",
+   "titulo": "PLIFE26 REPORTE DE RESULTADOS SEGUNDO TRIMESTRE",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119699_PLIFE_2026_119699-260724-4b6bf130_1784936276533.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-07-21T18:26",
+   "id": 204197,
+   "importante": true,
+   "ingles": false,
+   "ms": 1784680015663,
+   "puntos": [
+    "Distribución por CBFI: $2.20 M.N.",
+    "Concepto fiscal: reembolso de capital en su totalidad.",
+    "Fecha ex-derecho: 17 de julio de 2026; fecha de registro: 20 de julio de 2026.",
+    "Fecha de pago: 21 de julio de 2026."
+   ],
+   "resumen": "Fibra Park Life (PLIFE 26) realizó el pago de su primera distribución en efectivo a tenedores de CBFIs, por $2.20 M.N. por CBFI, en su totalidad como reembolso de capital. La fecha ex-derecho fue el 17 de julio de 2026, el registro el 20 de julio de 2026 y el pago el 21 de julio de 2026.",
+   "titulo": "Fibra Park Life realiza su primera distribución en efectivo a los tenedores de CBFIs \"PLIFE 26\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119527_PLIFE_2026_119527-260721-13b80a41_1784680015663.pdf"
+  }
+ ],
  "bolsa": "BMV",
  "capitalizacion": 1498250848,
  "cbfis": 6600224,

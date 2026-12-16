@@ -1,5 +1,109 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "asamblea",
+   "con_ia": false,
+   "fecha": "2026-10-16T12:14",
+   "id": 249433,
+   "importante": false,
+   "ingles": false,
+   "ms": 1792174476000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Acta de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/BMULTI/PALX_22_Acta_Asamblea_09_Oct_2026_S_L_1792174437300.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-10-12T12:47",
+   "id": 249184,
+   "importante": false,
+   "ingles": false,
+   "ms": 1791830828000,
+   "puntos": [
+    "Asamblea celebrada el 09/10/2026 a las 10:00, con 96.35% de asistencia.",
+    "Se aprueba ampliar el período de transición hasta el 30 de abril de 2027.",
+    "La ampliación se reconoce con efectos continuos desde el 19 de septiembre de 2026.",
+    "Se instruye formalizar la ampliación mediante convenio modificatorio al Contrato de Administración Transitoria."
+   ],
+   "resumen": "La asamblea de tenedores de títulos Serie 22 de PALX aprobó ampliar el período de transición del Contrato de Administración Transitoria hasta el 30 de abril de 2027. La ampliación surte efectos desde la fecha de la asamblea y se reconoce de forma continua e ininterrumpida desde el 19 de septiembre de 2026.",
+   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/BMULTI/Acuerdos_de_asamblea_105136_1791830828378.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-28T11:50",
+   "id": 248584,
+   "importante": false,
+   "ingles": false,
+   "ms": 1790617838000,
+   "puntos": [
+    "Asamblea de tenedores de títulos Serie 22 el 09/10/2026 a las 10:00 horas en Torre Esmeralda I, Blvd. Manuel Ávila Camacho No. 40, piso 22, Lomas de Chapultepec, CDMX.",
+    "El punto principal del orden del día es la propuesta para ampliar el periodo de transición previsto en el contrato de prestación de servicios celebrado con Administradora Agrofibra, S.C.",
+    "También se propone instruir al Fiduciario, Representante Común, Administradora Agrofibra, al Administrador y al Comité Técnico a formalizar los actos aprobados, y designar delegados especiales.",
+    "Los tenedores deben exhibir constancias de depósito de Indeval, el listado de tenedores y, en su caso, carta poder ante el representante común (Torre Esmeralda I, piso 22) hasta al menos un día hábil antes de la asamblea, en horario de 9:00"
+   ],
+   "resumen": "Patria Lexington Fibra (PALX) convocó a asamblea de tenedores de los certificados bursátiles Serie 22 para el 9 de octubre de 2026, con el fin de someter a aprobación la ampliación del periodo de transición previsto en el contrato de prestación de servicios con Administradora Agrofibra, S.C. Los tenedores deberán solicitar sus pases de asistencia al representante común antes de la asamblea.",
+   "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/CASAMBLEA/BMULTI/Convocatoria_de_asamblea_104532_1790617838234.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-09-07T20:26",
+   "id": 247902,
+   "importante": false,
+   "ingles": false,
+   "ms": 1788834390000,
+   "puntos": [
+    "Canje de 1 título actual por 1 título nuevo de la serie 22, ahora con clave de pizarra \"PALX 22\" (antes \"AGRO 22\").",
+    "Fecha de registro y fecha ex-derecho: 15/09/2026; fecha de pago: 17/09/2026; el canje se lleva a cabo ante Invalu a partir del 17/09/2026.",
+    "Cupón de pago y cupón actual: 0, por lo que el aviso no considera pago de distribuciones.",
+    "Los acuerdos de la asamblea del 15/12/2025 incluyeron el cambio de nombre a Patria Lexington Fibra, el cambio de logo y la designación de PatHoldCo Servicios Corporativos como nuevo administrador externo, en sustitución de Administradora Ag"
+   ],
+   "resumen": "El fiduciario avisó el canje de los títulos de la serie 22 de la emisión antes conocida como AGRO, que pasará a identificarse como \"PALX 22\", como parte de los acuerdos de la Asamblea Extraordinaria de Tenedores del 15 de diciembre de 2025, en la que se aprobó el cambio de nombre a Patria Lexington Fibra y la sustitución de administrador. El canje se realiza en Invalu y no implica pago de cupón.",
+   "titulo": "Canje serie 22 17/09/2026",
+   "url": "https://www.biva.mx/storage/information-send/CFIBRAS/FACTIN/Canje_-_FIBRAs_103838_1788834390641.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-07-24T12:24",
+   "id": 245982,
+   "importante": false,
+   "ingles": false,
+   "ms": 1784917472000,
+   "puntos": [
+    "Monto diferido de USD$19,100.00 mensuales más IVA",
+    "Aplica para los meses de julio a diciembre de 2026",
+    "Activo involucrado: GEAR; solicitud del arrendatario por cuotas compensatorias al cultivo",
+    "Autorizado por el Comité Técnico del Fideicomiso Irrevocable 4755 (BIVA: AGRO 22), sujeto a términos y condiciones"
+   ],
+   "resumen": "Patria Lexington Fibra (antes AgroFibra) informó que, a solicitud del arrendatario del activo GEAR, el Comité Técnico autorizó ampliar el plazo del diferimiento temporal en el cobro de la renta mensual debido a las cuotas compensatorias que afectan al cultivo del inmueble. El diferimiento se reflejará en los estados financieros que la fibra publique conforme a la legislación aplicable.",
+   "titulo": "PATRIA LEXINGTON FIBRA ANUNCIA EL DIFERIMIENTO TEMPORAL EN COBRO DE RENTA",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_101918_1784917472416.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": true,
+   "fecha": "2026-06-19T17:05",
+   "id": 244507,
+   "importante": false,
+   "ingles": false,
+   "ms": 1781910306000,
+   "puntos": [
+    "Se amplía por 3 meses la vigencia del contrato de Administración en Transición.",
+    "El convenio se celebró con Administradora Agrofibra, S.C. y el Administrador del Fideicomiso.",
+    "El contrato fue aprobado en la Asamblea de Tenedores del 15 de diciembre de 2025.",
+    "Fecha de publicación del evento relevante: 19 de junio de 2026."
+   ],
+   "resumen": "Patria Lexington Fibra informó que celebró un convenio con Administradora Agrofibra, S.C. y el Administrador del Fideicomiso para ampliar por 3 meses la vigencia del contrato de Administración en Transición, aprobado en la Asamblea de Tenedores del 15 de diciembre de 2025. El fideicomiso refrendó su compromiso con las mejores prácticas de gobierno corporativo y la protección de los inversionistas.",
+   "titulo": "Fideicomiso No. 4755 - Instrucción evento relevante",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_100426_1781910306515.pdf"
+  }
+ ],
  "bolsa": "BIVA",
  "capitalizacion": null,
  "cbfis": 28082400,

@@ -1,5 +1,145 @@
 {
- "avisos": [],
+ "avisos": [
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "fecha": "2026-10-30T19:15",
+   "id": 205661,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793409315014,
+   "puntos": [
+    "La asamblea de tenedores está programada para el 9 de noviembre de 2026; la convocatoria se publicó el 29 de octubre de 2026 vía EMISNET y el periódico El Economista.",
+    "La reestructura societaria se someterá a discusión en la Asamblea Ordinaria de Tenedores y se prevé conforme a la fracción IV del artículo 104 de la Ley del Mercado de Valores.",
+    "Fibra Next difiere la declaración de información de la reestructura societaria, que requiere datos conforme al Anexo P de la CUE, hasta contar con la información completa.",
+    "La reestructura depende de negociaciones con propietarios de inmuebles en proceso de adquisición competitivo y confidencial en el Estado de México, Ciudad de México, Nuevo León, Chihuahua, Querétaro, Guanajuato, Saltillo, Tijuana y Jalisco,"
+   ],
+   "resumen": "Fibra Next informó que el material para votar en su asamblea del 9 de noviembre de 2026 ya está disponible en su página de internet. También avisó que difiere la publicación de la declaración de información sobre una posible reestructura societaria, porque aún no cuenta con la información operativa, contable y financiera necesaria.",
+   "titulo": "FIBRA NEXT INFORMA RESPECTO AL MATERIAL DISPONIBLE PARA SU PRÓXIMA ASAMBLEA",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121838_NEXT_2026_121838-261030-96a61903_1793409315014.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": false,
+   "fecha": "2026-10-27T07:24",
+   "id": 205455,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793107498522,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121499_NEXT_2026_121499-261027-92395850_1793107498522.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "con_ia": true,
+   "fecha": "2026-10-26T07:27",
+   "id": 205423,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793021246016,
+   "puntos": [
+    "Se intercambiaron US$1.1 mil millones de Notas Existentes, equivalentes a ~76% del monto de bonos elegibles; el precio se fijó el 15 de octubre de 2026.",
+    "Notas 2036: US$572.7 millones, sobretasa UST10+170 pb, cupón 6.793%.",
+    "Notas 2056: US$544.4 millones, sobretasa UST30+230 pb, cupón 7.731%.",
+    "Calificaciones Baa3 por Moody's y BBB- por Fitch; el plazo promedio de los bonos en dólares pasa de 12 a 15 años y el de la deuda total de 8 a 10 años (proforma 2T26)."
+   ],
+   "resumen": "Fibra NEXT concluyó el intercambio de US$1.1 mil millones de notas senior existentes por dos nuevas series de Notas Senior Vinculadas a la Sustentabilidad con vencimiento en 2036 y 2056. La operación no implicó recursos nuevos ni mayor endeudamiento; al contrario, la deuda total se reduce en aproximadamente US$20 millones y el plazo promedio de la deuda se extiende.",
+   "titulo": "INTERCAMBIO DE BONOS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121447_NEXT_2026_121447-261026-454d8a9f_1793021246016.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-10-02T07:35",
+   "id": 205203,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790948142226,
+   "puntos": [
+    "Adquiere 2 inmuebles industriales Clase A en el Estado de México llamados \"Saturno\", con una superficie estimada de 500,000 m2 de área rentable: cerca de 207,000 m2 arrendados y 293,000 m2 por desarrollar.",
+    "Inversión total estimada de $11,550 millones de pesos, que incluye costo de adquisición y la inversión estimada para el desarrollo.",
+    "Pago mediante una mezcla de CBFIs de Fibra Next (~35% de la inversión), asunción de deuda de aproximadamente $3,720 millones de pesos y efectivo.",
+    "Se estima un ingreso neto operativo anual de aproximadamente $1,035 millones de pesos una vez estabilizados los activos en 12 a 18 meses, equivalente a un rendimiento aproximado de 9.0% sobre la inversión total."
+   ],
+   "resumen": "Fibra Next anunció la adquisición de 2 inmuebles industriales Clase A en el Estado de México denominados \"Saturno\", con una inversión total estimada de $11,550 millones de pesos. La operación se pagará con una mezcla de CBFIs (~35%), asunción de deuda por aproximadamente $3,720 millones y efectivo, y los activos se consolidarán a partir del cuarto trimestre de 2026.",
+   "titulo": "FIBRA NEXT ADQUIERE LAS PROPIEDADES DENOMINADAS SATURNO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121050_NEXT_2026_121050-261002-c24ce4d2_1790948142226.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-08-19T12:57",
+   "id": 204903,
+   "importante": false,
+   "ingles": false,
+   "ms": 1787165842079,
+   "puntos": [
+    "Nombramiento con efectos a partir del 17 de agosto de 2026; reporta directamente al Director General de Fibra NEXT.",
+    "Alexander Oechler cuenta con 23 años de experiencia en banca de inversión y ha ejecutado transacciones por más de US$50,000 millones.",
+    "Se desempeñó como Director General de Banca de Inversión de Citi para México de 2019 a 2024 y antes fue Director y Vicepresidente en Bank of America Merrill Lynch en la Ciudad de México.",
+    "Sus funciones incluirán colocaciones de capital y emisiones de deuda, gestión de la estructura de capital y del perfil de vencimientos, y la comunicación con el mercado; es Ingeniero Industrial por la Universidad Iberoamericana."
+   ],
+   "resumen": "Fibra NEXT informó el nombramiento de Alexander Oechler como Director de Mercado de Capitales y Relación con Inversionistas, con efectos a partir del 17 de agosto de 2026 y reportando directamente al Director General. Oechler apoyará la estrategia de mercado de capitales, colocaciones de capital, emisiones de deuda y la relación con inversionistas.",
+   "titulo": "FIBRA NEXT INFORMA SOBRE INCORPORACIÓN DE DIRECTOR DE MERCADOS DE CAPITALES Y RELACIÓN CON INVERSIONISTAS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120417_NEXT_2026_120417-260819-81befa63_1787165842079.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "con_ia": true,
+   "fecha": "2026-08-13T17:54",
+   "id": 204874,
+   "importante": false,
+   "ingles": false,
+   "ms": 1786665242239,
+   "puntos": [
+    "Jhovany Alfan Galvan se incorpora a Fibra NEXT como Director Jurídico (CLO) a partir del 1 de agosto.",
+    "Trayectoria de más de 15 años en el sector inmobiliario, con especial énfasis en M&A, financiamientos, derecho bursátil, corporativo y regulatorio.",
+    "Ha participado en emisiones y colocación de valores en la BMV y mercados internacionales, incluyendo deuda local y reglas 144-A y Reg-S.",
+    "Su experiencia incluye fideicomisos, joint ventures, CKDs y autorizaciones ante la CNBV y la CNA, entre otras."
+   ],
+   "resumen": "Fibra NEXT informó la incorporación de Jhovany Alfan Galvan como Director Jurídico (CLO) a partir del 1 de agosto. El directivo cuenta con más de 15 años de experiencia en el sector inmobiliario, con énfasis en fusiones y adquisiciones, financiamientos y derecho bursátil.",
+   "titulo": "FIBRA NEXT INFORMA SOBRE INCORPORACION DE DIRECTOR JURIDICO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120368_NEXT_2026_120368-260813-700ef34b_1786665242239.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-07-27T15:12",
+   "id": 204511,
+   "importante": true,
+   "ingles": false,
+   "ms": 1785186765911,
+   "puntos": [
+    "Distribución trimestral de Ps. $1.5455 por CBFI, equivalente al 100% del AFFO del trimestre; 50% corresponde a resultado fiscal y 50% a retorno de capital.",
+    "Ingresos totales de Ps. $2,879.0 millones (+3.2% vs. 1T26), EBITDA de Ps. $2,475.0 millones (+3.8%) con margen de 86.0%, y AFFO total con crecimiento de 5.4%.",
+    "Se cerró la adquisición de Triple Home Run por Ps. $7.3 mil millones y la de Atlas por USD $138.2 millones; se aprobó Saturno por Ps. $11,475 millones, con Cap Rate combinado de 9.0%.",
+    "Ocupación del portafolio operativo de 97.8%, caja de aproximadamente Ps. $5,440 millones y LTV de 33.1% al cierre del trimestre."
+   ],
+   "resumen": "Fibra NEXT reportó resultados del segundo trimestre de 2026 con crecimiento en ingresos, NOI, EBITDA y AFFO, y anunció una distribución trimestral equivalente al 100% del AFFO. También informó el cierre de adquisiciones y la aprobación de una nueva compra, con lo que comprometió el 100% de los recursos de su oferta pública inicial y subsecuente.",
+   "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 2T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119728_NEXT_2026_119728-260727-4a8899e5_1785186765911.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-06-30T14:17",
+   "id": 204038,
+   "importante": true,
+   "ingles": false,
+   "ms": 1782850643671,
+   "puntos": [
+    "El Portafolio Saturno cuenta con aproximadamente 501,659 m² de área bruta rentable total: 207,479 m² estabilizados y 294,180 m² en desarrollo.",
+    "Se estima un NOI total de Ps. 1,032.5 millones y un Cap Rate combinado de 9.0%.",
+    "El pago de la adquisición podrá realizarse en efectivo, CBFIs o una combinación de éstos.",
+    "Con esta adquisición y las anunciadas previamente, NEXT habrá invertido la totalidad de los recursos obtenidos en su oferta pública inicial y en su oferta pública subsecuente."
+   ],
+   "resumen": "El Comité Técnico de Fibra NEXT aprobó, con opinión favorable del Comité de Prácticas, la adquisición del Portafolio Saturno, integrado por dos propiedades industriales en el Área Metropolitana de la Ciudad de México. El pago podrá realizarse en efectivo, CBFIs o una combinación de ambos.",
+   "titulo": "FIBRA NEXT INFORMA SOBRE LA APROBACIÓN DE SUS ÓRGANOS DE GOBIERNO PARA LA ADQUISICIÓN DEL PORTAFOLIO SATURNO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119168_NEXT_2026_119168-260630-057327ce_1782850643671.pdf"
+  }
+ ],
  "bolsa": "BMV",
  "capitalizacion": 41922027988,
  "cbfis": 429045420,

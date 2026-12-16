@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:56",
+ "actualizado": "2026-12-15T20:21",
  "categorias": {
   "adquisicion": "Compra o venta",
   "anual": "Informe anual",
@@ -189,7 +189,11 @@
    "precio": null,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "oferta",
+    "fecha": "2026-12-11T16:52",
+    "titulo": "FIBRA INFRAEX INFORMA SOBRE LA PUBLICACIÓN DEL FOLLETO INFORMATIVO DE REESTRUCTURA SOCIETARIA, Y LA INFORMACIÓN FINANCIERA PENDIENTE DE INCORPORACIÓN"
+   }
   },
   {
    "bolsa": "BMV",
@@ -245,7 +249,11 @@
    "precio": 97.71,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "asamblea",
+    "fecha": "2026-10-30T19:15",
+    "titulo": "FIBRA NEXT INFORMA RESPECTO AL MATERIAL DISPONIBLE PARA SU PRÓXIMA ASAMBLEA"
+   }
   },
   {
    "bolsa": "BIVA",
@@ -286,7 +294,11 @@
    "precio": 227.0,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "adquisicion",
+    "fecha": "2026-12-09T17:00",
+    "titulo": "Fibra Park Life concluye la Aportación Parcial del Portafolio Objetivo"
+   }
   },
   {
    "bolsa": "BMV",
@@ -307,7 +319,7 @@
    "bolsa": "BMV",
    "clave": "FIBRAPL",
    "nombre": "Fibra Prologis",
-   "ocupacion": null,
+   "ocupacion": "96.5%",
    "periodo": "3T26",
    "precio": 86.96,
    "rendimiento": null,
@@ -368,7 +380,11 @@
    "precio": 46.4,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "deuda",
+    "fecha": "2026-12-10T10:10",
+    "titulo": "FIBRA SOMA Crédito Revolvente"
+   }
   },
   {
    "bolsa": "BMV",
@@ -379,7 +395,11 @@
    "precio": 24.36,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "adquisicion",
+    "fecha": "2026-11-20T13:23",
+    "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN TERRENO IDENTIFICADO COMO \"VIADUCTO\" EN CDMX"
+   }
   },
   {
    "bolsa": "BMV",
@@ -391,9 +411,9 @@
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
-    "categoria": "deuda",
-    "fecha": "2026-10-26T07:17",
-    "titulo": "INTERCAMBIO DE BONOS"
+    "categoria": "trimestral",
+    "fecha": "2026-10-28T15:06",
+    "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26"
    }
   },
   {
@@ -420,7 +440,11 @@
    "precio": 20.0,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "oferta",
+    "fecha": "2026-10-12T13:24",
+    "titulo": "SEGUNDA COLACACIÓN DERIVADA DEL EJERCICIO DE DERECHO DE PREFERENCIA"
+   }
   },
   {
    "bolsa": "BMV",
@@ -446,7 +470,11 @@
    "precio": null,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "asamblea",
+    "fecha": "2026-10-16T12:14",
+    "titulo": "Acta de asamblea Tenedores de títulos Serie 22 09/10/2026"
+   }
   },
   {
    "bolsa": "BIVA",
@@ -457,10 +485,14 @@
    "precio": 19.5,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
-   "ultimo": null
+   "ultimo": {
+    "categoria": "distribucion",
+    "fecha": "2026-11-10T17:35",
+    "titulo": "\"XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22) \""
+   }
   }
  ],
- "revisado": "2026-12-15T17:56",
+ "revisado": "2026-12-15T20:21",
  "ultimo_id": 266789,
  "version": 1
 }

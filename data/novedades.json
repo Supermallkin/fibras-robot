@@ -21,6 +21,26 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122296_FIBRAHD_2026_122296-261211-c6105d99_1797030178355.pdf"
   },
   {
+   "categoria": "oferta",
+   "clave": "INFRAEX",
+   "con_ia": true,
+   "fecha": "2026-12-11T16:52",
+   "id": 205936,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797029572283,
+   "nombre": "Fibra Infraex",
+   "puntos": [
+    "Publicación del folleto informativo de la reestructura societaria de Fibra Infraex",
+    "Señala información financiera pendiente de incorporación al folleto",
+    "Fecha del aviso: 11 de diciembre de 2026",
+    "El documento no precisa montos, fechas de pago ni condiciones de la reestructura"
+   ],
+   "resumen": "Fibra Infraex informó la publicación del folleto informativo relacionado con su reestructura societaria, así como que existe información financiera pendiente de incorporarse. El aviso corresponde al 11 de diciembre de 2026 y no detalla montos ni condiciones de la operación en el texto disponible.",
+   "titulo": "FIBRA INFRAEX INFORMA SOBRE LA PUBLICACIÓN DEL FOLLETO INFORMATIVO DE REESTRUCTURA SOCIETARIA, Y LA INFORMACIÓN FINANCIERA PENDIENTE DE INCORPORACIÓN",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122295_INFRAEX_2026_122295-261211-85c73c51_1797029572283.pdf"
+  },
+  {
    "categoria": "otro",
    "clave": "FMX",
    "con_ia": true,
@@ -82,6 +102,46 @@
   },
   {
    "categoria": "deuda",
+   "clave": "SOMA",
+   "con_ia": true,
+   "fecha": "2026-12-10T10:10",
+   "id": 252044,
+   "importante": false,
+   "ingles": false,
+   "ms": 1796919056000,
+   "nombre": "Fibra Soma",
+   "puntos": [
+    "Monto del crédito: MXN$4,000 millones y USD$150 millones.",
+    "Es un crédito sindicado revolvente, multitramo y multidivisa.",
+    "Sus condiciones financieras están vinculadas a indicadores de desempeño ambiental y social, como metas de descarbonización e inversión social.",
+    "Los recursos podrán usarse para fines corporativos generales; el aviso es del 10 de diciembre de 2026."
+   ],
+   "resumen": "Fibra SOMA concretó su primer préstamo vinculado a la sostenibilidad: un crédito sindicado revolvente, multitramo y multidivisa por MXN$4,000 millones y USD$150 millones, cuyas condiciones financieras dependen del cumplimiento de indicadores ambientales y sociales. Los recursos podrán destinarse a fines corporativos generales.",
+   "titulo": "FIBRA SOMA Crédito Revolvente",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108019_1796919056696.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "PLIFE",
+   "con_ia": true,
+   "fecha": "2026-12-09T17:00",
+   "id": 205912,
+   "importante": true,
+   "ingles": false,
+   "ms": 1796857238340,
+   "nombre": "Fibra Park Life",
+   "puntos": [
+    "Contraprestación de $367,279,880.00 M.N. más el IVA correspondiente, liquidada con CBFIs previamente en tesorería.",
+    "La operación no implicó la emisión de nuevos CBFIs.",
+    "El portafolio queda con seis propiedades y aproximadamente 22,773 m² de área bruta rentable (ABR).",
+    "La incorporación de los otros dos inmuebles del Portafolio Objetivo se prevé para una etapa posterior, sujeta al cumplimiento de condiciones."
+   ],
+   "resumen": "Fibra Park Life concluyó la incorporación de dos propiedades residenciales en la Ciudad de México mediante una Aportación Parcial de su Portafolio Objetivo, aprobada por la Asamblea de Tenedores del 5 de noviembre de 2026. La contraprestación fue de $367,279,880.00 M.N. más IVA, pagada con CBFIs que estaban en tesorería, sin emitir nuevos CBFIs.",
+   "titulo": "Fibra Park Life concluye la Aportación Parcial del Portafolio Objetivo",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122262_PLIFE_2026_122262-261209-c6e506f2_1796857238340.pdf"
+  },
+  {
+   "categoria": "deuda",
    "clave": "FSHOP",
    "con_ia": true,
    "fecha": "2026-12-09T10:18",
@@ -99,6 +159,26 @@
    "resumen": "FibraShop liquidó anticipadamente la totalidad del bono FSHOP 17-2, cuyo vencimiento estaba previsto para julio de 2027 y cuyo saldo de principal era de 1,600 millones de pesos. La amortización se financió con parte de los recursos de dos créditos bancarios suscritos el 26 de noviembre por hasta 8,550 millones de pesos, en lo que describió como la mayor operación de refinanciamiento de su historia.",
    "titulo": "FIBRASHOP ANUNCIA LA LIQUIDACIÓN DEL BONO FSHOP 17-2",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122254_FSHOP_2026_122254-261209-74b740ec_1796833126684.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "INFRAEX",
+   "con_ia": true,
+   "fecha": "2026-12-08T18:20",
+   "id": 205901,
+   "importante": true,
+   "ingles": false,
+   "ms": 1796775622298,
+   "nombre": "Fibra Infraex",
+   "puntos": [
+    "Aviso publicado el 8 de diciembre de 2026; se trata de la firma de un contrato de compraventa para la adquisición de las acciones de un activo de infraestructura social.",
+    "El activo es propiedad de los fideicomisos irrevocables 188148 (antes F/00735) y F/175992, donde BlackRock México Infraestructura I y II actúan como administrador, fideicomitente y fideicomisario en segundo lugar.",
+    "La adquisición está sujeta al cumplimiento de diversas condiciones suspensivas previstas en el contrato de compraventa.",
+    "El administrador convocará a una asamblea de tenedores de los CBFEs Serie A para presentar información sobre el contrato y el seguimiento de la operación."
+   ],
+   "resumen": "Fibra Infraex (INFRAEX18) informó que firmó un contrato de compraventa para adquirir las acciones de un activo de infraestructura social, operación que aún está sujeta al cumplimiento de condiciones suspensivas. El administrador convocará a una asamblea de tenedores de CBFEs Serie A para presentar información del contrato y el seguimiento de la operación.",
+   "titulo": "FIBRA INFRAEX INFORMA QUE HA FIRMADO UN CONTRATO DE COMPRAVENTA SUJETO A CONDICIONES SUSPENSIVAS PARA LA ADQUISICIÓN DE UN ACTIVO.",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122249_INFRAEX_2026_122249-261208-63a7299e_1796775622298.pdf"
   },
   {
    "categoria": "otro",
@@ -531,6 +611,26 @@
    "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/BMULTI/Acuerdos_de_asamblea_107058_1795219516157.pdf"
   },
   {
+   "categoria": "adquisicion",
+   "clave": "STORAGE",
+   "con_ia": true,
+   "fecha": "2026-11-20T13:23",
+   "id": 205794,
+   "importante": true,
+   "ingles": false,
+   "ms": 1795202616166,
+   "nombre": "Fibra Storage",
+   "puntos": [
+    "Adquisición de un terreno identificado como \"Viaducto\" en Viaducto Miguel Alemán No. 63 Bis, Colonia Escandón, CDMX",
+    "Precio de la adquisición: $76 millones de pesos incluyendo gastos de cierre",
+    "Formalización mediante escritura pública el 17 de noviembre de 2026",
+    "Anuncio publicado el 20 de noviembre de 2026 por el fiduciario del fideicomiso CIB/572 (BMV: STORAGE 18)"
+   ],
+   "resumen": "Fibra Storage informó que el 17 de noviembre de 2026 formalizó mediante escritura pública la adquisición del terreno ubicado en Viaducto Miguel Alemán No. 63 Bis, Colonia Escandón, en CDMX. El precio de la operación fue de $76 millones de pesos incluyendo gastos de cierre.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN TERRENO IDENTIFICADO COMO \"VIADUCTO\" EN CDMX",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122031_STORAGE_2026_122031-261120-d8f3a4db_1795202616166.pdf"
+  },
+  {
    "categoria": "oferta",
    "clave": "FCFE",
    "con_ia": false,
@@ -706,6 +806,26 @@
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106850_1794615820240.pdf"
   },
   {
+   "categoria": "distribucion",
+   "clave": "INFRAEX",
+   "con_ia": true,
+   "fecha": "2026-11-13T16:42",
+   "id": 205757,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794609732849,
+   "nombre": "Fibra Infraex",
+   "puntos": [
+    "Monto total a distribuir: $160,717,537.26 pesos mexicanos, con 472,698,639 CBFEs en circulación.",
+    "Distribución por CBFE Serie \"B\": $0.3400000000000 pesos.",
+    "Tipo de distribución: Extraordinaria; concepto: dividendo a cuenta de resultado fiscal proyectado para el ejercicio 2026.",
+    "Fecha de pago: 24 de noviembre de 2026; fecha ex-derecho y de registro: 23 de noviembre de 2026. El importe fue revisado por el Comité Técnico."
+   ],
+   "resumen": "Fibra Infraex (INFRAEX18) anunció una distribución trimestral de flujo a tenedores de CBFE Serie \"B\" por un monto total de $160,717,537.26 pesos mexicanos, equivalente a $0.3400000000000 pesos por CBFE. El pago se realizará el 24 de noviembre de 2026, con fecha ex-derecho y de registro el 23 de noviembre de 2026, bajo el concepto de dividendo a cuenta del resultado fiscal proyectado de 2026.",
+   "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $160,717,537.26 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL PROYECTADO PARA EJERCICIO 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121975_INFRAEX_2026_121975-261113-c9649798_1794609732849.pdf"
+  },
+  {
    "categoria": "adquisicion",
    "clave": "FMTY",
    "con_ia": true,
@@ -826,6 +946,26 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121939_FIBRAUP_2026_121939-261111-8646bb22_1794441612995.pdf"
   },
   {
+   "categoria": "distribucion",
+   "clave": "SOMA",
+   "con_ia": true,
+   "fecha": "2026-11-11T17:45",
+   "id": 250790,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794440711000,
+   "nombre": "Fibra Soma",
+   "puntos": [
+    "Monto total de la distribución: $750,000,000 (setecientos cincuenta millones de pesos), pagadera de forma prorrata según los Certificados que cada tenedor posea.",
+    "Fecha de pago: 20 de noviembre de 2026, en oficinas de S.D. Indeval (Paseo de la Reforma No. 255, 2º y 3er piso, Col. Cuauhtémoc, CDMX), de lunes a viernes de 9:30 a 13:00 horas.",
+    "Aprobada por el Comité Técnico el 30 de octubre de 2026, con opinión favorable del Comité de Auditoría y Prácticas Societarias y aprobación del Comité de Inversiones con la totalidad de votos de los Miembros Independientes.",
+    "Se paga como reembolso de capital conforme a la Cláusula 16.4 incisos (a)(e) y (h) del Contrato de Fideicomiso; no se considera dividendo y no se apega al artículo 187 de la Ley del Impuesto Sobre la Renta."
+   ],
+   "resumen": "Fibra Soma avisó a los tenedores de los Certificados Bursátiles Fiduciarios Inmobiliarios clave \"SOMA 21\" que, tras la aprobación del Comité Técnico del 30 de octubre de 2026, se decretó una distribución por reembolso de capital de $750,000,000 de forma prorrata entre los Certificados en circulación, pagadera el 20 de noviembre de 2026.",
+   "titulo": "AVISO A LOS TENEDORES DE LOS CERTIFICADOS",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106753_1794440711678.pdf"
+  },
+  {
    "categoria": "calificacion",
    "clave": "FMTY",
    "con_ia": true,
@@ -867,6 +1007,26 @@
   },
   {
    "categoria": "distribucion",
+   "clave": "XFRA",
+   "con_ia": true,
+   "fecha": "2026-11-10T17:35",
+   "id": 250739,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794353729000,
+   "nombre": "Xinfra Fibra E",
+   "puntos": [
+    "Monto por CBFE Serie A (XFRA22): $0.35 pesos, bajo el concepto de \"resultado fiscal\".",
+    "Monto total de la distribución: $237,686,579.55.",
+    "Fecha ex-derecho y de registro: 18 de noviembre de 2026; fecha de pago: 19 de noviembre de 2026.",
+    "El fiduciario emisor no retendrá ISR; la retención la hará el intermediario financiero conforme al régimen fiscal de cada tenedor."
+   ],
+   "resumen": "Xinfra anunció una distribución trimestral bajo el concepto de \"resultado fiscal\" de $0.35 pesos por CBFE Serie A (XFRA22), con fecha de pago el 19 de noviembre de 2026. El monto total a distribuir es de $237,686,579.55.",
+   "titulo": "\"XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22) \"",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106700_1794353729732.pdf"
+  },
+  {
+   "categoria": "distribucion",
    "clave": "FHIPO",
    "con_ia": true,
    "fecha": "2026-11-10T17:23",
@@ -904,6 +1064,46 @@
    "resumen": "FHIPO anunció una distribución por reembolso de capital de la serie 14 correspondiente al tercer trimestre de 2026. El pago se realizará el 19 de noviembre de 2026 y la fecha ex-derecho y de registro es el 18 de noviembre de 2026.",
    "titulo": "Reembolso serie 14 19/11/2026",
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_106695_1794352996027.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "clave": "SOMA",
+   "con_ia": true,
+   "fecha": "2026-11-10T16:29",
+   "id": 250724,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794349781000,
+   "nombre": "Fibra Soma",
+   "puntos": [
+    "Monto total de la distribución: $750,000,000 MXN, en concepto de reembolso de capital (no dividendo).",
+    "Importe por título: $0.7895340370234 MXN sobre 949,927,381 títulos.",
+    "Fecha de pago: 20 de noviembre de 2026; fecha de registro y ex-derecho: 19 de noviembre de 2026.",
+    "Pago en S.D. INDEVAL; aprobado por el Comité Técnico el 30 de octubre de 2026 conforme a la Cláusula 16.4 del contrato de fideicomiso."
+   ],
+   "resumen": "Fibra Soma (SOMA) avisó el decreto de una distribución en concepto de reembolso de capital por $750,000,000 MXN, aprobada por el Comité Técnico el 30 de octubre de 2026. El pago se realizará el 20 de noviembre de 2026 a los tenedores de los certificados bursátiles fiduciarios inmobiliarios serie 21, con registro y fecha ex-derecho el 19 de noviembre de 2026.",
+   "titulo": "Reembolso serie 21 20/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/FACTIN/Reembolso_-_FIBRAs_106686_1794349781367.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "clave": "XFRA",
+   "con_ia": true,
+   "fecha": "2026-11-10T15:17",
+   "id": 250720,
+   "importante": true,
+   "ingles": false,
+   "ms": 1794345424000,
+   "nombre": "Xinfra Fibra E",
+   "puntos": [
+    "Importe por título (CBFI): $0.35 MXN",
+    "Monto total de la distribución: $237,686,579.55 MXN",
+    "Títulos de pago: 679,104,513 CBFIs",
+    "Fecha ex-derecho y de registro: 18/11/2026; fecha de pago: 19/11/2026"
+   ],
+   "resumen": "Xinfra Fibra E (XFRA) anunció una distribución en efectivo de la serie 22 por $0.35 por CBFI, con pago el 19 de noviembre de 2026. El monto total asciende a $237,686,579.55 y proviene de dividendos recibidos de sociedades elegibles.",
+   "titulo": "Distribución en efectivo serie 22 19/11/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/BINVEX/Distribucion_en_efectivo_-_FIBRAs_106682_1794345424409.pdf"
   },
   {
    "categoria": "deuda",
@@ -1127,6 +1327,46 @@
   },
   {
    "categoria": "trimestral",
+   "clave": "SOMA",
+   "con_ia": true,
+   "fecha": "2026-10-30T19:45",
+   "id": 250385,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793411106000,
+   "nombre": "Fibra Soma",
+   "puntos": [
+    "Ingresos por MXN$1,189 millones (+34%) y EBITDA de MXN$813 millones (+41%) en el 3T26; margen NOI de 76% y margen EBITDA de 68%",
+    "Distribución de MXN$750 millones pagada el 16 de julio bajo el concepto de reembolso de capital (no se reporta como distribución por CBFI; distribución por CBFI del trimestre: $0.00)",
+    "Crédito puente para el proyecto Reforma firmado el 21 de agosto por hasta MXN$1,700 millones; deuda total de MXN$26,496 millones y nivel de endeudamiento de 29.6%",
+    "Portafolio de 21 propiedades con cerca de 874,000 m2 (634,000 m2 en operación y 240,000 m2 en desarrollo); ocupación de 99% y lease spread de 7%-8%; 940,374,798 CBFIs en circulación al 30 de septiembre de 2026"
+   ],
+   "resumen": "Fibra SOMA reportó resultados del tercer trimestre de 2026 con ingresos de MXN$1,189 millones (+34% vs 3T25), NOI de MXN$900 millones (+40%) y AFFO de MXN$290 millones (+122%), con una ocupación de 99% y 1,623 arrendatarios. El 16 de julio pagó una distribución de MXN$750 millones como reembolso de capital a tenedores de CBFIs y firmó un crédito puente de hasta MXN$1,700 millones para el proyecto Reforma.",
+   "titulo": "REPORTE TRIMESTRAL 3Q 2026",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106343_1793411113499.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "clave": "NEXT",
+   "con_ia": true,
+   "fecha": "2026-10-30T19:15",
+   "id": 205661,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793409315014,
+   "nombre": "Fibra Next",
+   "puntos": [
+    "La asamblea de tenedores está programada para el 9 de noviembre de 2026; la convocatoria se publicó el 29 de octubre de 2026 vía EMISNET y el periódico El Economista.",
+    "La reestructura societaria se someterá a discusión en la Asamblea Ordinaria de Tenedores y se prevé conforme a la fracción IV del artículo 104 de la Ley del Mercado de Valores.",
+    "Fibra Next difiere la declaración de información de la reestructura societaria, que requiere datos conforme al Anexo P de la CUE, hasta contar con la información completa.",
+    "La reestructura depende de negociaciones con propietarios de inmuebles en proceso de adquisición competitivo y confidencial en el Estado de México, Ciudad de México, Nuevo León, Chihuahua, Querétaro, Guanajuato, Saltillo, Tijuana y Jalisco,"
+   ],
+   "resumen": "Fibra Next informó que el material para votar en su asamblea del 9 de noviembre de 2026 ya está disponible en su página de internet. También avisó que difiere la publicación de la declaración de información sobre una posible reestructura societaria, porque aún no cuenta con la información operativa, contable y financiera necesaria.",
+   "titulo": "FIBRA NEXT INFORMA RESPECTO AL MATERIAL DISPONIBLE PARA SU PRÓXIMA ASAMBLEA",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121838_NEXT_2026_121838-261030-96a61903_1793409315014.pdf"
+  },
+  {
+   "categoria": "trimestral",
    "clave": "EDUCA",
    "con_ia": true,
    "fecha": "2026-10-30T13:38",
@@ -1184,6 +1424,61 @@
    "resumen": "Fibra Nova (FNOVA) anunció una distribución en efectivo de la serie 17 correspondiente al tercer trimestre de 2026, con recursos provenientes de reembolso de capital. El pago será el 11 de noviembre de 2026 y el ex derecho y registro se aplicarán el 10 de noviembre de 2026.",
    "titulo": "Distribución en efectivo serie 17 11/11/2026",
    "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_106205_1793314450888.pdf"
+  },
+  {
+   "categoria": "directivos",
+   "clave": "XFRA",
+   "con_ia": true,
+   "fecha": "2026-10-29T14:08",
+   "id": 250221,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793304536000,
+   "nombre": "Xinfra Fibra E",
+   "puntos": [
+    "Renuncia con efectos a partir del 28 de octubre de 2026, por motivos personales",
+    "Cargo renunciado: miembro independiente del Comité Técnico del Fideicomiso F/4640 (XFRA 22 y XFRA 22-2)",
+    "La designación quedó revocada de forma automática conforme a la Sección 4.2 inciso (e) del Contrato de Fideicomiso XINFRA",
+    "El aviso fue publicado el 29 de octubre de 2026 por Banco Invex como fiduciario, a petición de Promotora Mexpac como administrador"
+   ],
+   "resumen": "XINFRA informó que Alonso Pascual García Tamés renunció por motivos personales a su cargo de miembro independiente del Comité Técnico del fideicomiso F/4640, con efectos a partir del 28 de octubre de 2026. Conforme al contrato de fideicomiso, su designación quedó revocada de forma automática desde esa fecha y el administrador interno agradeció su gestión.",
+   "titulo": "XINFRA ANUNCIA LA RENUNCIA DE UN MIEMBRO INDEPENDIENTE DEL COMITÉ TÉCNICO",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106180_1793304537352.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "clave": "PLIFE",
+   "con_ia": true,
+   "fecha": "2026-10-29T11:03",
+   "id": 205577,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793293410470,
+   "nombre": "Fibra Park Life",
+   "puntos": [
+    "Precio de la adquisición hasta $1,535,849,920 M.N., con pago de hasta 6,981,136 CBFIs a un valor de referencia de $220.00 por CBFI (precio de la Oferta Pública Inicial)",
+    "Portafolio Objetivo: Activo Central Park (Guadalajara, 5,084.6 m2 ABR, 50 unidades), Activo Lamartine (Polanco, 1,866 m2, 45 unidades), Activo Paradox (Santa Fe, 9,262 m2, 113 unidades) y Activo San Pedro de los Pinos (626.62 m2, 12 unidade",
+    "El Comité Técnico aprobó y recomendó la adquisición el 22 de octubre de 2026 y la convocatoria a la Asamblea de Tenedores se publicó el 26 de octubre de 2026; las cartas de intención se firmaron el 8 de septiembre de 2026",
+    "Actualmente hay 25,000,000 de CBFIs: 6,600,224 en circulación y 18,399,776 en tesorería; el Activo Querétaro (198 unidades, ~15,855 m2 ABR) surtió efectos el 1 de octubre de 2026"
+   ],
+   "resumen": "Fibra Park Life publicó un folleto informativo de reestructuración societaria para someter a la Asamblea de Tenedores la adquisición de un portafolio de 4 inmuebles residenciales en Ciudad de México y Guadalajara, propiedad indirecta de una parte relacionada. El precio podría llegar hasta $1,535,849,920 y se pagaría con hasta 6,981,136 CBFIs ya emitidos que están en tesorería, valuados a $220 por CBFI. La operación representa aproximadamente el 233% del promedio de los activos totales consolidados de los últimos 12 meses.",
+   "titulo": "Folleto Informativo de Reestructuración Societaria",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121682_PLIFE_2026_121682-261029-eed91db8_1793293410470.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "clave": "FUNO",
+   "con_ia": false,
+   "fecha": "2026-10-28T15:06",
+   "id": 205531,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793221571602,
+   "nombre": "Fibra Uno",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121620_FUNO_2026_121620-261028-ce4d84d4_1793221571602.pdf"
   },
   {
    "categoria": "otro",
@@ -1341,6 +1636,41 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121501_FINN_2026_121501-261027-3f3569bd_1793115064342.pdf"
   },
   {
+   "categoria": "trimestral",
+   "clave": "NEXT",
+   "con_ia": false,
+   "fecha": "2026-10-27T07:24",
+   "id": 205455,
+   "importante": true,
+   "ingles": false,
+   "ms": 1793107498522,
+   "nombre": "Fibra Next",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121499_NEXT_2026_121499-261027-92395850_1793107498522.pdf"
+  },
+  {
+   "categoria": "deuda",
+   "clave": "NEXT",
+   "con_ia": true,
+   "fecha": "2026-10-26T07:27",
+   "id": 205423,
+   "importante": false,
+   "ingles": false,
+   "ms": 1793021246016,
+   "nombre": "Fibra Next",
+   "puntos": [
+    "Se intercambiaron US$1.1 mil millones de Notas Existentes, equivalentes a ~76% del monto de bonos elegibles; el precio se fijó el 15 de octubre de 2026.",
+    "Notas 2036: US$572.7 millones, sobretasa UST10+170 pb, cupón 6.793%.",
+    "Notas 2056: US$544.4 millones, sobretasa UST30+230 pb, cupón 7.731%.",
+    "Calificaciones Baa3 por Moody's y BBB- por Fitch; el plazo promedio de los bonos en dólares pasa de 12 a 15 años y el de la deuda total de 8 a 10 años (proforma 2T26)."
+   ],
+   "resumen": "Fibra NEXT concluyó el intercambio de US$1.1 mil millones de notas senior existentes por dos nuevas series de Notas Senior Vinculadas a la Sustentabilidad con vencimiento en 2036 y 2056. La operación no implicó recursos nuevos ni mayor endeudamiento; al contrario, la deuda total se reduce en aproximadamente US$20 millones y el plazo promedio de la deuda se extiende.",
+   "titulo": "INTERCAMBIO DE BONOS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121447_NEXT_2026_121447-261026-454d8a9f_1793021246016.pdf"
+  },
+  {
    "categoria": "deuda",
    "clave": "FUNO",
    "con_ia": true,
@@ -1379,6 +1709,41 @@
    "resumen": "Fibra Danhos decretó una distribución en efectivo del tercer trimestre de 2026 por un total de $730,623,160.80 M.N., equivalente a $0.45 M.N. por CBFI con derechos económicos. La distribución se pagará el 12 de noviembre de 2026 y se compone de resultado fiscal y reembolso de capital.",
    "titulo": "DECLARACIÓN DISTRIBUCIÓN 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121421_DANHOS_2026_121421-261023-c24bb4eb_1792780292751.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "clave": "STORAGE",
+   "con_ia": true,
+   "fecha": "2026-10-23T11:06",
+   "id": 205407,
+   "importante": true,
+   "ingles": false,
+   "ms": 1792775170737,
+   "nombre": "Fibra Storage",
+   "puntos": [
+    "Al cierre del 3T26 contaba con 45 propiedades: 39 en operación (27 estabilizadas y 12 en estabilización) y 6 terrenos para futuro desarrollo.",
+    "Los ingresos totales del trimestre fueron P$228.2 millones, un crecimiento de 15.2% contra el mismo trimestre del año anterior; el NOI fue de P$179.7 millones con margen de 79.1% y el EBITDA de P$137.6 millones.",
+    "La ocupación terminó en 82.4% sobre el GLA disponible, comparada con 84.8% del trimestre anterior; la tarifa efectiva mensual fue de P$421.5 y el RevPaM de P$347.1.",
+    "Las Propiedades de Inversión alcanzaron un valor de P$8,741.9 millones, con una plusvalía reconocida de P$38.7 millones en el trimestre; el AMEFIBRA FFO Ajustado fue de P$108.8 millones."
+   ],
+   "resumen": "Fibra Storage presentó sus resultados del tercer trimestre de 2026, con crecimiento anual en ingresos, NOI, EBITDA y flujo operativo. El portafolio cerró con 45 propiedades y una ocupación de 82.4%, tras sumar nuevas sucursales y un terreno.",
+   "titulo": "FIBRA STORAGE ANUNCIA RESULTADOS DEL TERCER TRIMESTRE DE 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121418_STORAGE_2026_121418-261023-8d437458_1792775170737.pdf"
+  },
+  {
+   "categoria": "otro",
+   "clave": "PLIFE",
+   "con_ia": false,
+   "fecha": "2026-10-23T09:15",
+   "id": 205405,
+   "importante": false,
+   "ingles": false,
+   "ms": 1792768546004,
+   "nombre": "Fibra Park Life",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "REPORTE DE RESULTADOS 3T 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121415_PLIFE_2026_121415-261023-00a1bf72_1792768546004.pdf"
   },
   {
    "categoria": "trimestral",
@@ -1521,6 +1886,21 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121253_FSHOP_2026_121253-261020-18904fca_1792519738761.pdf"
   },
   {
+   "categoria": "asamblea",
+   "clave": "PALX",
+   "con_ia": false,
+   "fecha": "2026-10-16T12:14",
+   "id": 249433,
+   "importante": false,
+   "ingles": false,
+   "ms": 1792174476000,
+   "nombre": "Patria Lexington Fibra",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Acta de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/BMULTI/PALX_22_Acta_Asamblea_09_Oct_2026_S_L_1792174437300.pdf"
+  },
+  {
    "categoria": "calificacion",
    "clave": "FSHOP",
    "con_ia": true,
@@ -1539,6 +1919,26 @@
    "resumen": "FibraShop informó que Fitch Ratings subió su calificación nacional de largo plazo de A+(mex) con perspectiva positiva a AA-(mex) con perspectiva estable, y ratificó su calificación de corto plazo en F1+(mex). La mejora refleja el fortalecimiento de su perfil financiero, la solidez operativa y su estrategia de refinanciamiento.",
    "titulo": "FIBRA SHOP ANUNCIA MEJORA EN SU CALIFICACIÓN CREDITICIA POR PARTE DE FITCH RATINGS A AA-(MEX), CON PERSPECTIVA ESTABLE",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121187_FSHOP_2026_121187-261015-8e25da3a_1792113074121.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "clave": "SOMA",
+   "con_ia": true,
+   "fecha": "2026-10-14T20:18",
+   "id": 249357,
+   "importante": true,
+   "ingles": false,
+   "ms": 1792030716000,
+   "nombre": "Fibra Soma",
+   "puntos": [
+    "El Valor de Suscripción Inicial de $55.00 por CBFI se ajustó a $50.21 por CBFI mediante la Fórmula de Ajuste de Valor.",
+    "Se entregarán y traspasarán 9,552,583 CBFIs adicionales a la totalidad de los Participantes del Aumento.",
+    "La entrega está prevista para el 21 de octubre de 2026, a prorrata del número de CBFIs Iniciales suscritos y pagados por cada participante.",
+    "El Aumento fue aprobado por el Comité Técnico y conforme a resoluciones de la Asamblea de Tenedores del 19 de agosto de 2025."
+   ],
+   "resumen": "Fibra SOMA informó que, al no realizarse el pago de la Distribución Mínima del Primer Periodo Anual del Aumento, el Valor de Suscripción Inicial de $55.00 por CBFI se redujo a $50.21 por CBFI. En consecuencia, se entregarán 9,552,583 CBFIs adicionales a los Participantes del Aumento el 21 de octubre de 2026, a prorrata de los CBFIs Iniciales suscritos y pagados.",
+   "titulo": "Entrega de los CBFIs adicionales",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_105310_1792030717391.pdf"
   },
   {
    "categoria": "distribucion",
@@ -1561,6 +1961,46 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121157_FEXI_2026_121157-261012-e5b34a8e_1791853327858.pdf"
   },
   {
+   "categoria": "oferta",
+   "clave": "FVIA",
+   "con_ia": true,
+   "fecha": "2026-10-12T13:24",
+   "id": 205275,
+   "importante": true,
+   "ingles": false,
+   "ms": 1791833080373,
+   "nombre": "Fibra Vía",
+   "puntos": [
+    "Monto total de la colocación: $1,100,711,304.29",
+    "Se colocarán 65,383,030 CBFEs Serie L: 36,191,027 al Precio Inicial de $18.95 y 29,192,003 al Precio Ajustado de $14.2125",
+    "Fecha límite de colocación y liquidación: 27 de octubre de 2026, a más tardar a las 11:00am hora CT",
+    "Entrega contra pago (DVP) mediante Indeval; los tenedores deben notificar la fecha de operación al menos un Día Hábil de anticipación"
+   ],
+   "resumen": "Fibra Vía (FVIA) informó que la segunda colocación de CBFEs Serie L derivada del ejercicio del derecho de preferencia se realizará a más tardar el 27 de octubre de 2026 por un monto total de $1,100,711,304.29, mediante la colocación de 65,383,030 CBFEs Serie L. La liquidación y entrega se hará bajo modalidad DVP a través de Indeval, previa notificación con al menos un día hábil de anticipación.",
+   "titulo": "SEGUNDA COLACACIÓN DERIVADA DEL EJERCICIO DE DERECHO DE PREFERENCIA",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121152_FVIA_2026_121152-261012-3cd07665_1791833080373.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "clave": "PALX",
+   "con_ia": true,
+   "fecha": "2026-10-12T12:47",
+   "id": 249184,
+   "importante": false,
+   "ingles": false,
+   "ms": 1791830828000,
+   "nombre": "Patria Lexington Fibra",
+   "puntos": [
+    "Asamblea celebrada el 09/10/2026 a las 10:00, con 96.35% de asistencia.",
+    "Se aprueba ampliar el período de transición hasta el 30 de abril de 2027.",
+    "La ampliación se reconoce con efectos continuos desde el 19 de septiembre de 2026.",
+    "Se instruye formalizar la ampliación mediante convenio modificatorio al Contrato de Administración Transitoria."
+   ],
+   "resumen": "La asamblea de tenedores de títulos Serie 22 de PALX aprobó ampliar el período de transición del Contrato de Administración Transitoria hasta el 30 de abril de 2027. La ampliación surte efectos desde la fecha de la asamblea y se reconoce de forma continua e ininterrumpida desde el 19 de septiembre de 2026.",
+   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/BMULTI/Acuerdos_de_asamblea_105136_1791830828378.pdf"
+  },
+  {
    "categoria": "otro",
    "clave": "FINN",
    "con_ia": true,
@@ -1579,6 +2019,26 @@
    "resumen": "Fibra Inn (FINN 13) informó la cancelación de 10,352,852 CBFIs que había readquirido a través de su Fondo de Recompra entre mayo de 2025 y marzo de 2026, acuerdo tomado por unanimidad en la sesión del Comité Técnico del 22 de abril de 2026. Tras la actualización del registro, los CBFIs emitidos pasan a 1,581,171,047 y los que están en circulación a 725,407,921.",
    "titulo": "AVISO CON FINES INFORMATIVOS CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS \"FINN 13\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121091_FINN_2026_121091-261006-14bf77f9_1791312327625.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "PLIFE",
+   "con_ia": true,
+   "fecha": "2026-10-05T09:16",
+   "id": 205210,
+   "importante": true,
+   "ingles": false,
+   "ms": 1791213376852,
+   "nombre": "Fibra Park Life",
+   "puntos": [
+    "Inmueble con 198 unidades en renta y aproximadamente 15,855 m² de área bruta rentable (ABR).",
+    "Contraprestación: 3,534,318 CBFIs de tesorería valuados a $220.00 M.N. cada uno, equivalente a $777,549,960.00 M.N. más IVA.",
+    "La operación no implicó emisión de nuevos CBFIs; quedan 6,600,224 CBFIs en circulación y 18,399,776 en tesorería.",
+    "El portafolio queda con 4 propiedades, 287 unidades residenciales y aproximadamente 20,279 m² de ABR, ampliando su presencia a Querétaro."
+   ],
+   "resumen": "Fibra Park Life concluyó la adquisición e incorporación de Park Life Querétaro (antes High Park Querétaro), un activo residencial en Centro Sur, Querétaro, tras la autorización de concentración de la Comisión Nacional Antimonopolio el 27 de agosto de 2026. La contraprestación se pagó con 3,534,318 CBFIs de tesorería a un valor de referencia de $220.00 por CBFI, sin emitir nuevos certificados.",
+   "titulo": "Fibra Park Life concluye la adquisición de Park Life Querétaro",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121067_PLIFE_2026_121067-261005-039534ce_1791213376852.pdf"
   },
   {
    "categoria": "otro",
@@ -1621,6 +2081,66 @@
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121061_FPLUS_2026_121061-261002-eae5cb2b_1790981979125.pdf"
   },
   {
+   "categoria": "directivos",
+   "clave": "XFRA",
+   "con_ia": true,
+   "fecha": "2026-10-02T14:09",
+   "id": 248813,
+   "importante": false,
+   "ingles": false,
+   "ms": 1790971761000,
+   "nombre": "Xinfra Fibra E",
+   "puntos": [
+    "Fecha del aviso: 2 de octubre de 2026.",
+    "Lorena Barrientos Ávila deja la Dirección de Finanzas por motivos personales a partir de esa fecha.",
+    "León Barrí Colín asume funciones como Director de Administración también a partir del 2 de octubre de 2026.",
+    "Su nombramiento como Director de Finanzas se someterá a consideración de la Asamblea de Tenedores en la próxima sesión."
+   ],
+   "resumen": "Xinfra informó que Lorena Barrientos Ávila dejó el puesto de Directora de Finanzas por motivos personales a partir del 2 de octubre de 2026. León Barrí Colín asume funciones como Director de Administración desde esa misma fecha y su nombramiento como Director de Finanzas será sometido a la Asamblea de Tenedores en su próxima sesión.",
+   "titulo": "XINFRA ANUNCIA MOVIMIENTOS EN EL EQUIPO DE ADMINISTRACION",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104764_1790971762282.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "NEXT",
+   "con_ia": true,
+   "fecha": "2026-10-02T07:35",
+   "id": 205203,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790948142226,
+   "nombre": "Fibra Next",
+   "puntos": [
+    "Adquiere 2 inmuebles industriales Clase A en el Estado de México llamados \"Saturno\", con una superficie estimada de 500,000 m2 de área rentable: cerca de 207,000 m2 arrendados y 293,000 m2 por desarrollar.",
+    "Inversión total estimada de $11,550 millones de pesos, que incluye costo de adquisición y la inversión estimada para el desarrollo.",
+    "Pago mediante una mezcla de CBFIs de Fibra Next (~35% de la inversión), asunción de deuda de aproximadamente $3,720 millones de pesos y efectivo.",
+    "Se estima un ingreso neto operativo anual de aproximadamente $1,035 millones de pesos una vez estabilizados los activos en 12 a 18 meses, equivalente a un rendimiento aproximado de 9.0% sobre la inversión total."
+   ],
+   "resumen": "Fibra Next anunció la adquisición de 2 inmuebles industriales Clase A en el Estado de México denominados \"Saturno\", con una inversión total estimada de $11,550 millones de pesos. La operación se pagará con una mezcla de CBFIs (~35%), asunción de deuda por aproximadamente $3,720 millones y efectivo, y los activos se consolidarán a partir del cuarto trimestre de 2026.",
+   "titulo": "FIBRA NEXT ADQUIERE LAS PROPIEDADES DENOMINADAS SATURNO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121050_NEXT_2026_121050-261002-c24ce4d2_1790948142226.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "clave": "INFRAEX",
+   "con_ia": true,
+   "fecha": "2026-10-01T17:10",
+   "id": 205201,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790896221238,
+   "nombre": "Fibra Infraex",
+   "puntos": [
+    "Monto total a distribuir: $245,803,292.28 pesos mexicanos.",
+    "Distribución por CBFE Serie \"B\": $0.5200000000000 pesos.",
+    "Fecha de pago: 12 de octubre de 2026; fecha de ex derecho y de registro: 09 de octubre de 2026.",
+    "Número de CBFEs: 472,698,639; concepto: dividendo a cuenta de resultado fiscal proyectado para el ejercicio 2026."
+   ],
+   "resumen": "Fibra Infraex anunció una distribución trimestral a los tenedores de CBFE Serie \"B\" por un monto total de $245,803,292.28 pesos mexicanos, equivalente a $0.5200000000000 pesos por CBFE, bajo el concepto de dividendo a cuenta de resultado fiscal proyectado para el ejercicio 2026.",
+   "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $245,803,292.28 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL PROYECTADO PARA EJERCICIO 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121045_INFRAEX_2026_121045-261001-245381ec_1790896221238.pdf"
+  },
+  {
    "categoria": "asamblea",
    "clave": "FNOVA",
    "con_ia": true,
@@ -1639,6 +2159,26 @@
    "resumen": "La asamblea ordinaria de tenedores de CBFIs FNOVA 17 aprobó un nuevo programa multivalor para emitir CBFIs Adicionales y Cebures, así como un contrato de cobertura y el presupuesto anual 2027 del administrador. La asamblea se celebró el 23 de septiembre de 2026 con el 94.44% de los CBFIs en circulación representados.",
    "titulo": "Acta de asamblea Tenedores de títulos Serie 17 23/09/2026",
    "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/MNXCB/FNOVA17_Acta_-AT-2026-09-23_Autoridades_1790815629794.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "clave": "PALX",
+   "con_ia": true,
+   "fecha": "2026-09-28T11:50",
+   "id": 248584,
+   "importante": false,
+   "ingles": false,
+   "ms": 1790617838000,
+   "nombre": "Patria Lexington Fibra",
+   "puntos": [
+    "Asamblea de tenedores de títulos Serie 22 el 09/10/2026 a las 10:00 horas en Torre Esmeralda I, Blvd. Manuel Ávila Camacho No. 40, piso 22, Lomas de Chapultepec, CDMX.",
+    "El punto principal del orden del día es la propuesta para ampliar el periodo de transición previsto en el contrato de prestación de servicios celebrado con Administradora Agrofibra, S.C.",
+    "También se propone instruir al Fiduciario, Representante Común, Administradora Agrofibra, al Administrador y al Comité Técnico a formalizar los actos aprobados, y designar delegados especiales.",
+    "Los tenedores deben exhibir constancias de depósito de Indeval, el listado de tenedores y, en su caso, carta poder ante el representante común (Torre Esmeralda I, piso 22) hasta al menos un día hábil antes de la asamblea, en horario de 9:00"
+   ],
+   "resumen": "Patria Lexington Fibra (PALX) convocó a asamblea de tenedores de los certificados bursátiles Serie 22 para el 9 de octubre de 2026, con el fin de someter a aprobación la ampliación del periodo de transición previsto en el contrato de prestación de servicios con Administradora Agrofibra, S.C. Los tenedores deberán solicitar sus pases de asistencia al representante común antes de la asamblea.",
+   "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 22 09/10/2026",
+   "url": "https://www.biva.mx/storage/information-send/CASAMBLEA/BMULTI/Convocatoria_de_asamblea_104532_1790617838234.pdf"
   },
   {
    "categoria": "asamblea",
@@ -1661,6 +2201,26 @@
    "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_104413_1790281020494.pdf"
   },
   {
+   "categoria": "adquisicion",
+   "clave": "STORAGE",
+   "con_ia": true,
+   "fecha": "2026-09-23T17:37",
+   "id": 205136,
+   "importante": true,
+   "ingles": false,
+   "ms": 1790206647913,
+   "nombre": "Fibra Storage",
+   "puntos": [
+    "Apertura de la sucursal \"Eje Central\" el 21 de septiembre de 2026 en la Alcaldía Cuauhtémoc, CDMX.",
+    "Es la propiedad número 39 en operación del portafolio de Fibra Storage.",
+    "Terreno y construcciones son 100% propiedad del portafolio del fideicomiso CIB/572.",
+    "Aviso publicado el 23 de septiembre de 2026 a través de BIVA."
+   ],
+   "resumen": "Fibra Storage informó que el 21 de septiembre de 2026 inició operaciones su nueva sucursal \"Eje Central\", ubicada en la Alcaldía Cuauhtémoc, CDMX. Con esta apertura, el portafolio alcanza 39 propiedades en operación, con terreno y construcciones 100% propiedad del fideicomiso.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"EJE CENTRAL\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120947_STORAGE_2026_120947-260923-9b4425ae_1790206647913.pdf"
+  },
+  {
    "categoria": "distribucion",
    "clave": "FORION",
    "con_ia": true,
@@ -1681,6 +2241,26 @@
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_104209_1789689394218.pdf"
   },
   {
+   "categoria": "otro",
+   "clave": "STORAGE",
+   "con_ia": true,
+   "fecha": "2026-09-17T13:28",
+   "id": 205075,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789673284287,
+   "nombre": "Fibra Storage",
+   "puntos": [
+    "Inicio de operaciones de la sucursal \"Benítez\" el 14 de septiembre de 2026 en Tijuana, B.C.",
+    "Terreno y construcciones son 100% propiedad del portafolio de FIBRA Storage",
+    "Representa la propiedad número 38 en operación",
+    "Aviso publicado el 17 de septiembre de 2026 a través de la Bolsa Institucional de Valores (BIVA), fideicomiso CIB/572 (BMV: STORAGE 18)"
+   ],
+   "resumen": "Fibra Storage informó que el 14 de septiembre de 2026 inició operaciones su nueva sucursal \"Benítez\", ubicada en Tijuana, B.C. El terreno y las construcciones son 100% propiedad del portafolio y esta sucursal se convierte en la propiedad número 38 en operación.",
+   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"BENÍTEZ\"",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120786_STORAGE_2026_120786-260917-81c9d340_1789673284287.pdf"
+  },
+  {
    "categoria": "deuda",
    "clave": "FUNO",
    "con_ia": true,
@@ -1699,6 +2279,26 @@
    "resumen": "Fibra Uno anunció la exitosa reapertura de su bono local con etiqueta verde FUNO 26-2V por Ps. $1,500 millones, colocada el 15 de septiembre de 2026. Los recursos se destinarán al pago de pasivos y la emisión cuenta con las calificaciones más altas de Fitch y HR Ratings.",
    "titulo": "REAPERTURA BONO LOCAL",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120782_FUNO_2026_120782-260917-ab28d865_1789655740777.pdf"
+  },
+  {
+   "categoria": "otro",
+   "clave": "XFRA",
+   "con_ia": true,
+   "fecha": "2026-09-15T13:57",
+   "id": 248138,
+   "importante": false,
+   "ingles": false,
+   "ms": 1789502262000,
+   "nombre": "Xinfra Fibra E",
+   "puntos": [
+    "Monto nocional total de la cobertura: USD 5,000,000.00",
+    "Instrumento: venta forward de dólares en posición propia",
+    "Plazo máximo de las operaciones: 422 días",
+    "Fecha del aviso: 15 de septiembre de 2026; fideicomiso F/4640, claves XFRA 22 y XFRA 22-2"
+   ],
+   "resumen": "Xinfra informó que cerró operaciones de cobertura de tipo de cambio mediante la venta forward de dólares en posición propia por un monto nocional total de 5 millones de dólares, a un plazo máximo de 422 días. La operación se realizó a través del fideicomiso F/4640, bajo el cual se emitieron los CBFIs XFRA 22 y XFRA 22-2.",
+   "titulo": "XINFRA ANUNCIA EL CIERRE DE OPERACIONES DE COBERTURA",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104077_1789502263259.pdf"
   },
   {
    "categoria": "deuda",
@@ -1759,611 +2359,6 @@
    "resumen": "Fibra Uno (FUNO) notificó, a través de Banco Actinver como fiduciario del Fideicomiso 1401, el canje del macrotítulo depositado en Indeval por el que refleja los certificados bursátiles de la Primera Reapertura de la Séptima Emisión, con clave de pizarra FUNO 26-2V. El canje se realizará el 18 de septiembre de 2026.",
    "titulo": "NOTIFICACION CANJE TITULO 26 2",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120714_FUNO_2026_120714-260909-04934bf6_1788987005592.pdf"
-  },
-  {
-   "categoria": "asamblea",
-   "clave": "FNOVA",
-   "con_ia": true,
-   "fecha": "2026-09-07T18:24",
-   "id": 247900,
-   "importante": true,
-   "ingles": false,
-   "ms": 1788827062000,
-   "nombre": "Fibra Nova",
-   "puntos": [
-    "Asamblea de tenedores de títulos Serie 17 el 23/09/2026 a las 11:00 horas.",
-    "Se propone aprobar un programa multivalor para emitir CBFIs adicionales y certificados bursátiles fiduciarios de largo plazo (Cebures).",
-    "Se propone aprobar un contrato de cobertura con un cross currency swap hasta por el monto de la primera emisión de Cebures al amparo del programa.",
-    "Se someterá a aprobación el Presupuesto Anual para el ejercicio 2027 presentado por el Administrador."
-   ],
-   "resumen": "Fibra Nova convoca a asamblea de tenedores de títulos Serie 17 para el 23 de septiembre de 2026, con el fin de discutir y aprobar un programa multivalor de emisión de CBFIs adicionales y Cebures, un contrato de cobertura y el presupuesto anual 2027.",
-   "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 17 23/09/2026",
-   "url": "https://www.biva.mx/storage/information-send/CASAMBLEAFC/FACTIN/Convocatoria_de_asamblea_FIBRAs_y_CKDs_103836_1788827062552.pdf"
-  },
-  {
-   "categoria": "oferta",
-   "clave": "FIHO",
-   "con_ia": false,
-   "fecha": "2026-08-31T09:36",
-   "id": 263965,
-   "importante": true,
-   "ingles": false,
-   "ms": 1788190597000,
-   "nombre": "Fibra Hotel",
-   "puntos": [],
-   "resumen": "",
-   "titulo": "Prospecto de colocación o Folleto informativo",
-   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivi%20%28parte%201%29.pdf"
-  },
-  {
-   "categoria": "oferta",
-   "clave": "FIHO",
-   "con_ia": false,
-   "fecha": "2026-08-31T09:36",
-   "id": 263961,
-   "importante": true,
-   "ingles": false,
-   "ms": 1788190596000,
-   "nombre": "Fibra Hotel",
-   "puntos": [],
-   "resumen": "",
-   "titulo": "Prospecto de colocación o Folleto informativo",
-   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%203%29.pdf"
-  },
-  {
-   "categoria": "oferta",
-   "clave": "FIHO",
-   "con_ia": false,
-   "fecha": "2026-08-31T09:36",
-   "id": 263963,
-   "importante": true,
-   "ingles": false,
-   "ms": 1788190596000,
-   "nombre": "Fibra Hotel",
-   "puntos": [],
-   "resumen": "",
-   "titulo": "Prospecto de colocación o Folleto informativo",
-   "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%202%29.pdf"
-  },
-  {
-   "categoria": "inusitados",
-   "clave": "FIDEAL",
-   "con_ia": true,
-   "fecha": "2026-08-28T15:15",
-   "id": 204954,
-   "importante": false,
-   "ingles": false,
-   "ms": 1787951709882,
-   "nombre": "Fibra E IDEAL",
-   "puntos": [
-    "Variación del -20.45% en el precio operado de los CBEFs FIDEAL 20 el 27 de agosto de 2026",
-    "El aviso se publicó el 28 de agosto de 2026",
-    "No se tiene conocimiento de las causas de los movimientos ni de operaciones del comité técnico o uso del fondo de recompra",
-    "Comunicación realizada a solicitud de la CNBV con fundamento en el artículo 106 de la Ley del Mercado de Valores; clave de pizarra FIDEAL, serie 20, fideicomiso 3935"
-   ],
-   "resumen": "Banco Invex, fiduciario del fideicomiso F/3935 (CBEFs FIDEAL 20), informó a los inversionistas que el 27 de agosto de 2026 se registraron movimientos inusitados por una variación de -20.45% en el precio operado. Tras el procedimiento de indagación del artículo 53, no se tiene conocimiento de las causas ni de que miembros del comité técnico hayan operado los valores o usado el fondo de recompra.",
-   "titulo": "MOVIMIENTOS INUSITADOS OPERADOS EL 27 DE AGOSTO DE 2026 POR LOS CBEFS EMITIDOS POR FIDEAL 20",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120576_FIDEAL_2026_120576-260828-b0f36fcc_1787951709882.pdf"
-  },
-  {
-   "categoria": "adquisicion",
-   "clave": "EDUCA",
-   "con_ia": true,
-   "fecha": "2026-08-28T14:55",
-   "id": 204952,
-   "importante": true,
-   "ingles": false,
-   "ms": 1787950500327,
-   "nombre": "Fibra Educa",
-   "puntos": [
-    "Inmueble adquirido en el municipio de Silao de la Victoria, Guanajuato",
-    "Superficie aproximada de 51.5 hectáreas",
-    "Compra formalizada ante fedatario público con fecha 28/08/2026",
-    "El documento no indica el monto de la transacción ni el precio por CBFI"
-   ],
-   "resumen": "Fibra Educa formalizó ante fedatario público la adquisición de un inmueble en Silao de la Victoria, Guanajuato, con una superficie aproximada de 51.5 hectáreas, con cargo al patrimonio del fideicomiso. La operación amplía la reserva territorial de la fibra y diversifica geográficamente sus activos.",
-   "titulo": "ADQUISICIÓN DE UN INMUEBLE EN EL MUNICIPIO DE SILAO DE LA VICTORIA, ESTADO DE GUANAJUATO.",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120575_EDUCA_2026_120575-260828-81be4d06_1787950500327.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-08-27T18:49",
-   "id": 204946,
-   "importante": false,
-   "ingles": false,
-   "ms": 1787878147233,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Amortización anticipada total por Ps. 1,730 millones, Ps. 1,500 millones y 457,878,300 UDIS, correspondientes a los CBFIs FUNO-16U, FUNO 23-2L y FUNO 23-3L (el documento repite FUNO 23-2L en el texto).",
-    "Los recursos provienen de la colocación de los bonos locales FUNO 26-V y FUNO 26-2V efectuada el 7 de agosto de 2026.",
-    "La amortización se realizó el 27 de agosto de 2026.",
-    "Al 30 de junio de 2026, FUNO reportaba un portafolio de 599 propiedades con más de 11.5 millones de m2."
-   ],
-   "resumen": "Fibra Uno informó que, con recursos de la colocación de los bonos locales FUNO 26-V y FUNO 26-2V realizada el 7 de agosto de 2026, el 27 de agosto de 2026 llevó a cabo la amortización anticipada total de los certificados bursátiles fiduciarios FUNO-16U, FUNO 23-2L y FUNO 23-3L. El fideicomiso señaló que esta operación forma parte de su gestión activa de pasivos y del fortalecimiento de su perfil de deuda.",
-   "titulo": "Amortizacion anticipada de bonos",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120559_FUNO_2026_120559-260827-dfbc33b6_1787878147233.pdf"
-  },
-  {
-   "categoria": "calificacion",
-   "clave": "FIHO",
-   "con_ia": true,
-   "fecha": "2026-08-27T16:49",
-   "id": 247528,
-   "importante": false,
-   "ingles": false,
-   "ms": 1787870961000,
-   "nombre": "Fibra Hotel",
-   "puntos": [
-    "La calificación FIHO 19 se mantiene en HR AA+ y la Perspectiva pasa de Estable a Negativa.",
-    "El EBITDA de 2025 fue de P$1,241 millones, 11.8% por debajo de lo estimado, con margen EBITDA de 23.1% frente a 24.9% proyectado.",
-    "HR Ratings estima un EBITDA promedio ponderado de P$1,191 millones para 2026-2030, 21.6% menor a los P$1,519 millones de la revisión previa.",
-    "Se anticipa un LTV de 29.8% al cierre de 2026 y 33.8% en 2027, desde 25.9% en 2025, por deuda adicional para el Proyecto Nizuc."
-   ],
-   "resumen": "HR Ratings ratificó la calificación HR AA+ de la emisión FIHO 19 de Fibra Hotel, pero cambió la Perspectiva de Estable a Negativa. La acción refleja deterioro en ingresos y rentabilidad observado al cierre de 2025 y en el 2T26, así como un mayor apalancamiento esperado por el financiamiento del plan de inversiones, principalmente el Proyecto Nizuc.",
-   "titulo": "HR Ratings ratificó la calificación de HR AA+ para la emisión FIHO 19 modificando la Perspectiva de Estable a Negativa",
-   "url": "https://www.biva.mx/storage/information-send/ERELEVANTES/HR/Eventos_relevantes_Plantilla_de_captura_103462_1787870962651.pdf"
-  },
-  {
-   "categoria": "distribucion",
-   "clave": "EDUCA",
-   "con_ia": true,
-   "fecha": "2026-08-25T17:53",
-   "id": 204933,
-   "importante": true,
-   "ingles": false,
-   "ms": 1787701991317,
-   "nombre": "Fibra Educa",
-   "puntos": [
-    "Monto por CBFI ajustado de $0.6513885959927900 a $0.6513920318475700 pesos por CBFI.",
-    "CBFIs en circulación a la fecha: 1,227,756,357.",
-    "Monto total aprobado sin cambio: $799,750,708.00 pesos, aprobado en sesión del Comité Técnico del 23 de julio de 2026.",
-    "Solo 3,238 CBFIs se pudieron poner en circulación a tiempo, destinados a emolumentos de los miembros independientes del Comité Técnico por sesiones del segundo trimestre de 2026."
-   ],
-   "resumen": "Fibra Educa informó un ajuste al monto por CBFI del segundo anticipo a cuenta de la distribución del resultado fiscal 2026 y reembolso de patrimonio, debido a que solo se pudieron poner en circulación 3,238 CBFIs destinados al pago de emolumentos de miembros independientes del Comité Técnico. El monto total aprobado de $799,750,708.00 pesos no cambia; el pago por CBFI sube ligeramente a $0.6513920318475700 pesos.",
-   "titulo": "ALCANCE AL EVENTO RELEVANTE PUBLICADO EL 17 DE AGOSTO DE 2026, RELATIVO AL SEGUNDO ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO.",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120530_EDUCA_2026_120530-260825-b5ddc680_1787701991317.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FEXI",
-   "con_ia": true,
-   "fecha": "2026-08-25T14:01",
-   "id": 204923,
-   "importante": false,
-   "ingles": false,
-   "ms": 1787688111973,
-   "nombre": "Fibra EXI",
-   "puntos": [
-    "El aviso se refiere a los Certificados Bursátiles Fiduciarios de Inversión en Energía e Infraestructura, clave FEXI 21, serie 21, fideicomiso No. 5073.",
-    "El administrador es Mexico Infrastructure Partners F1, S.A.P.I. de C.V.; el fiduciario es Banco Actinver y el representante común es Monex Casa de Bolsa.",
-    "El fideicomiso se constituyó el 22 de julio de 2021 y ha tenido convenios modificatorios en abril y septiembre de 2022, octubre de 2024 y diciembre de 2025.",
-    "Fecha de publicación del evento relevante: 25 de agosto de 2026; contacto: Raúl Daniel Martínez Chávez, rmartinez@mexicoinfra.com, +52 (55) 5292-4772."
-   ],
-   "resumen": "Fibra EXI (FEXI, Fibra E) informó, a través del administrador Mexico Infrastructure Partners F1, que no existe información pendiente de divulgar al mercado que haya ocasionado el incremento en el precio de los Certificados Bursátiles. Las variaciones registradas corresponden a la propia operación del certificado en el mercado secundario.",
-   "titulo": "Operatividad del certificado",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120519_FEXI_2026_120519-260825-0849aeea_1787688111973.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAHD",
-   "con_ia": true,
-   "fecha": "2026-08-24T18:10",
-   "id": 204920,
-   "importante": true,
-   "ingles": false,
-   "ms": 1787616608159,
-   "nombre": "Fibra HD",
-   "puntos": [
-    "El Índice de cobertura de servicio de la deuda se incrementó de 1.33x a 2.17x.",
-    "El EBITDA del 2T26 subió a 24,188,000 MXN y el del 2T25 a 100,640,000 MXN; el acumulado 2026 quedó en 105,853,000 MXN y el de 2025 en 209,823,000 MXN.",
-    "La Utilidad operativa estimada se incrementó a 490,550,000 MXN; la amortización estimada de intereses bajó a 190,410,099 MXN y la amortización programada de capital a 99,530,735 MXN.",
-    "En el Estado de Resultados se cambió el nombre del rubro de EBITDA por el de \"Utilidad Operativa\"; el aviso fue publicado el 24/08/2026."
-   ],
-   "resumen": "Fibra HD (FIBRAHD, FHD15) anunció la retransmisión de su reporte del segundo trimestre de 2026 para corregir el Índice de cobertura de servicio de la deuda y el EBITDA de algunos periodos. La emisora señala que la información financiera ya reportada a la BMV no tiene cambios que impacten los valores, más allá de los ajustes descritos.",
-   "titulo": "RETRANSMISIÓN DE INFORMACIÓN DE FIBRA HD",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120516_FIBRAHD_2026_120516-260824-5e59fea8_1787616608159.pdf"
-  },
-  {
-   "categoria": "distribucion",
-   "clave": "EDUCA",
-   "con_ia": true,
-   "fecha": "2026-08-17T19:03",
-   "id": 204884,
-   "importante": true,
-   "ingles": false,
-   "ms": 1787014988923,
-   "nombre": "Fibra Educa",
-   "puntos": [
-    "Monto total a distribuir: $799,750,708 pesos.",
-    "Equivale a $0.6513885959927900 pesos por CBFI, considerando el total de CBFIs en circulación.",
-    "Fecha de pago: 26 de agosto de 2026, en una sola exhibición.",
-    "Ex derecho y registro: 25 de agosto de 2026; aprobado por el Comité Técnico en sesión del 23 de julio de 2026."
-   ],
-   "resumen": "Fibra Educa anunció un segundo anticipo a cuenta de la distribución del resultado fiscal 2026 y reembolso de patrimonio, aprobado por su Comité Técnico, por un monto total de $799,750,708 pesos. El pago se hará en una sola exhibición el 26 de agosto de 2026, con ex derecho y registro el 25 de agosto de 2026.",
-   "titulo": "SEGUNDO ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO.",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120390_EDUCA_2026_120390-260817-9c279d2c_1787014988923.pdf"
-  },
-  {
-   "categoria": "oferta",
-   "clave": "EDUCA",
-   "con_ia": true,
-   "fecha": "2026-08-14T14:22",
-   "id": 204879,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786738935924,
-   "nombre": "Fibra Educa",
-   "puntos": [
-    "Se pondrán en circulación 9,714 CBFIs provenientes de tesorería.",
-    "El objetivo es liquidar el 50% de los emolumentos a miembros independientes por su asistencia a comités durante julio de 2026.",
-    "El proceso se realiza conforme a lo aprobado por la Asamblea Ordinaria de Tenedores del 30 de abril de 2020.",
-    "Al concluir, los CBFIs en circulación serán 1,227,762,833."
-   ],
-   "resumen": "Fibra Educa anunció la puesta en circulación de 9,714 CBFIs que estaban en tesorería para liquidar el 50% de los emolumentos de miembros independientes por su asistencia a comités en julio de 2026. Tras concluir el proceso, los CBFIs en circulación de Fibra Educa ascenderán a 1,227,762,833.",
-   "titulo": "FIBRA EDUCA ANUNCIA EL PROCESO DE PUESTA EN CIRCULACIÓN DE 9,714 CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS (\"CBFIS\").",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120376_EDUCA_2026_120376-260814-01aca933_1786738935924.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FEXI",
-   "con_ia": true,
-   "fecha": "2026-08-13T16:23",
-   "id": 204873,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786659837427,
-   "nombre": "Fibra EXI",
-   "puntos": [
-    "Renovación del contrato de formador de mercado con BTG Pactual Casa de Bolsa, S.A. de C.V.",
-    "Aplica a los CBFEs Serie 21 con clave de pizarra FEXI21, listados en la Bolsa Mexicana de Valores",
-    "Periodo adicional de 1 año, con conclusión en agosto de 2027",
-    "Fideicomiso Irrevocable No. 5073, administrado por Mexico Infrastructure Partners F1, S.A.P.I. de C.V. (MIP)"
-   ],
-   "resumen": "Fibra EXI informó que el Fideicomiso Emisor renovó el Contrato de Prestación de Servicios de Formador de Mercado con BTG Pactual Casa de Bolsa, S.A. de C.V. para los CBFEs Serie 21 (clave FEXI21) que cotizan en la Bolsa Mexicana de Valores, por un periodo adicional de un año.",
-   "titulo": "Formador de Mercado",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120366_FEXI_2026_120366-260813-548247e8_1786659837427.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-08-13T15:08",
-   "id": 204871,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786655327595,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Se amortizarían anticipadamente 17,300,000 Certificados Bursátiles Fiduciarios FUNO 23-2L (fideicomiso 1401).",
-    "Fecha propuesta de pago: 27 de agosto de 2026.",
-    "El precio por certificado será el mayor entre el valor nominal y el precio limpio promedio de mercado de los últimos 30 días hábiles previos a 2 días hábiles antes de la fecha de amortización, según PIP y VALMER.",
-    "El precio se incrementaría en 10 puntos base sobre el valor nominal si la Emisora no entrega al Representante Común la Carta de Cumplimiento del Objetivo de Desempeño de Sostenibilidad al menos 3 días hábiles antes de la fecha de pago; los "
-   ],
-   "resumen": "Fibra Uno notificó su intención de amortizar de forma total y anticipada los 17,300,000 Certificados Bursátiles Fiduciarios FUNO 23-2L, emitidos el 10 de marzo de 2023. La amortización se realizaría el 27 de agosto de 2026 al Precio de Amortización Anticipada más intereses devengados y no pagados.",
-   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 23-2L",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120363_FUNO_2026_120363-260813-ecf77da5_1786655327595.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-08-13T15:08",
-   "id": 204870,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786655323417,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Se pretende amortizar anticipadamente la totalidad de 15,000,000 de Certificados Bursátiles Fiduciarios FUNO 23-3L.",
-    "La Fecha de Pago propuesta es el 27 de agosto de 2026.",
-    "El precio por certificado será el mayor entre el valor nominal y el precio limpio calculado con el promedio aritmético del precio de mercado de los últimos 30 Días Hábiles previos a 2 Días Hábiles antes de la fecha de amortización, más inte",
-    "El precio se incrementará en 10 puntos base sobre el valor nominal si la Emisora no entrega la Carta de Cumplimiento del Objetivo de Desempeño de Sostenibilidad a más tardar 3 Días Hábiles antes de la Fecha de Pago."
-   ],
-   "resumen": "Fibra Uno notificó la amortización anticipada total de los Certificados Bursátiles Fiduciarios FUNO 23-3L, con fecha de pago propuesta para el 27 de agosto de 2026. La amortización sería por 15,000,000 de certificados y al Precio de Amortización Anticipada más intereses devengados no pagados.",
-   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 23-3L",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120364_FUNO_2026_120364-260813-4aec080b_1786655323417.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-08-13T15:03",
-   "id": 204869,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786655019058,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Se amortizarán anticipadamente 4,578,783 Certificados Bursátiles Fiduciarios FUNO 16U, emitidos el 14 de abril de 2016 por el fideicomiso 1401.",
-    "La fecha prevista para la amortización total anticipada (Fecha de Pago) es el 27 de agosto de 2026.",
-    "El pago será al valor nominal de los certificados más los intereses ordinarios por el total del Monto de Intereses del Periodo de Intereses en que se efectúe la amortización.",
-    "Los importes calculados por el Representante Común se darán a conocer con al menos 2 días hábiles de anticipación y se liquidarán por conducto de Indeval."
-   ],
-   "resumen": "Fibra Uno notificó la amortización anticipada total de los Certificados Bursátiles Fiduciarios FUNO 16U, con clave de pizarra FUNO 16U, que se pretende realizar el 27 de agosto de 2026. El pago se hará al valor nominal de los certificados más los intereses ordinarios correspondientes al periodo de intereses en que ocurra la amortización.",
-   "titulo": "Amortización total anticipada de los Certificados Bursátiles Fiduciarios FUNO 16U",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120362_FUNO_2026_120362-260813-f2cbfb52_1786655019058.pdf"
-  },
-  {
-   "categoria": "directivos",
-   "clave": "FIBRAPL",
-   "con_ia": true,
-   "fecha": "2026-08-11T10:56",
-   "id": 204855,
-   "importante": false,
-   "ingles": false,
-   "ms": 1786467380623,
-   "nombre": "Fibra Prologis",
-   "puntos": [
-    "Mariano José Riva Palacio Leal cesó en sus cargos de Vicepresidente Jurídico Corporativo y Secretario no miembro del Comité Técnico con efectos desde el 7 de agosto de 2026.",
-    "Daniela Curiel Cervantes, Directora Jurídica de Prologis México, fue nombrada Secretaria no miembro del Comité Técnico a partir del 7 de agosto de 2026.",
-    "El aviso fue publicado el 11 de agosto de 2026 y corresponde a la clave de cotización FIBRAPL, serie 14, fideicomiso 1721.",
-    "Al 30 de junio de 2026 el portafolio comprendía 515 propiedades de inversión con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados)."
-   ],
-   "resumen": "FIBRA Prologis informó que, con efectos a partir del 7 de agosto de 2026, Mariano José Riva Palacio Leal dejó sus cargos de Vicepresidente Jurídico Corporativo y Secretario no miembro del Comité Técnico, y ya no tiene vínculo alguno con el fideicomiso. En la misma fecha, Daniela Curiel Cervantes, Directora Jurídica de Prologis México, fue nombrada Secretaria no miembro del Comité Técnico.",
-   "titulo": "FIBRA Prologis Anuncia Salida de Directivo Jurídico",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120330_FIBRAPL_2026_120330-260811-1aba5715_1786467380623.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FSOCIAL",
-   "con_ia": true,
-   "fecha": "2026-07-31T06:53",
-   "id": 204784,
-   "importante": false,
-   "ingles": false,
-   "ms": 1785502435000,
-   "nombre": "Fibra Social",
-   "puntos": [
-    "Título del aviso: Informe de sostenibilidad 2025.",
-    "Emisor: Fibra Social (FSOCIAL, Fibra E de infraestructura).",
-    "Fecha del aviso: 31 de julio de 2026.",
-    "Sin datos financieros ni montos identificables en el texto disponible."
-   ],
-   "resumen": "Fibra Social (FSOCIAL, Fibra E de infraestructura) publicó su Informe de sostenibilidad 2025, con fecha de aviso del 31 de julio de 2026. El documento disponible no muestra montos, fechas de pago ni datos financieros verificables para el inversionista.",
-   "titulo": "Informe de sostenibilidad 2025",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/_FSOCIAL_2025_120226-260731-d250130e.html"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FEXI",
-   "con_ia": true,
-   "fecha": "2026-07-31T06:38",
-   "id": 204782,
-   "importante": false,
-   "ingles": false,
-   "ms": 1785501481000,
-   "nombre": "Fibra EXI",
-   "puntos": [
-    "Título del aviso: Informe de sostenibilidad 2025",
-    "Fecha de publicación del aviso: 31 de julio de 2026, 06:38",
-    "El contenido está en imágenes no legibles y no incluye texto con datos verificables",
-    "No aparecen montos, fechas de pago, CBFIs ni propiedades en el material proporcionado"
-   ],
-   "resumen": "El aviso corresponde al informe de sostenibilidad 2025 de Fibra EXI (FEXI), pero el documento recibido solo contiene imágenes codificadas y el encabezado 'TAXONOMÍA S1 y S2', sin texto legible que permita extraer cifras o detalles.",
-   "titulo": "Informe de sostenibilidad 2025",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/_FEXI_2025_120224-260731-2b231fbd.html"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FIEMEX",
-   "con_ia": true,
-   "fecha": "2026-07-31T06:29",
-   "id": 204780,
-   "importante": false,
-   "ingles": false,
-   "ms": 1785500948000,
-   "nombre": "Fiemex",
-   "puntos": [
-    "Tipo de aviso: Informe de Sostenibilidad 2025 de FIEMEX (Fibra E de energía)",
-    "Fecha de difusión del aviso: 2026-07-31",
-    "El contenido del documento se presenta como imagen (reporte escaneado), sin montos, fechas de pago ni datos financieros en el texto",
-    "No se mencionan distribuciones, ofertas de CBFIs, adquisiciones ni resultados trimestrales"
-   ],
-   "resumen": "FIEMEX (Fibra E de energía) publicó su Informe de Sostenibilidad 2025, difundido el 31 de julio de 2026. El aviso no contiene cifras financieras ni operativas legibles en el texto, solo la referencia al reporte de sostenibilidad.",
-   "titulo": "Informe de sostenibilidad 2025",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/_FIEMEX_2025_120222-260731-49cedc98.html"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FNOVA",
-   "con_ia": true,
-   "fecha": "2026-07-29T13:31",
-   "id": 246227,
-   "importante": false,
-   "ingles": false,
-   "ms": 1785353515000,
-   "nombre": "Fibra Nova",
-   "puntos": [
-    "Meta: reducir 10% las emisiones de GEI de alcance 1, 2 y 3 para 2030, con 2025 como año base; aplica a toda la entidad y fue validada por un tercero.",
-    "Identifica 9 riesgos y oportunidades climáticas: calor extremo, estrés hídrico, movimiento del suelo, inundaciones fluviales, congelamiento-descongelamiento, costo de energéticos, presión de mercado, inversión en tecnologías verdes y apoyo ",
-    "El 100% de los activos se reporta como vulnerable o alineado a riesgos climáticos en varios casos (calor extremo, estrés hídrico, costo de energéticos); 20% en movimiento del suelo e inundaciones y 0% en congelamiento.",
-    "Gobernanza: Comité ASG formalizado el 7 de marzo de 2024, integrado por 6 consejeros independientes, con al menos 4 sesiones al año; Grupo Bafar mantiene 77% de la participación y el público inversionista 23%."
-   ],
-   "resumen": "Fibra Nova publicó su Informe de Sostenibilidad y Clima 2025 bajo los lineamientos IFRS S1-S2, en el que identifica riesgos y oportunidades climáticas y fija su primera meta de reducción de emisiones. El documento detalla también la estructura de gobernanza ASG del fideicomiso, encabezada por el Comité Técnico y apoyada por los comités de Auditoría, Prácticas Societarias y ASG.",
-   "titulo": "Informe de sostenibilidad 2025",
-   "url": "https://www.biva.mx/storage/information-send/SOSTENIBILIDADXBRLFIDE/FACTIN/ReporteSostenibilidad_2025_FNOVA_2870_1785353515096.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FPLUS",
-   "con_ia": true,
-   "fecha": "2026-07-28T18:41",
-   "id": 204573,
-   "importante": true,
-   "ingles": false,
-   "ms": 1785285715417,
-   "nombre": "Fibra Plus",
-   "puntos": [
-    "Ingresos del 2T26 por Ps.201.7 millones vs Ps.205.0 millones en 2T25; EBITDA de Ps.104.7 millones (-17.3%) y FFO de -Ps.24.8 millones.",
-    "Ocupación de 93.31%, 22 pb arriba del 1T26; ABR total de 626,811 m2 y vigencia remanente de contratos de 3.91 años.",
-    "Venta formalizada del Portafolio Olab por Ps.155 millones; además, se aprobó la adquisición de dos portafolios industriales con 18 propiedades y ~260,964 m2 de ABR para Fibra HD, sujeta a cierre en 2S26.",
-    "Deuda de Ps.6,110 millones, LTV de 30.51% (-133 pb anual) y NAV por CBFI de Ps.20.57; Espacio Condesa Comercial sigue en ruta para iniciar operaciones en 2S26."
-   ],
-   "resumen": "Fibra Plus reportó resultados del 2T26 con ingresos de Ps.201.7 millones (-1.6% anual) y utilidad neta consolidada de Ps.95.9 millones (-65.0%), afectada por menores ingresos, mayor gasto y un resultado financiero negativo. La ocupación se mantuvo estable en 93.31% y el LTV mejoró a 30.51%; la empresa avanzó en la venta del Portafolio Olab y en la adquisición de portafolios industriales para Fibra HD.",
-   "titulo": "Fibra Plus Reporta Resultados del 2T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119846_FPLUS_2026_119846-260728-185a9cd0_1785285715417.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAUP",
-   "con_ia": true,
-   "fecha": "2026-07-27T16:48",
-   "id": 204520,
-   "importante": true,
-   "ingles": false,
-   "ms": 1785192498391,
-   "nombre": "Fibra Upsite",
-   "puntos": [
-    "Ingresos operativos totales del 2T26 por Ps.73,522,427 (-5.0% vs 2T25); en dólares USD$8,321,646 (+6.8%).",
-    "Ingreso Operativo Neto por arrendamiento de Ps.68,517,817 (-5.4%) con margen ION de 93.2%, y margen ION ajustado de 92.2%.",
-    "FFO del trimestre de Ps.13,739,271, equivalente a Ps.0.257 por CBFI (-11.7%); CBFIs en circulación 53,444,497.",
-    "Utilidad neta del 2T26 de Ps.61,159,363 (-42.3%) y ocupación del portafolio del 100% con vencimiento promedio de contratos de 5.8 años."
-   ],
-   "resumen": "Fibra Upsite reportó resultados del 2T26 con ingresos operativos totales de Ps.73.5 millones, una baja de 5.0% en pesos frente al 2T25 explicada por el efecto cambiario, ya que en dólares los ingresos crecieron 6.8%. El portafolio se mantiene 100% ocupado, con contratos en dólares y vencimiento promedio de 5.8 años, y la Fibra mencionó que un proceso de capitalización podría concretarse en el 4T26, sujeto a condiciones de mercado y autorizaciones.",
-   "titulo": "REPORTE DE RESULTADOS 2T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119738_FIBRAUP_2026_119738-260727-fb38a876_1785192498391.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAUP",
-   "con_ia": true,
-   "fecha": "2026-07-27T16:48",
-   "id": 204519,
-   "importante": true,
-   "ingles": false,
-   "ms": 1785192492570,
-   "nombre": "Fibra Upsite",
-   "puntos": [
-    "Ingresos operativos totales de Ps. 73,522,427 en 2T26, una caída de 5.0% frente a 2T25; ingresos por arrendamiento de Ps. 66,536,140 (-8.6%).",
-    "Utilidad neta del periodo de Ps. 61,159,363 (-42.3%) y utilidad neta por CBFI de Ps. 1.144; FFO atribuible de Ps. 13,739,271 y FFO por CBFI de Ps. 0.257.",
-    "NAV por CBFI de Ps. 77.53 frente a Ps. 85.60 en 2T25; valor de propiedades de inversión de Ps. 5,147.2 millones y deuda de largo plazo de Ps. 1,898.4 millones.",
-    "Portafolio de 10 propiedades con 205,337 m2 de SBA y 100% de ocupación; reserva territorial de 624,719 m2 y 53,444,497 CBFIs en circulación (-5.0%)."
-   ],
-   "resumen": "Fibra Upsite presentó su información suplementaria del 2T26, con ingresos operativos de Ps. 73.5 millones (-5.0% anual) y una utilidad neta de Ps. 61.2 millones (-42.3%), mientras que el FFO por CBFI bajó a Ps. 0.257 y el NAV por CBFI se ubicó en Ps. 77.53. El portafolio suma 205,337 m2 de SBA con 100% de ocupación y una reserva territorial de 624,719 m2.",
-   "titulo": "INFORMACIÓNSUPLEMENTARIA 2T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119739_FIBRAUP_2026_119739-260727-aae55dbf_1785192492570.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAPL",
-   "con_ia": true,
-   "fecha": "2026-07-23T18:16",
-   "id": 204270,
-   "importante": true,
-   "ingles": false,
-   "ms": 1784852168187,
-   "nombre": "Fibra Prologis",
-   "puntos": [
-    "Monto total: Ps. 1,220,115,676.63 (US$70.1 millones), correspondiente a 1,668,204,310 CBFIs.",
-    "Monto por CBFI: Ps. 0.7314 (US$0.0420).",
-    "Fecha ex-derecho y de registro: 3 de agosto de 2026; fecha de pago: 4 de agosto de 2026.",
-    "La distribución corresponde al resultado fiscal distribuido en efectivo del trimestre (Jun-26), conforme al Artículo 187, fracción VI de la Ley del ISR; la tabla no registra reembolso de capital."
-   ],
-   "resumen": "FIBRA Prologis declaró una distribución en efectivo del trimestre por Ps. 1,220.1 millones (US$70.1 millones), equivalente a Ps. 0.7314 por CBFI (US$0.0420 por CBFI). El pago se realizará el 4 de agosto de 2026, con fecha ex-derecho y de registro el 3 de agosto de 2026.",
-   "titulo": "FIBRA Prologis Declara Distribución del Trimestre",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119633_FIBRAPL_2026_119633-260723-0881e942_1784852168187.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAPL",
-   "con_ia": true,
-   "fecha": "2026-07-23T15:34",
-   "id": 204255,
-   "importante": true,
-   "ingles": false,
-   "ms": 1784842493454,
-   "nombre": "Fibra Prologis",
-   "puntos": [
-    "Ocupación al cierre del 2T26 de 95.8% y ocupación promedio de 96.1%; retención de clientes de 60.8%.",
-    "FFO por CBFI de US$0.0613 vs. US$0.0585 en 2T25; utilidad neta por CBFI de -US$0.0285 vs. US$0.0915.",
-    "Distribución de US$0.0420 por unidad declarada el 23 de julio de 2026, pagadera el 4 de agosto de 2026, con fecha de registro el 3 de agosto de 2026.",
-    "Apalancamiento de 24.7% y liquidez de US$1.1 billones al 30 de junio de 2026; adquisiciones por US$94.5 millones y ventas por US$16.8 millones en el trimestre."
-   ],
-   "resumen": "FIBRA Prologis anunció sus resultados del segundo trimestre de 2026, con ocupación de 95.8%, crecimiento de NOI en efectivo sobre mismas propiedades de 13.1% y FFO por CBFI de US$0.0613. También declaró una distribución de US$0.0420 por unidad, pagadera el 4 de agosto de 2026.",
-   "titulo": "FIBRA Prologis Anuncia sus Resultados Financieros del Segundo Trimestre de 2026",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119607_FIBRAPL_2026_119607-260723-c48df039_1784842493454.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FSHOP",
-   "con_ia": true,
-   "fecha": "2026-07-22T10:06",
-   "id": 204203,
-   "importante": true,
-   "ingles": false,
-   "ms": 1784736371234,
-   "nombre": "Fibra Shop",
-   "puntos": [
-    "Ingresos consolidados de $684.37 mdp (+5.25% vs 2T2025); EBITDA de $488.83 mdp (+2.97%) con margen de 71.43%.",
-    "Utilidad neta ajustada de $198 mdp, equivalente a $0.3107 por CBFI, un incremento de 16% anual; FFO de $204.41 mdp ($0.3208 por CBFI, tasa anualizada de 10.73%).",
-    "Dividendo de $0.2040 por CBFI ($130 mdp), decretado el 20 de julio de 2026 y pagadero a más tardar el 6 de agosto de 2026; rendimiento anualizado de 6.82% y 100% reembolso de capital.",
-    "Ocupación consolidada del portafolio de 94.88% (96.92% en portafolio estabilizado) y 2,131 contratos firmados al 30 de junio; apalancamiento de 39.89% en el texto del reporte (LTV de 38.79% en la tabla)."
-   ],
-   "resumen": "Fibra Shop reportó sus resultados del segundo trimestre de 2026, con ingresos consolidados de $684.37 millones de pesos (+5.25% anual) y un NOI de $508.2 millones de pesos con margen de 74.26%. La utilidad neta ajustada creció 16% a $198 millones de pesos ($0.3107 por CBFI) y el Comité Técnico decretó un dividendo de $0.2040 por CBFI pagadero a más tardar el 6 de agosto de 2026.",
-   "titulo": "FIBRA SHOP ANUNCIA LOS RESULTADOS CORRESPONDIENTES AL SEGUNDO TRIMESTRE DE 2026",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119535_FSHOP_2026_119535-260722-942d4e33_1784736371234.pdf"
-  },
-  {
-   "categoria": "directivos",
-   "clave": "FIBRAHD",
-   "con_ia": true,
-   "fecha": "2026-07-21T18:47",
-   "id": 204198,
-   "importante": false,
-   "ingles": false,
-   "ms": 1784681221292,
-   "nombre": "Fibra HD",
-   "puntos": [
-    "El Comité Técnico aprobó el nombramiento en su sesión del 20 de julio de 2026 y el aviso se publicó el 21 de julio de 2026.",
-    "Mario del Bosque Martínez tiene más de 20 años de experiencia en los sectores inmobiliario y legal y participó en la adquisición, desarrollo y administración de más de 640 mil metros cuadrados, principalmente en la región centro de México.",
-    "Fue socio del fondo O'Donnell (BMV: ODOCK18) y formó parte de su Comité Técnico y Comité de Inversión, participando en un portafolio logístico de aproximadamente 265 mil metros cuadrados en la Ciudad de México.",
-    "Es licenciado en Derecho por la Universidad Iberoamericana, con maestría (LL.M.) por Northwestern University y estudios en negocios por Kellogg School of Management."
-   ],
-   "resumen": "Fibra HD informó que su Comité Técnico aprobó el nombramiento del Lic. Mario del Bosque Martínez como Director General del Fideicomiso, con base en la recomendación de los Comités de Nominaciones y de Compensaciones. El nombramiento se da en el marco de una nueva etapa de Fibra HD orientada a su especialización como vehículo inmobiliario industrial.",
-   "titulo": "CAMBIOS EN EL EQUIPO DIRECTIVO",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119528_FIBRAHD_2026_119528-260721-c6012cbd_1784681221292.pdf"
-  },
-  {
-   "categoria": "distribucion",
-   "clave": "DANHOS",
-   "con_ia": true,
-   "fecha": "2026-07-21T17:31",
-   "id": 204191,
-   "importante": true,
-   "ingles": false,
-   "ms": 1784676678752,
-   "nombre": "Fibra Danhos",
-   "puntos": [
-    "Monto total a distribuir: $728,458,000.65 M.N. entre 1,618,795,557 CBFIs con derechos económicos.",
-    "Distribución por CBFI: $0.45 M.N.; incluye $0.2731 de resultado fiscal y $0.1769 de reembolso de capital.",
-    "Resultado fiscal distribuido del 2T 2026: $442,070,128.59 M.N., equivalente a $0.2730858301892410 M.N. por CBFI.",
-    "Reembolso de aportaciones: $286,387,872.06 M.N., equivalente a $0.1769141698107590 M.N. por CBFI; fecha ex-derecho y registro: 12 de agosto de 2026; pago: 13 de agosto de 2026."
-   ],
-   "resumen": "Fibra Danhos decretó una distribución en efectivo del segundo trimestre de 2026 por $728,458,000.65 M.N., equivalente a $0.45 M.N. por CBFI. El pago se realizará el 13 de agosto de 2026 y la fecha ex-derecho y de registro será el 12 de agosto de 2026.",
-   "titulo": "DECLARACIÓN DISTRIBUCIÓN 2T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119520_DANHOS_2026_119520-260721-d660a3de_1784676678752.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FNOVA",
-   "con_ia": true,
-   "fecha": "2026-07-21T16:48",
-   "id": 245802,
-   "importante": true,
-   "ingles": false,
-   "ms": 1784674122000,
-   "nombre": "Fibra Nova",
-   "puntos": [
-    "Monto total de la distribución: $369,530,000.00 pesos (reembolso de capital, trimestre abril-junio 2026)",
-    "Monto por CBFI: $0.6222281114591810, entre 593,881,879 CBFIs en circulación",
-    "Fecha de pago: 30 de julio de 2026, en una sola exhibición",
-    "Fecha ex-derecho y de registro: 29 de julio de 2026"
-   ],
-   "resumen": "Fibra Nova (FNOVA 17) anunció el pago de una distribución en efectivo por reembolso de capital del trimestre abril-junio 2026 por un monto total de $369,530,000.00 pesos, equivalente a $0.6222281114591810 por CBFI. El pago se hará en una sola exhibición el 30 de julio de 2026, con ex-derecho y registro el 29 de julio de 2026.",
-   "titulo": "FNOVA 17 anuncia monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de ABRIL a JUNIO de 2026",
-   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_101734_1784674122548.pdf"
   }
  ]
 }

@@ -150,14 +150,63 @@
  "cbfis": 1668204310,
  "clave": "FIBRAPL",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "area_rentable": "87.3 millones de pies cuadrados (8.1 millones de metros cuadrados)",
+   "ltv": "24.2%",
+   "ocupacion": "96.5%",
+   "plazo_contratos": "65 meses",
+   "propiedades": "515 propiedades",
+   "renta_promedio": "USD$8.37 por pie cuadrado arrendado en mercados de consumo y USD$7.34 en mercado"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205359,
   "fecha": "2026-10-21T16:03",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Potencial de incremento en rentas de contratos vigentes",
+    "valor": "25%"
+   },
+   {
+    "nombre": "Deuda a tasa fija",
+    "valor": "71%"
+   },
+   {
+    "nombre": "Liquidez (efectivo y crédito disponible)",
+    "valor": "US$1.2 mil millones"
+   },
+   {
+    "nombre": "Tasa de retención de clientes",
+    "valor": "66.0% en el trimestre"
+   },
+   {
+    "nombre": "Participación de los 10 principales clientes en renta neta e",
+    "valor": "24.3%"
+   },
+   {
+    "nombre": "Ingresos denominados en dólares estadounidenses",
+    "valor": "77.2% de la renta neta efectiva anualizada"
+   },
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "1,668,204,310 CBFIs"
+   },
+   {
+    "nombre": "Absorción neta del mercado",
+    "valor": "alrededor de 12 millones de pies cuadrados incluyendo build-to-suit en Ciudad de"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ocupación de 96.5%, más de 360 puntos base por encima del mercado.",
+   "Volumen de arrendamiento de 2.9 millones de pies cuadrados con plazo promedio de 65 meses; 64% correspondió a renovaciones.",
+   "Crecimiento de 36.2% en la renta neta efectiva en renovaciones.",
+   "Nivel de endeudamiento de 24.2%, con 71% de la deuda a tasa fija y liquidez de US$1.2 mil millones.",
+   "Portafolio de 515 propiedades y un patio intermodal con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados).",
+   "Las rentas de mercado en sus mercados disminuyeron 1.7% en el trimestre y la desocupación del mercado subió 10 puntos base a 7.1%."
+  ],
+  "resumen": "FIBRA Prologis cerró el tercer trimestre de 2026 con una ocupación de 96.5%, más de 360 puntos base por encima del mercado, en un entorno donde las rentas de mercado de sus mercados disminuyeron 1.7% y la desocupación del mercado subió 10 puntos base a 7.1%. El volumen de arrendamiento fue de 2.9 millones de pies cuadrados con plazo promedio de 65 meses, con 64% de la actividad en renovaciones y un crecimiento de 36.2% en la renta neta efectiva de renovaciones. El balance se mantuvo disciplinado con un nivel de endeudamiento de 24.2%, 71% de la deuda a tasa fija y US$1.2 mil millones en liquidez. El portafolio alcanzó 515 propiedades y 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados) al 30 de septiembre de 2026.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_3_121337-261021-ef28f8d1_1792620203217.pdf"
  },
  "nombre": "Fibra Prologis",

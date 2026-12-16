@@ -73,14 +73,61 @@
  "cbfis": 2037640536,
  "clave": "FCFE",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "deuda_total": "USD 725 millones",
+   "distribucion_por_cbfi": "Ps. 0.9477 por certificado (Serie A)",
+   "ingresos": "Ps. 26,974.8 millones de pesos",
+   "valor_propiedades": "Ps. 498,243.1 millones (Patrimonio del Fideicomiso Promovido)"
+  },
+  "distribucion_frecuencia": "trimestral",
+  "distribucion_num": 0.9477,
   "doc_id": 205760,
   "fecha": "2026-11-17T15:48",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "Energía transportada en la RNT",
+    "valor": "5.6% de crecimiento vs. 3T25"
+   },
+   {
+    "nombre": "Índice de Disponibilidad del Sistema de Transmisión (IDT)",
+    "valor": "99.476%"
+   },
+   {
+    "nombre": "Capacidad de transformación de la RNT",
+    "valor": "178,220 MVAs (+7,473 MVAs vs. 3T25)"
+   },
+   {
+    "nombre": "Número de subestaciones",
+    "valor": "2,357 (24 nuevas vs. año previo)"
+   },
+   {
+    "nombre": "Longitud de líneas de transmisión",
+    "valor": "111,959 km (69 kV a 400 kV)"
+   },
+   {
+    "nombre": "Participación en Derechos Fideicomisarios del Fideicomiso Pr",
+    "valor": "9.5075%"
+   },
+   {
+    "nombre": "Saldo del bono internacional al 3T26",
+    "valor": "Ps. 12,201,944,731.84 (tasa 5.875% anual)"
+   },
+   {
+    "nombre": "Emisión Adicional aprobada por Asamblea de Tenedores",
+    "valor": "Hasta 1,500 millones de dólares"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Ingresos por Derechos de Cobro de 26,974.8 mdp, +2.9% frente a 3T25 y +4.5% frente a 2024.",
+   "Distribución del trimestre por 1,078.1 mdp; Serie A recibió $0.9477 por certificado, tercera más alta en su historia.",
+   "DTM de $0.5750 por certificado más distribución prorrata de $0.3727, sin montos pendientes de DTM.",
+   "Rendimiento por dividendos de 11.3%, 490 pb superior al índice de FIBRAs en México (6.4%).",
+   "El 23 de septiembre de 2026 la Asamblea de Tenedores aprobó una Emisión Adicional de CBFEs hasta por 1,500 millones de dólares.",
+   "Energía transportada en la RNT creció 5.6% anual y el IDT se ubicó en 99.476%."
+  ],
+  "resumen": "CFE Fibra E cerró el tercer trimestre de 2026 con ingresos por Derechos de Cobro de 26,974.8 millones de pesos, un crecimiento de 2.9% respecto al mismo periodo de 2025, en un entorno de mayor demanda eléctrica en el país. El vehículo realizó una distribución a los tenedores de CBFEs por 1,078.1 millones de pesos, con 0.9477 pesos por certificado Serie A, la tercera distribución más alta de su historia y 8.9% superior a la de 2025. El rendimiento por dividendos se mantuvo en 11.3%, 490 puntos base por encima del índice de FIBRAs en México. La operación del trimestre se distinguió por el avance del proceso de emisión subsecuente hasta por 1,500 millones de dólares, aprobada en Asamblea de Tenedores del 23 de septiembre, y por la contratación de un valuador independiente para la adquisición de derechos fideicomisarios adicionales.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_3_121983-261117-ffc881dc_1794952135157.pdf"
  },
  "nombre": "CFE Fibra E",
@@ -90,7 +137,11 @@
   "simbolo": "FCFE18.MX",
   "valor": 23.93
  },
- "rendimiento": null,
+ "rendimiento": {
+  "anualizado": 3.7908,
+  "nota": "Estimado: última distribución anualizada entre el precio actual",
+  "pct": 15.84
+ },
  "serie": "18",
  "sitio": "http://www.cfecapital.com.mx/",
  "tipo": "Fibra E (energía)"

@@ -37,7 +37,7 @@
    "ocupacion": null,
    "periodo": "3T26",
    "precio": 23.93,
-   "rendimiento": null,
+   "rendimiento": 15.84,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -154,7 +154,7 @@
    "bolsa": "BMV",
    "clave": "FIBRAHD",
    "nombre": "Fibra HD",
-   "ocupacion": null,
+   "ocupacion": "96.5%",
    "periodo": "3T26",
    "precio": 2.18,
    "rendimiento": null,
@@ -390,7 +390,7 @@
    "bolsa": "BMV",
    "clave": "STORAGE",
    "nombre": "Fibra Storage",
-   "ocupacion": null,
+   "ocupacion": "82.4%",
    "periodo": "3T26",
    "precio": 24.36,
    "rendimiento": null,
@@ -492,7 +492,7 @@
    }
   }
  ],
- "revisado": "2026-12-15T20:21",
+ "revisado": "2026-12-15T23:49",
  "ultimo_id": 266789,
  "version": 1
 }

@@ -149,14 +149,66 @@
  "cbfis": 260543126,
  "clave": "STORAGE",
  "ficha": {
-  "con_ia": false,
-  "datos": {},
+  "con_ia": true,
+  "datos": {
+   "affo": "$109 millones",
+   "area_rentable": "211 mil metros cuadrados de área rentable disponible",
+   "ingresos": "$228 millones",
+   "margen_noi": "79%",
+   "noi": "$180 millones",
+   "ocupacion": "82.4%",
+   "propiedades": "45 propiedades propias",
+   "renta_promedio": "$421 pesos por metro cuadrado",
+   "valor_propiedades": "$8,742 millones de pesos"
+  },
+  "distribucion_frecuencia": null,
+  "distribucion_num": null,
   "doc_id": 205406,
   "fecha": "2026-10-23T10:05",
-  "otros": [],
+  "otros": [
+   {
+    "nombre": "EBITDA",
+    "valor": "$138 millones (60.6% de los ingresos)"
+   },
+   {
+    "nombre": "Crecimiento de ingresos",
+    "valor": "15% anual"
+   },
+   {
+    "nombre": "Crecimiento de la tarifa efectiva mensual",
+    "valor": "7.6% anual"
+   },
+   {
+    "nombre": "Sucursales en operación",
+    "valor": "39"
+   },
+   {
+    "nombre": "Sucursales en construcción",
+    "valor": "2"
+   },
+   {
+    "nombre": "Terrenos por desarrollar",
+    "valor": "4"
+   },
+   {
+    "nombre": "Área construida",
+    "valor": "221,781 metros cuadrados"
+   },
+   {
+    "nombre": "Clientes",
+    "valor": "más de 18 mil"
+   }
+  ],
   "periodo": "3T26",
-  "puntos_clave": [],
-  "resumen": "",
+  "puntos_clave": [
+   "Apertura de 3 sucursales: Eje Central y Cuemanco en CDMX y Benítez en Tijuana, estas dos últimas bajo la marca Guardabox.",
+   "Compra de un tercer terreno en Monterrey, N.L.; el portafolio llega a 45 propiedades propias.",
+   "39 sucursales en operación: 27 estabilizadas (ocupación mayor a 85%) y 12 en proceso de estabilización; 2 en construcción y 4 terrenos por desarrollar.",
+   "Ingresos de $228 millones, con crecimiento de 15% anual impulsado por absorción neta y mayor tarifa efectiva.",
+   "NOI de $180 millones (79% de ingresos, +14%) y EBITDA de $138 millones (60.6% de ingresos, +16%).",
+   "Valor de propiedades de inversión de $8,742 millones de pesos, 10% mayor al año anterior."
+  ],
+  "resumen": "Fibra Storage cerró el tercer trimestre de 2026 con 39 sucursales en operación tras abrir Eje Central y Cuemanco en CDMX y Benítez en Tijuana, además de adquirir un terreno en Monterrey. El portafolio sumó casi 10,000 m2 construidos y 5,000 m2 de GLA disponible, con 45 propiedades propias y un valor de propiedades de inversión de $8,742 millones de pesos, 10% mayor al año anterior. Los ingresos del trimestre alcanzaron $228 millones (+15%), con un NOI de $180 millones (79% de los ingresos) y un AFFO de $109 millones. La ocupación se ubicó en 82.4% sobre 174 mil m2 rentados, con una tarifa efectiva mensual de $421 pesos por m2, 7.6% superior a la del año previo.",
   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_STORAGE_2026_3_121416-261023-a335a616_1792771558569.pdf"
  },
  "nombre": "Fibra Storage",

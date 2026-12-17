@@ -16,9 +16,9 @@
  },
  "con_ia": true,
  "consumo": {
-  "consultas": 1,
-  "tokens_entrada": 1612,
-  "tokens_salida": 295
+  "consultas": 0,
+  "tokens_entrada": 0,
+  "tokens_salida": 0
  },
  "errores": [
   "trimestrales FGAP: no se pudo bajar https://www.biva.mx/emisoras/banco-informacion?size=12&page=0&clave=FGAP&tipoInformacion=17: HTTP Error 404: "
@@ -486,7 +486,7 @@
    }
   }
  ],
- "revisado": "2026-12-16T19:41",
+ "revisado": "2026-12-16T23:26",
  "ultimo_id": 266789,
  "version": 1
 }

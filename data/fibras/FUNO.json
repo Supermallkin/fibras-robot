@@ -141,7 +141,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 134550773629,
+ "capitalizacion": 134589161867,
  "cbfis": 3838823784,
  "clave": "FUNO",
  "ficha": {
@@ -212,7 +212,7 @@
   "fecha": "2026-12-16T14:59",
   "moneda": "MXN",
   "simbolo": "FUNO11.MX",
-  "valor": 35.05
+  "valor": 35.06
  },
  "rendimiento": {
   "anualizado": 2.72,

@@ -110,7 +110,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 24793313616,
+ "capitalizacion": 24750019121,
  "cbfis": 1443149803,
  "clave": "FEXI",
  "ficha": {
@@ -175,7 +175,7 @@
   "fecha": "2026-12-16T14:56",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.18
+  "valor": 17.15
  },
  "rendimiento": null,
  "serie": "21",

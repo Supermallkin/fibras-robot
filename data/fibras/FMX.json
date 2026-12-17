@@ -1,6 +1,19 @@
 {
  "avisos": [
   {
+   "categoria": "recompra",
+   "con_ia": false,
+   "fecha": "2026-12-16T14:37",
+   "id": 252294,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797453427000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108272_1797453427512.pdf"
+  },
+  {
    "categoria": "otro",
    "con_ia": true,
    "fecha": "2026-12-11T13:29",
@@ -74,7 +87,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26124681812,
+ "capitalizacion": 25791377852,
  "cbfis": 793580857,
  "clave": "FMX",
  "ficha": {
@@ -136,10 +149,10 @@
  },
  "nombre": "FIBRAeMX",
  "precio": {
-  "fecha": "2026-12-16T08:42",
+  "fecha": "2026-12-16T14:59",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 32.92
+  "valor": 32.5
  },
  "rendimiento": null,
  "serie": "23",

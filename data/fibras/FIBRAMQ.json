@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 35233190633,
+ "capitalizacion": 35121567038,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
  "ficha": {
@@ -218,10 +218,10 @@
  },
  "nombre": "Fibra Macquarie",
  "precio": {
-  "fecha": "2026-12-16T08:30",
+  "fecha": "2026-12-16T14:59",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 44.19
+  "valor": 44.05
  },
  "rendimiento": null,
  "serie": "12",

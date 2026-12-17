@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T20:21",
+ "actualizado": "2026-12-16T19:41",
  "categorias": {
   "adquisicion": "Compra o venta",
   "anual": "Informe anual",
@@ -16,9 +16,9 @@
  },
  "con_ia": true,
  "consumo": {
-  "consultas": 23,
-  "tokens_entrada": 579292,
-  "tokens_salida": 20054
+  "consultas": 1,
+  "tokens_entrada": 1612,
+  "tokens_salida": 295
  },
  "errores": [
   "trimestrales FGAP: no se pudo bajar https://www.biva.mx/emisoras/banco-informacion?size=12&page=0&clave=FGAP&tipoInformacion=17: HTTP Error 404: "
@@ -30,8 +30,8 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 23.95,
-   "rendimiento": 15.83,
+   "precio": 23.73,
+   "rendimiento": 15.97,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -45,8 +45,8 @@
    "nombre": "FHipo",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 14.34,
-   "rendimiento": 9.93,
+   "precio": 14.3,
+   "rendimiento": 9.96,
    "tipo": "Hipotecaria",
    "ultimo": {
     "categoria": "otro",
@@ -60,13 +60,13 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 32.92,
+   "precio": 32.5,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
-    "categoria": "otro",
-    "fecha": "2026-12-11T13:29",
-    "titulo": "PRESENTACIÓN DE SOLICITUD DE MODIFICACIÓN Y PRÓRROGA DE LA CONCESIÓN DE LAS CARRETERAS SAN LUIS POTOSÍ-RIOVERDE Y SAN LUIS POTOSÍ-VILLA DE ARRIAGA"
+    "categoria": "recompra",
+    "fecha": "2026-12-16T14:37",
+    "titulo": "Recompra"
    }
   },
   {
@@ -75,7 +75,7 @@
    "nombre": "Fibra Danhos",
    "ocupacion": "90.2%",
    "periodo": "3T26",
-   "precio": 28.66,
+   "precio": 28.59,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -105,7 +105,7 @@
    "nombre": "Fibra EXI",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 17.0,
+   "precio": 17.18,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -165,8 +165,8 @@
    "nombre": "Fibra Hotel",
    "ocupacion": "55.8%",
    "periodo": "3T26",
-   "precio": 7.54,
-   "rendimiento": 8.25,
+   "precio": 7.5,
+   "rendimiento": 8.29,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -195,7 +195,7 @@
    "nombre": "Fibra Inn",
    "ocupacion": "59.4%",
    "periodo": "3T26",
-   "precio": 4.68,
+   "precio": 4.7,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -210,7 +210,7 @@
    "nombre": "Fibra Macquarie",
    "ocupacion": "92.6%",
    "periodo": "3T26",
-   "precio": 44.19,
+   "precio": 44.05,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -225,8 +225,8 @@
    "nombre": "Fibra Mty",
    "ocupacion": "93.9%",
    "periodo": "3T26",
-   "precio": 16.59,
-   "rendimiento": 5.12,
+   "precio": 16.41,
+   "rendimiento": 5.18,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "otro",
@@ -240,7 +240,7 @@
    "nombre": "Fibra Next",
    "ocupacion": "97.8%",
    "periodo": "3T26",
-   "precio": 97.97,
+   "precio": 97.58,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -255,7 +255,7 @@
    "nombre": "Fibra Nova",
    "ocupacion": "100%",
    "periodo": "3T26",
-   "precio": 43.55,
+   "precio": 43.06,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -274,9 +274,9 @@
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
-    "categoria": "inusitados",
-    "fecha": "2026-12-11T07:56",
-    "titulo": "ACLARACIÓN SOBRE MOVIMIENTOS INUSITADOS DE FORION 20"
+    "categoria": "recompra",
+    "fecha": "2026-12-16T18:09",
+    "titulo": "Recompra"
    }
   },
   {
@@ -300,7 +300,7 @@
    "nombre": "Fibra Plus",
    "ocupacion": "94.07%",
    "periodo": "3T26",
-   "precio": 5.4,
+   "precio": 5.32,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -315,7 +315,7 @@
    "nombre": "Fibra Prologis",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 86.56,
+   "precio": 86.11,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -330,8 +330,8 @@
    "nombre": "Fibra Shop",
    "ocupacion": "94%",
    "periodo": "3T26",
-   "precio": 12.5,
-   "rendimiento": 6.78,
+   "precio": 12.39,
+   "rendimiento": 6.84,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -401,8 +401,8 @@
    "nombre": "Fibra Uno",
    "ocupacion": "95.6%",
    "periodo": "3T26",
-   "precio": 35.12,
-   "rendimiento": 7.74,
+   "precio": 35.05,
+   "rendimiento": 7.76,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "trimestral",
@@ -431,7 +431,7 @@
    "nombre": "Fibra Vía",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 20.0,
+   "precio": 20.1,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -486,7 +486,7 @@
    }
   }
  ],
- "revisado": "2026-12-16T09:14",
+ "revisado": "2026-12-16T19:41",
  "ultimo_id": 266789,
  "version": 1
 }

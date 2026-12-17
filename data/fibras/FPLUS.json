@@ -110,7 +110,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3435486340,
+ "capitalizacion": 3384590246,
  "cbfis": 636201174,
  "clave": "FPLUS",
  "ficha": {
@@ -182,10 +182,10 @@
  },
  "nombre": "Fibra Plus",
  "precio": {
-  "fecha": "2026-12-16T08:31",
+  "fecha": "2026-12-16T12:21",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 5.4
+  "valor": 5.32
  },
  "rendimiento": null,
  "serie": "16",

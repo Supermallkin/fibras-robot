@@ -141,7 +141,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 134819491294,
+ "capitalizacion": 134550773629,
  "cbfis": 3838823784,
  "clave": "FUNO",
  "ficha": {
@@ -209,15 +209,15 @@
  },
  "nombre": "Fibra Uno",
  "precio": {
-  "fecha": "2026-12-16T08:52",
+  "fecha": "2026-12-16T14:59",
   "moneda": "MXN",
   "simbolo": "FUNO11.MX",
-  "valor": 35.12
+  "valor": 35.05
  },
  "rendimiento": {
   "anualizado": 2.72,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 7.74
+  "pct": 7.76
  },
  "serie": "11",
  "sitio": "http://funo.mx/",

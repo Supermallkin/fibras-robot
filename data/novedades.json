@@ -1,6 +1,56 @@
 {
  "avisos": [
   {
+   "categoria": "recompra",
+   "clave": "FORION",
+   "con_ia": false,
+   "fecha": "2026-12-16T18:09",
+   "id": 252329,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797466183000,
+   "nombre": "Fibra Orión",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/FACTIN/Recompra_108308_1797466183729.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "FORION",
+   "con_ia": true,
+   "fecha": "2026-12-16T17:54",
+   "id": 252318,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797465253000,
+   "nombre": "Fibra Orión",
+   "puntos": [
+    "Firma del nuevo Título de Concesión del Viaducto La Venta – Punta Diamante el 16 de diciembre de 2026",
+    "Vigencia de 20 años contados desde el 16 de diciembre de 2026, con posibilidad de prórroga previa autorización del Gobierno del Estado",
+    "Comprende la rehabilitación, explotación, operación, mantenimiento, conservación y modernización de 21.5 kilómetros en el municipio de Acapulco de Juárez, Guerrero",
+    "Deriva del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026 emitido el 17 de noviembre"
+   ],
+   "resumen": "Fibra Orión informó que Autopistas de Guerrero (AGSA) y el Gobierno del Estado de Guerrero firmaron el nuevo Título de Concesión del Viaducto La Venta – Punta Diamante, derivado del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026. La concesión tiene una vigencia de 20 años a partir del 16 de diciembre de 2026 y abarca 21.5 kilómetros en Acapulco de Juárez, Guerrero.",
+   "titulo": "FORION ANUNCIA EVENTO RELEVANTE REFERENTE A AUTOPISTAS DE GUERRERO, S.A. DE C.V. (\"AGSA\")",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108296_1797465253676.pdf"
+  },
+  {
+   "categoria": "recompra",
+   "clave": "FMX",
+   "con_ia": false,
+   "fecha": "2026-12-16T14:37",
+   "id": 252294,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797453427000,
+   "nombre": "FIBRAeMX",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108272_1797453427512.pdf"
+  },
+  {
    "categoria": "adquisicion",
    "clave": "FIBRAHD",
    "con_ia": true,
@@ -2299,66 +2349,6 @@
    "resumen": "Xinfra informó que cerró operaciones de cobertura de tipo de cambio mediante la venta forward de dólares en posición propia por un monto nocional total de 5 millones de dólares, a un plazo máximo de 422 días. La operación se realizó a través del fideicomiso F/4640, bajo el cual se emitieron los CBFIs XFRA 22 y XFRA 22-2.",
    "titulo": "XINFRA ANUNCIA EL CIERRE DE OPERACIONES DE COBERTURA",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104077_1789502263259.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FIHO",
-   "con_ia": true,
-   "fecha": "2026-09-14T16:54",
-   "id": 248065,
-   "importante": false,
-   "ingles": false,
-   "ms": 1789426455000,
-   "nombre": "Fibra Hotel",
-   "puntos": [
-    "Cupón 14: período de intereses del 19/03/2026 al 17/09/2026, con 182 días.",
-    "Tasa de interés fija de 8.8300% y fecha de pago de intereses 17/09/2026.",
-    "Importe de intereses: $111,601,388.89.",
-    "Cupón 15: tasa de interés de 8.8300%, período del 17/09/2026 al 18/03/2027."
-   ],
-   "resumen": "Banco Multiva, S.A. Institución de Banca Múltiple, Grupo Financiero Multiva informó el pago de intereses del cupón 14 de la emisión de certificados bursátiles serie 19 con clave FIHO. El pago corresponde al período del 19/03/2026 al 17/09/2026, con tasa fija de 8.8300% y fecha de pago 17/09/2026.",
-   "titulo": "Aviso a tenedores serie 19",
-   "url": "https://www.biva.mx/storage/information-send/ATENEDORES/MSRI/Aviso_a_tenedores_104007_1789426456928.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "FIBRAPL",
-   "con_ia": true,
-   "fecha": "2026-09-14T12:45",
-   "id": 205053,
-   "importante": false,
-   "ingles": false,
-   "ms": 1789411505628,
-   "nombre": "Fibra Prologis",
-   "puntos": [
-    "Comunicado publicado el 14 de septiembre de 2026 a solicitud de la Bolsa Mexicana de Valores (artículo 106 de la Ley del Mercado de Valores).",
-    "La emisora declara no tener conocimiento de las causas de los movimientos en la operación de sus CBFIs (clave FIBRAPL, serie 14, fideicomiso 1721).",
-    "No es de su conocimiento que en los movimientos hayan participado miembros del Comité Técnico o directivos relevantes.",
-    "Al 30 de junio de 2026, el portafolio comprendía 515 propiedades de inversión con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados), incluyendo 352 edificios logísticos y de manufactura en 6 mercados principales."
-   ],
-   "resumen": "FIBRA Prologis informó que desconoce las causas de los movimientos recientes en sus CBFIs y asume que se deben a condiciones propias del mercado. Señaló también que, según sus políticas, no tiene conocimiento de que miembros de su Comité Técnico o directivos relevantes hayan participado en dichos movimientos.",
-   "titulo": "FIBRA Prologis Informa Sobre Actividad en sus Certificados",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120746_FIBRAPL_2026_120746-260914-f4b49961_1789411505628.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-09-09T14:50",
-   "id": 205036,
-   "importante": false,
-   "ingles": false,
-   "ms": 1788987005592,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Clave de pizarra de los CBs: FUNO 26-2V, correspondientes a la primera reapertura de la séptima emisión",
-    "Fecha del canje del macrotítulo: 18 de septiembre de 2026",
-    "Fideicomiso irrevocable número 1401; fiduciario: Banco Actinver, S.A., Institución de Banca Múltiple, Grupo Financiero Actinver",
-    "El macrotítulo actual está depositado ante el S.D. Indeval, Institución para el Depósito de Valores, S.A. de C.V."
-   ],
-   "resumen": "Fibra Uno (FUNO) notificó, a través de Banco Actinver como fiduciario del Fideicomiso 1401, el canje del macrotítulo depositado en Indeval por el que refleja los certificados bursátiles de la Primera Reapertura de la Séptima Emisión, con clave de pizarra FUNO 26-2V. El canje se realizará el 18 de septiembre de 2026.",
-   "titulo": "NOTIFICACION CANJE TITULO 26 2",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120714_FUNO_2026_120714-260909-04934bf6_1788987005592.pdf"
   }
  ]
 }

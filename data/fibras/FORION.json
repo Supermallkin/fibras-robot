@@ -1,6 +1,37 @@
 {
  "avisos": [
   {
+   "categoria": "recompra",
+   "con_ia": false,
+   "fecha": "2026-12-16T18:09",
+   "id": 252329,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797466183000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/FACTIN/Recompra_108308_1797466183729.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-12-16T17:54",
+   "id": 252318,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797465253000,
+   "puntos": [
+    "Firma del nuevo Título de Concesión del Viaducto La Venta – Punta Diamante el 16 de diciembre de 2026",
+    "Vigencia de 20 años contados desde el 16 de diciembre de 2026, con posibilidad de prórroga previa autorización del Gobierno del Estado",
+    "Comprende la rehabilitación, explotación, operación, mantenimiento, conservación y modernización de 21.5 kilómetros en el municipio de Acapulco de Juárez, Guerrero",
+    "Deriva del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026 emitido el 17 de noviembre"
+   ],
+   "resumen": "Fibra Orión informó que Autopistas de Guerrero (AGSA) y el Gobierno del Estado de Guerrero firmaron el nuevo Título de Concesión del Viaducto La Venta – Punta Diamante, derivado del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026. La concesión tiene una vigencia de 20 años a partir del 16 de diciembre de 2026 y abarca 21.5 kilómetros en Acapulco de Juárez, Guerrero.",
+   "titulo": "FORION ANUNCIA EVENTO RELEVANTE REFERENTE A AUTOPISTAS DE GUERRERO, S.A. DE C.V. (\"AGSA\")",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108296_1797465253676.pdf"
+  },
+  {
    "categoria": "inusitados",
    "con_ia": true,
    "fecha": "2026-12-11T07:56",

@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 84352715656,
+ "capitalizacion": 83437496318,
  "cbfis": 5084551878,
  "clave": "FMTY",
  "ficha": {
@@ -220,15 +220,15 @@
  },
  "nombre": "Fibra Mty",
  "precio": {
-  "fecha": "2026-12-16T08:50",
+  "fecha": "2026-12-16T14:59",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.59
+  "valor": 16.41
  },
  "rendimiento": {
   "anualizado": 0.8496,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 5.12
+  "pct": 5.18
  },
  "serie": "14",
  "sitio": "http://www.fibramty.com/",

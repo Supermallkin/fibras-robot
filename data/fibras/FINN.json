@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3394909070,
+ "capitalizacion": 3409417229,
  "cbfis": 725407921,
  "clave": "FINN",
  "ficha": {
@@ -198,10 +198,10 @@
  },
  "nombre": "Fibra Inn",
  "precio": {
-  "fecha": "2026-12-16T08:30",
+  "fecha": "2026-12-16T12:23",
   "moneda": "MXN",
   "simbolo": "FINN13.MX",
-  "valor": 4.68
+  "valor": 4.7
  },
  "rendimiento": null,
  "serie": "13",

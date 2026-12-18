@@ -141,7 +141,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 41462949389,
+ "capitalizacion": 41724667095,
  "cbfis": 429045420,
  "clave": "NEXT",
  "ficha": {
@@ -203,10 +203,10 @@
  },
  "nombre": "Fibra Next",
  "precio": {
-  "fecha": "2026-12-16T14:58",
+  "fecha": "2026-12-17T14:59",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 96.64
+  "valor": 97.25
  },
  "rendimiento": null,
  "serie": "25",

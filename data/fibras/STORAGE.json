@@ -145,7 +145,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 6352041412,
+ "capitalizacion": 6354646843,
  "cbfis": 260543126,
  "clave": "STORAGE",
  "ficha": {
@@ -213,10 +213,10 @@
  },
  "nombre": "Fibra Storage",
  "precio": {
-  "fecha": "2026-12-16T12:03",
+  "fecha": "2026-12-17T12:29",
   "moneda": "MXN",
   "simbolo": "STORAGE18.MX",
-  "valor": 24.38
+  "valor": 24.39
  },
  "rendimiento": null,
  "serie": "18",

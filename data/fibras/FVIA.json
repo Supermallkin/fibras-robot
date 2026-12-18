@@ -92,7 +92,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 27147592027,
+ "capitalizacion": 27012529380,
  "cbfis": 1350626469,
  "clave": "FVIA",
  "ficha": {
@@ -152,10 +152,10 @@
  },
  "nombre": "Fibra Vía",
  "precio": {
-  "fecha": "2026-12-16T11:07",
+  "fecha": "2026-12-17T12:36",
   "moneda": "MXN",
   "simbolo": "FVIA16.MX",
-  "valor": 20.1
+  "valor": 20.0
  },
  "rendimiento": null,
  "serie": "16",

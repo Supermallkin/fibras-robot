@@ -1,6 +1,50 @@
 {
  "avisos": [
   {
+   "categoria": "otro",
+   "con_ia": false,
+   "fecha": "2026-12-17T18:21",
+   "id": 252385,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797553305000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Avisos corporativos serie 23",
+   "url": "https://www.biva.mx/storage/information-send/ACORPORATIV/BINVEX/Aviso_de_Distribucion_VF_1797553278972.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "fecha": "2026-12-17T18:17",
+   "id": 252384,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797553061000,
+   "puntos": [
+    "Monto total de la distribución: $140,000,000.00 MXN, concepto reembolso de capital.",
+    "Monto por CBFI: $0.176418235679105.",
+    "Títulos considerados: 793,568,757 certificados bursátiles.",
+    "Fecha ex-derecho y de registro: 24/12/2026; fecha de pago: 28/12/2026."
+   ],
+   "resumen": "FIBRAeMX (FMX) anunció un reembolso de capital de la serie 23 por 140 millones de pesos, a pagar el 28 de diciembre de 2026. El monto por certificado bursátil es de aproximadamente 0.1764 pesos y la fecha ex-derecho es el 24 de diciembre de 2026.",
+   "titulo": "Reembolso serie 23 28/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_108363_1797553061884.pdf"
+  },
+  {
+   "categoria": "recompra",
+   "con_ia": false,
+   "fecha": "2026-12-17T15:02",
+   "id": 252369,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797541376000,
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108348_1797541377164.pdf"
+  },
+  {
    "categoria": "recompra",
    "con_ia": false,
    "fecha": "2026-12-16T14:37",
@@ -149,7 +193,7 @@
  },
  "nombre": "FIBRAeMX",
  "precio": {
-  "fecha": "2026-12-16T14:59",
+  "fecha": "2026-12-17T14:59",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
   "valor": 32.5

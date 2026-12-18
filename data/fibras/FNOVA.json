@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 25576803430,
+ "capitalizacion": 25636201488,
  "cbfis": 593980572,
  "clave": "FNOVA",
  "ficha": {
@@ -211,10 +211,10 @@
  },
  "nombre": "Fibra Nova",
  "precio": {
-  "fecha": "2026-12-16T14:42",
+  "fecha": "2026-12-17T14:51",
   "moneda": "MXN",
   "simbolo": "FNOVA17.MX",
-  "valor": 43.06
+  "valor": 43.16
  },
  "rendimiento": null,
  "serie": "17",

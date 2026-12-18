@@ -1,6 +1,24 @@
 {
  "avisos": [
   {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "fecha": "2026-12-17T18:03",
+   "id": 206006,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797552227474,
+   "puntos": [
+    "Monto total de las desinversiones: Ps. 228.2 millones",
+    "Inmueble 1: Ps. 157.2 millones; Inmueble 2: Ps. 71.0 millones",
+    "La venta del Inmueble 1 se aprobó como operación con partes relacionadas, con opinión previa del Comité de Prácticas y voto favorable de los miembros independientes del Comité Técnico",
+    "La transmisión del Inmueble 1 está sujeta a una condición suspensiva y la del Inmueble 2 a un plazo determinado"
+   ],
+   "resumen": "Fibra Inn vendió dos inmuebles en Calzada de Tlalpan, Ciudad de México, por un total de Ps. 228.2 millones. El Inmueble 1 albergaba un hotel cerrado en 2020 y el Inmueble 2 funcionaba como estacionamiento sin uso; los recursos se destinarán a proyectos con perfiles de rentabilidad más atractivos.",
+   "titulo": "Fibra Inn informa sobre desinversión de dos inmuebles en la Ciudad de México",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122399_FINN_2026_122399-261217-fe606f47_1797552227474.pdf"
+  },
+  {
    "categoria": "inusitados",
    "con_ia": true,
    "fecha": "2026-12-04T10:32",
@@ -198,7 +216,7 @@
  },
  "nombre": "Fibra Inn",
  "precio": {
-  "fecha": "2026-12-16T12:23",
+  "fecha": "2026-12-17T14:36",
   "moneda": "MXN",
   "simbolo": "FINN13.MX",
   "valor": 4.7

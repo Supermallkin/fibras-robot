@@ -1,6 +1,76 @@
 {
  "avisos": [
   {
+   "categoria": "otro",
+   "clave": "FMX",
+   "con_ia": false,
+   "fecha": "2026-12-17T18:21",
+   "id": 252385,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797553305000,
+   "nombre": "FIBRAeMX",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Avisos corporativos serie 23",
+   "url": "https://www.biva.mx/storage/information-send/ACORPORATIV/BINVEX/Aviso_de_Distribucion_VF_1797553278972.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "clave": "FMX",
+   "con_ia": true,
+   "fecha": "2026-12-17T18:17",
+   "id": 252384,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797553061000,
+   "nombre": "FIBRAeMX",
+   "puntos": [
+    "Monto total de la distribución: $140,000,000.00 MXN, concepto reembolso de capital.",
+    "Monto por CBFI: $0.176418235679105.",
+    "Títulos considerados: 793,568,757 certificados bursátiles.",
+    "Fecha ex-derecho y de registro: 24/12/2026; fecha de pago: 28/12/2026."
+   ],
+   "resumen": "FIBRAeMX (FMX) anunció un reembolso de capital de la serie 23 por 140 millones de pesos, a pagar el 28 de diciembre de 2026. El monto por certificado bursátil es de aproximadamente 0.1764 pesos y la fecha ex-derecho es el 24 de diciembre de 2026.",
+   "titulo": "Reembolso serie 23 28/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_108363_1797553061884.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "FINN",
+   "con_ia": true,
+   "fecha": "2026-12-17T18:03",
+   "id": 206006,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797552227474,
+   "nombre": "Fibra Inn",
+   "puntos": [
+    "Monto total de las desinversiones: Ps. 228.2 millones",
+    "Inmueble 1: Ps. 157.2 millones; Inmueble 2: Ps. 71.0 millones",
+    "La venta del Inmueble 1 se aprobó como operación con partes relacionadas, con opinión previa del Comité de Prácticas y voto favorable de los miembros independientes del Comité Técnico",
+    "La transmisión del Inmueble 1 está sujeta a una condición suspensiva y la del Inmueble 2 a un plazo determinado"
+   ],
+   "resumen": "Fibra Inn vendió dos inmuebles en Calzada de Tlalpan, Ciudad de México, por un total de Ps. 228.2 millones. El Inmueble 1 albergaba un hotel cerrado en 2020 y el Inmueble 2 funcionaba como estacionamiento sin uso; los recursos se destinarán a proyectos con perfiles de rentabilidad más atractivos.",
+   "titulo": "Fibra Inn informa sobre desinversión de dos inmuebles en la Ciudad de México",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122399_FINN_2026_122399-261217-fe606f47_1797552227474.pdf"
+  },
+  {
+   "categoria": "recompra",
+   "clave": "FMX",
+   "con_ia": false,
+   "fecha": "2026-12-17T15:02",
+   "id": 252369,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797541376000,
+   "nombre": "FIBRAeMX",
+   "puntos": [],
+   "resumen": "",
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108348_1797541377164.pdf"
+  },
+  {
    "categoria": "recompra",
    "clave": "FORION",
    "con_ia": false,
@@ -2269,86 +2339,6 @@
    "resumen": "Fibra Storage informó que el 21 de septiembre de 2026 inició operaciones su nueva sucursal \"Eje Central\", ubicada en la Alcaldía Cuauhtémoc, CDMX. Con esta apertura, el portafolio alcanza 39 propiedades en operación, con terreno y construcciones 100% propiedad del fideicomiso.",
    "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"EJE CENTRAL\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120947_STORAGE_2026_120947-260923-9b4425ae_1790206647913.pdf"
-  },
-  {
-   "categoria": "distribucion",
-   "clave": "FORION",
-   "con_ia": true,
-   "fecha": "2026-09-17T17:56",
-   "id": 248265,
-   "importante": true,
-   "ingles": false,
-   "ms": 1789689393000,
-   "nombre": "Fibra Orión",
-   "puntos": [
-    "Monto bruto total de la distribución: $50,000,000.00 M.N.",
-    "Monto bruto por CBFE FORION 20: $8.5886436487581 pesos.",
-    "Fecha Ex Derecho y Fecha Registro: 24 de septiembre de 2026; Fecha de Distribución: 25 de septiembre de 2026.",
-    "Número total de certificados en circulación: 5,821,641."
-   ],
-   "resumen": "Fibra Orión (FORION 20) anunció una distribución a tenedores por un monto total de $50,000,000.00 bajo el concepto de Resultado Fiscal. La distribución se pagará el 25 de septiembre de 2026 y equivale a $8.5886436487581 por CBFE.",
-   "titulo": "FIBRA ORIÓN ANUNCIA DISTRIBUCIÓN A LOS TENEDORES FORION 20, POR UN MONTO TOTAL DE $50,000,000.00 (CINCUENTA MILLONES DE PESOS 00/100 M.N.), BAJO EL CONCEPTO DE RESULTADO FISCAL.",
-   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_104209_1789689394218.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "STORAGE",
-   "con_ia": true,
-   "fecha": "2026-09-17T13:28",
-   "id": 205075,
-   "importante": false,
-   "ingles": false,
-   "ms": 1789673284287,
-   "nombre": "Fibra Storage",
-   "puntos": [
-    "Inicio de operaciones de la sucursal \"Benítez\" el 14 de septiembre de 2026 en Tijuana, B.C.",
-    "Terreno y construcciones son 100% propiedad del portafolio de FIBRA Storage",
-    "Representa la propiedad número 38 en operación",
-    "Aviso publicado el 17 de septiembre de 2026 a través de la Bolsa Institucional de Valores (BIVA), fideicomiso CIB/572 (BMV: STORAGE 18)"
-   ],
-   "resumen": "Fibra Storage informó que el 14 de septiembre de 2026 inició operaciones su nueva sucursal \"Benítez\", ubicada en Tijuana, B.C. El terreno y las construcciones son 100% propiedad del portafolio y esta sucursal se convierte en la propiedad número 38 en operación.",
-   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"BENÍTEZ\"",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120786_STORAGE_2026_120786-260917-81c9d340_1789673284287.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "FUNO",
-   "con_ia": true,
-   "fecha": "2026-09-17T08:35",
-   "id": 205072,
-   "importante": false,
-   "ingles": false,
-   "ms": 1789655740777,
-   "nombre": "Fibra Uno",
-   "puntos": [
-    "Monto de la reapertura: Ps. $1,500 millones, con tasa fija de MBONO + 170 pbs y vencimiento en julio de 2036.",
-    "La operación se llevó a cabo el 15 de septiembre de 2026 en el mercado nacional y los recursos se usarán para el pago de pasivos.",
-    "Calificación de AAA(mex) por parte de Fitch y HR AAA por HR Ratings.",
-    "La serie del bono quirografario reabierto es FUNO 26-2V y cuenta con etiqueta verde."
-   ],
-   "resumen": "Fibra Uno anunció la exitosa reapertura de su bono local con etiqueta verde FUNO 26-2V por Ps. $1,500 millones, colocada el 15 de septiembre de 2026. Los recursos se destinarán al pago de pasivos y la emisión cuenta con las calificaciones más altas de Fitch y HR Ratings.",
-   "titulo": "REAPERTURA BONO LOCAL",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120782_FUNO_2026_120782-260917-ab28d865_1789655740777.pdf"
-  },
-  {
-   "categoria": "otro",
-   "clave": "XFRA",
-   "con_ia": true,
-   "fecha": "2026-09-15T13:57",
-   "id": 248138,
-   "importante": false,
-   "ingles": false,
-   "ms": 1789502262000,
-   "nombre": "Xinfra Fibra E",
-   "puntos": [
-    "Monto nocional total de la cobertura: USD 5,000,000.00",
-    "Instrumento: venta forward de dólares en posición propia",
-    "Plazo máximo de las operaciones: 422 días",
-    "Fecha del aviso: 15 de septiembre de 2026; fideicomiso F/4640, claves XFRA 22 y XFRA 22-2"
-   ],
-   "resumen": "Xinfra informó que cerró operaciones de cobertura de tipo de cambio mediante la venta forward de dólares en posición propia por un monto nocional total de 5 millones de dólares, a un plazo máximo de 422 días. La operación se realizó a través del fideicomiso F/4640, bajo el cual se emitieron los CBFIs XFRA 22 y XFRA 22-2.",
-   "titulo": "XINFRA ANUNCIA EL CIERRE DE OPERACIONES DE COBERTURA",
-   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104077_1789502263259.pdf"
   }
  ]
 }

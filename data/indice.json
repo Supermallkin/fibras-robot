@@ -30,8 +30,8 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 23.61,
-   "rendimiento": 16.06,
+   "precio": 23.66,
+   "rendimiento": 16.02,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -45,8 +45,8 @@
    "nombre": "FHipo",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 14.3,
-   "rendimiento": 9.96,
+   "precio": 14.21,
+   "rendimiento": 10.02,
    "tipo": "Hipotecaria",
    "ultimo": {
     "categoria": "otro",
@@ -60,7 +60,7 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 32.5,
+   "precio": 32.46,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -75,7 +75,7 @@
    "nombre": "Fibra Danhos",
    "ocupacion": "90.2%",
    "periodo": "3T26",
-   "precio": 28.65,
+   "precio": 28.73,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -225,8 +225,8 @@
    "nombre": "Fibra Mty",
    "ocupacion": "93.9%",
    "periodo": "3T26",
-   "precio": 16.51,
-   "rendimiento": 5.15,
+   "precio": 16.47,
+   "rendimiento": 5.16,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "otro",
@@ -240,7 +240,7 @@
    "nombre": "Fibra Next",
    "ocupacion": "97.8%",
    "periodo": "3T26",
-   "precio": 97.25,
+   "precio": 96.15,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -315,7 +315,7 @@
    "nombre": "Fibra Prologis",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 86.62,
+   "precio": 86.61,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -401,8 +401,8 @@
    "nombre": "Fibra Uno",
    "ocupacion": "95.6%",
    "periodo": "3T26",
-   "precio": 35.16,
-   "rendimiento": 7.74,
+   "precio": 35.09,
+   "rendimiento": 7.75,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "trimestral",
@@ -486,7 +486,7 @@
    }
   }
  ],
- "revisado": "2026-12-17T23:24",
+ "revisado": "2026-12-18T07:55",
  "ultimo_id": 266789,
  "version": 1
 }

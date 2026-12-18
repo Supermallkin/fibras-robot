@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 5338908704,
+ "capitalizacion": 5305307180,
  "cbfis": 373350259,
  "clave": "FHIPO",
  "ficha": {
@@ -212,12 +212,12 @@
   "fecha": "2026-12-17T14:38",
   "moneda": "MXN",
   "simbolo": "FHIPO14.MX",
-  "valor": 14.3
+  "valor": 14.21
  },
  "rendimiento": {
   "anualizado": 1.424,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 9.96
+  "pct": 10.02
  },
  "serie": "14",
  "sitio": "http://www.fhipo.com/",

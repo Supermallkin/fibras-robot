@@ -141,7 +141,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 41724667095,
+ "capitalizacion": 41252717133,
  "cbfis": 429045420,
  "clave": "NEXT",
  "ficha": {
@@ -206,7 +206,7 @@
   "fecha": "2026-12-17T14:59",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 97.25
+  "valor": 96.15
  },
  "rendimiento": null,
  "serie": "25",

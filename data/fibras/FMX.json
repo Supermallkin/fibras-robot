@@ -131,7 +131,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26156425047,
+ "capitalizacion": 26172296664,
  "cbfis": 793580857,
  "clave": "FMX",
  "ficha": {
@@ -196,7 +196,7 @@
   "fecha": "2026-12-18T14:33",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 32.96
+  "valor": 32.98
  },
  "rendimiento": null,
  "serie": "23",

@@ -77,7 +77,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 6317644336,
+ "capitalizacion": 6451894278,
  "cbfis": 789705542,
  "clave": "FIHO",
  "ficha": {
@@ -145,12 +145,12 @@
   "fecha": "2026-12-18T14:58",
   "moneda": "MXN",
   "simbolo": "FIHO12.MX",
-  "valor": 8.0
+  "valor": 8.17
  },
  "rendimiento": {
   "anualizado": 0.622,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 7.78
+  "pct": 7.61
  },
  "serie": "12",
  "sitio": "http://www.fibrahotel.mx/esp/",

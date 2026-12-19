@@ -30,8 +30,8 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 23.7,
-   "rendimiento": 15.99,
+   "precio": 23.78,
+   "rendimiento": 15.94,
    "tipo": "Fibra E (energía)",
    "ultimo": {
     "categoria": "oferta",
@@ -60,7 +60,7 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "periodo": "3T26",
-   "precio": 32.96,
+   "precio": 32.98,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -75,7 +75,7 @@
    "nombre": "Fibra Danhos",
    "ocupacion": "90.2%",
    "periodo": "3T26",
-   "precio": 28.6,
+   "precio": 28.38,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -135,7 +135,7 @@
    "nombre": "Fibra GAP",
    "ocupacion": null,
    "periodo": "",
-   "precio": 20.2,
+   "precio": 20.24,
    "rendimiento": null,
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -150,7 +150,7 @@
    "nombre": "Fibra HD",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 2.25,
+   "precio": 2.28,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -165,8 +165,8 @@
    "nombre": "Fibra Hotel",
    "ocupacion": "55.8%",
    "periodo": "3T26",
-   "precio": 8.0,
-   "rendimiento": 7.78,
+   "precio": 8.17,
+   "rendimiento": 7.61,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -195,7 +195,7 @@
    "nombre": "Fibra Inn",
    "ocupacion": "59.4%",
    "periodo": "3T26",
-   "precio": 4.83,
+   "precio": 4.86,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -225,8 +225,8 @@
    "nombre": "Fibra Mty",
    "ocupacion": "93.9%",
    "periodo": "3T26",
-   "precio": 16.62,
-   "rendimiento": 5.11,
+   "precio": 16.58,
+   "rendimiento": 5.12,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "otro",
@@ -240,7 +240,7 @@
    "nombre": "Fibra Next",
    "ocupacion": "97.8%",
    "periodo": "3T26",
-   "precio": 97.43,
+   "precio": 96.02,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -300,7 +300,7 @@
    "nombre": "Fibra Plus",
    "ocupacion": "94.07%",
    "periodo": "3T26",
-   "precio": 5.6,
+   "precio": 5.96,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -315,7 +315,7 @@
    "nombre": "Fibra Prologis",
    "ocupacion": "96.5%",
    "periodo": "3T26",
-   "precio": 87.03,
+   "precio": 86.8,
    "rendimiento": null,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -330,8 +330,8 @@
    "nombre": "Fibra Shop",
    "ocupacion": "94%",
    "periodo": "3T26",
-   "precio": 12.93,
-   "rendimiento": 6.56,
+   "precio": 13.1,
+   "rendimiento": 6.47,
    "tipo": "Inmobiliaria",
    "ultimo": {
     "categoria": "deuda",
@@ -401,7 +401,7 @@
    "nombre": "Fibra Uno",
    "ocupacion": "95.6%",
    "periodo": "3T26",
-   "precio": 35.04,
+   "precio": 35.07,
    "rendimiento": 7.76,
    "tipo": "Inmobiliaria",
    "ultimo": {
@@ -486,7 +486,7 @@
    }
   }
  ],
- "revisado": "2026-12-18T23:16",
+ "revisado": "2026-12-19T07:42",
  "ultimo_id": 266789,
  "version": 1
 }

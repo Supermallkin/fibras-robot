@@ -164,7 +164,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3503720258,
+ "capitalizacion": 3525482496,
  "cbfis": 725407921,
  "clave": "FINN",
  "ficha": {
@@ -219,7 +219,7 @@
   "fecha": "2026-12-18T14:55",
   "moneda": "MXN",
   "simbolo": "FINN13.MX",
-  "valor": 4.83
+  "valor": 4.86
  },
  "rendimiento": null,
  "serie": "13",

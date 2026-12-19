@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 8760059600,
+ "capitalizacion": 8875234398,
  "cbfis": 677498809,
  "clave": "FSHOP",
  "ficha": {
@@ -218,12 +218,12 @@
   "fecha": "2026-12-18T14:58",
   "moneda": "MXN",
   "simbolo": "FSHOP13.MX",
-  "valor": 12.93
+  "valor": 13.1
  },
  "rendimiento": {
   "anualizado": 0.8476,
   "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 6.56
+  "pct": 6.47
  },
  "serie": "13",
  "sitio": "http://www.fibrashop.mx/",

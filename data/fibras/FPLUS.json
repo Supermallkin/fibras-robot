@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3562726574,
+ "capitalizacion": 3791758997,
  "cbfis": 636201174,
  "clave": "FPLUS",
  "ficha": {
@@ -222,7 +222,7 @@
   "fecha": "2026-12-18T14:57",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 5.6
+  "valor": 5.96
  },
  "rendimiento": null,
  "serie": "16",

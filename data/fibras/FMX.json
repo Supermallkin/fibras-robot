@@ -131,7 +131,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 25759634618,
+ "capitalizacion": 26156425047,
  "cbfis": 793580857,
  "clave": "FMX",
  "ficha": {
@@ -193,10 +193,10 @@
  },
  "nombre": "FIBRAeMX",
  "precio": {
-  "fecha": "2026-12-17T14:59",
+  "fecha": "2026-12-18T14:33",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 32.46
+  "valor": 32.96
  },
  "rendimiento": null,
  "serie": "23",

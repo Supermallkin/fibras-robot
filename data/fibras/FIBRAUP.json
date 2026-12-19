@@ -123,7 +123,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 1658917187,
+ "capitalizacion": 1708620569,
  "cbfis": 53444497,
  "clave": "FIBRAUP",
  "ficha": {
@@ -191,10 +191,10 @@
  },
  "nombre": "Fibra Upsite",
  "precio": {
-  "fecha": "2026-11-25T13:35",
+  "fecha": "2026-12-18T14:09",
   "moneda": "MXN",
   "simbolo": "FIBRAUP18.MX",
-  "valor": 31.04
+  "valor": 31.97
  },
  "rendimiento": null,
  "serie": "18",

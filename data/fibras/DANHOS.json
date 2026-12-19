@@ -146,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 46646229800,
+ "capitalizacion": 46435160886,
  "cbfis": 1623607024,
  "clave": "DANHOS",
  "ficha": {
@@ -212,10 +212,10 @@
  },
  "nombre": "Fibra Danhos",
  "precio": {
-  "fecha": "2026-12-17T14:59",
+  "fecha": "2026-12-18T14:59",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 28.73
+  "valor": 28.6
  },
  "rendimiento": null,
  "serie": "13",

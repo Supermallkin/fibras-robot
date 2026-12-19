@@ -3,6 +3,42 @@
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "fecha": "2026-12-18T17:04",
+   "id": 206015,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797635091805,
+   "puntos": [
+    "Retransmisión del reporte trimestral 3T26, publicado originalmente el 27 de octubre de 2026",
+    "Se corrigió el Índice de Cobertura del Servicio de la Deuda (ICSD) por una imprecisión en su cálculo",
+    "La corrección no modifica la situación financiera subyacente ni representa incumplimiento",
+    "Fideicomiso F/1110, fiduciario Banco Azteca; clave de cotización FPLUS (BMV: FPLUS16)"
+   ],
+   "resumen": "Fibra Plus retransmitió su reporte trimestral del 3T26, publicado originalmente el 27 de octubre de 2026, para corregir una imprecisión en el cálculo del Índice de Cobertura del Servicio de la Deuda (ICSD). La emisora aclara que la corrección no modifica la situación financiera subyacente ni representa incumplimiento, y que no hay cambios que impacten los valores más allá de ese ajuste.",
+   "titulo": "Retransmisión de Reporte Trimestral 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122429_FPLUS_2026_122429-261218-b8d6ef94_1797635091805.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "fecha": "2026-12-18T16:45",
+   "id": 206014,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797633943568,
+   "puntos": [
+    "Ingresos totales de Ps. 197.0 millones, -8.8% vs. 3T25, por menor tipo de cambio promedio (-7.3%) y reducción de 3.5% en ABR en operación.",
+    "ION de Ps. 149.9 millones (-8.6% anual) y margen ION de 76.1%, 0.2 pp. mayor al 3T25.",
+    "FFO negativo de Ps. 9.9 millones vs. Ps. 37.3 millones positivos en 3T25; utilidad neta negativa de Ps. 36.7 millones.",
+    "Tasa de ocupación de 94.07%, con incremento anual de 97 pb; renta promedio del portafolio en operación de Ps. 151.1 por m²."
+   ],
+   "resumen": "Fibra Plus reportó ingresos por Ps. 197.0 millones en el 3T26, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación tras la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones y se registró una pérdida neta de Ps. 36.7 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
+   "titulo": "Reporte trimestral 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "con_ia": true,
    "fecha": "2026-10-27T17:59",
    "id": 205488,
    "importante": true,
@@ -110,7 +146,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3410038293,
+ "capitalizacion": 3562726574,
  "cbfis": 636201174,
  "clave": "FPLUS",
  "ficha": {
@@ -118,6 +154,7 @@
   "datos": {
    "area_rentable": "620,361 m2",
    "deuda_total": "Ps. 6,094,087 miles",
+   "distribucion_por_cbfi": "Ps. 0.00",
    "ffo": "Ps. (9,850) miles",
    "ingresos": "Ps. 196,990 miles",
    "ltv": "30.58%",
@@ -131,16 +168,16 @@
    "valor_propiedades": "Ps. 18,521,848 miles"
   },
   "distribucion_frecuencia": null,
-  "distribucion_num": null,
-  "doc_id": 205486,
-  "fecha": "2026-10-27T17:53",
+  "distribucion_num": 0.0,
+  "doc_id": 206014,
+  "fecha": "2026-12-18T16:45",
   "otros": [
    {
     "nombre": "EBITDA",
     "valor": "Ps. 117,107 miles"
    },
    {
-    "nombre": "Utilidad neta consolidada",
+    "nombre": "Utilidad neta",
     "valor": "Ps. (36,692) miles"
    },
    {
@@ -170,22 +207,22 @@
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos totales de Ps. 197.0 millones en 3T26, una caída de 8.8% vs. 3T25.",
-   "ION de Ps. 149.9 millones, 8.6% menor que en 3T25; margen ION de 76.1%.",
-   "FFO negativo de Ps. 9.9 millones, comparado con Ps. 37.3 millones positivos en 3T25.",
-   "Pérdida neta de Ps. 36.7 millones vs. utilidad neta de Ps. 57.7 millones en 3T25.",
-   "Tasa de ocupación de 94.07%, con mejora anual de 97 pb y trimestral de 76 pb.",
-   "LTV de 30.58%, una mejora de 81 pb respecto al 31.39% del 3T25."
+   "Ingresos totales de Ps. 197.0 millones, -8.8% vs. 3T25, por menor tipo de cambio promedio (-7.3%) y reducción de 3.5% en ABR en operación.",
+   "ION de Ps. 149.9 millones (-8.6% anual) y margen ION de 76.1%, 0.2 pp. mayor al 3T25.",
+   "FFO negativo de Ps. 9.9 millones vs. Ps. 37.3 millones positivos en 3T25; utilidad neta negativa de Ps. 36.7 millones.",
+   "Tasa de ocupación de 94.07%, con incremento anual de 97 pb; renta promedio del portafolio en operación de Ps. 151.1 por m².",
+   "LTV de 30.58%, 81 pb menor al 3T25; deuda total de Ps. 6,094 millones (+1.2% anual).",
+   "Venta de un activo comercial (La Pilita) por Ps. 95 millones; 2 inmuebles adicionales por Ps. 153 millones en proceso de cierre y 10 propiedades por Ps. 1,075 millones en negociación."
   ],
-  "resumen": "En el 3T26, Fibra Plus reportó ingresos por Ps. 197.0 millones, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación asociada a la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones, frente a Ps. 37.3 millones positivos del 3T25. La utilidad neta fue una pérdida de Ps. 36.7 millones, comparada con una utilidad de Ps. 57.7 millones en el mismo trimestre del año anterior. La tasa de ocupación mejoró a 94.07%, con un incremento anual de 97 puntos base, y el LTV se redujo a 30.58%. No se realizaron distribuciones de efectivo durante el trimestre.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_121554-261027-46161e57_1793145220200.pdf"
+  "resumen": "Fibra Plus reportó ingresos por Ps. 197.0 millones en el 3T26, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación tras la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones y se registró una pérdida neta de Ps. 36.7 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
  },
  "nombre": "Fibra Plus",
  "precio": {
-  "fecha": "2026-12-17T14:58",
+  "fecha": "2026-12-18T14:57",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 5.36
+  "valor": 5.6
  },
  "rendimiento": null,
  "serie": "16",

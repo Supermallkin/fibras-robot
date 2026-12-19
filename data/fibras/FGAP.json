@@ -69,16 +69,16 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 7996036851,
+ "capitalizacion": 7898285789,
  "cbfis": 391004247,
  "clave": "FGAP",
  "ficha": {},
  "nombre": "Fibra GAP",
  "precio": {
-  "fecha": "2026-12-14T10:51",
+  "fecha": "2026-12-18T11:44",
   "moneda": "MXN",
   "simbolo": "FGAP26.MX",
-  "valor": 20.45
+  "valor": 20.2
  },
  "rendimiento": null,
  "serie": "26",

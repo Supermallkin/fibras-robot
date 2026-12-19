@@ -110,7 +110,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 24735587623,
+ "capitalizacion": 25110806572,
  "cbfis": 1443149803,
  "clave": "FEXI",
  "ficha": {
@@ -172,10 +172,10 @@
  },
  "nombre": "Fibra EXI",
  "precio": {
-  "fecha": "2026-12-17T09:52",
+  "fecha": "2026-12-18T13:58",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.14
+  "valor": 17.4
  },
  "rendimiento": null,
  "serie": "21",

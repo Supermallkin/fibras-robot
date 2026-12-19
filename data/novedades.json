@@ -1,6 +1,46 @@
 {
  "avisos": [
   {
+   "categoria": "trimestral",
+   "clave": "FPLUS",
+   "con_ia": true,
+   "fecha": "2026-12-18T17:04",
+   "id": 206015,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797635091805,
+   "nombre": "Fibra Plus",
+   "puntos": [
+    "Retransmisión del reporte trimestral 3T26, publicado originalmente el 27 de octubre de 2026",
+    "Se corrigió el Índice de Cobertura del Servicio de la Deuda (ICSD) por una imprecisión en su cálculo",
+    "La corrección no modifica la situación financiera subyacente ni representa incumplimiento",
+    "Fideicomiso F/1110, fiduciario Banco Azteca; clave de cotización FPLUS (BMV: FPLUS16)"
+   ],
+   "resumen": "Fibra Plus retransmitió su reporte trimestral del 3T26, publicado originalmente el 27 de octubre de 2026, para corregir una imprecisión en el cálculo del Índice de Cobertura del Servicio de la Deuda (ICSD). La emisora aclara que la corrección no modifica la situación financiera subyacente ni representa incumplimiento, y que no hay cambios que impacten los valores más allá de ese ajuste.",
+   "titulo": "Retransmisión de Reporte Trimestral 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122429_FPLUS_2026_122429-261218-b8d6ef94_1797635091805.pdf"
+  },
+  {
+   "categoria": "trimestral",
+   "clave": "FPLUS",
+   "con_ia": true,
+   "fecha": "2026-12-18T16:45",
+   "id": 206014,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797633943568,
+   "nombre": "Fibra Plus",
+   "puntos": [
+    "Ingresos totales de Ps. 197.0 millones, -8.8% vs. 3T25, por menor tipo de cambio promedio (-7.3%) y reducción de 3.5% en ABR en operación.",
+    "ION de Ps. 149.9 millones (-8.6% anual) y margen ION de 76.1%, 0.2 pp. mayor al 3T25.",
+    "FFO negativo de Ps. 9.9 millones vs. Ps. 37.3 millones positivos en 3T25; utilidad neta negativa de Ps. 36.7 millones.",
+    "Tasa de ocupación de 94.07%, con incremento anual de 97 pb; renta promedio del portafolio en operación de Ps. 151.1 por m²."
+   ],
+   "resumen": "Fibra Plus reportó ingresos por Ps. 197.0 millones en el 3T26, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación tras la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones y se registró una pérdida neta de Ps. 36.7 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
+   "titulo": "Reporte trimestral 3T26",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
+  },
+  {
    "categoria": "otro",
    "clave": "FMX",
    "con_ia": false,
@@ -2299,46 +2339,6 @@
    "resumen": "Patria Lexington Fibra (PALX) convocó a asamblea de tenedores de los certificados bursátiles Serie 22 para el 9 de octubre de 2026, con el fin de someter a aprobación la ampliación del periodo de transición previsto en el contrato de prestación de servicios con Administradora Agrofibra, S.C. Los tenedores deberán solicitar sus pases de asistencia al representante común antes de la asamblea.",
    "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 22 09/10/2026",
    "url": "https://www.biva.mx/storage/information-send/CASAMBLEA/BMULTI/Convocatoria_de_asamblea_104532_1790617838234.pdf"
-  },
-  {
-   "categoria": "asamblea",
-   "clave": "FNOVA",
-   "con_ia": true,
-   "fecha": "2026-09-24T14:17",
-   "id": 248464,
-   "importante": true,
-   "ingles": false,
-   "ms": 1790281020000,
-   "nombre": "Fibra Nova",
-   "puntos": [
-    "Asamblea celebrada el 23/09/2026 a las 11:00 con 94.44% de asistencia, publicada el 24/09/2026.",
-    "Se aprueba un programa multivalor de CBFIs Adicionales y Cebures para ofertas públicas y/o privadas, con inscripción preventiva en el RNV y actualización ante la CNBV.",
-    "Se autoriza al Fiduciario celebrar un cross currency swap de cobertura hasta por el monto de la primera emisión de Cebures al amparo del programa.",
-    "Se aprueba el Presupuesto Anual 2027 y se designan delegados especiales para dar cumplimiento a los acuerdos."
-   ],
-   "resumen": "La asamblea de tenedores de títulos Serie 17 de Fibra Nova, con 94.44% de asistencia, aprobó la estructuración de un programa multivalor para emitir CBFIs Adicionales y Cebures, así como su inscripción en el RNV. También se autorizó un contrato de cobertura (cross currency swap) para la primera emisión de Cebures y el Presupuesto Anual 2027.",
-   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 17 23/09/2026",
-   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_104413_1790281020494.pdf"
-  },
-  {
-   "categoria": "adquisicion",
-   "clave": "STORAGE",
-   "con_ia": true,
-   "fecha": "2026-09-23T17:37",
-   "id": 205136,
-   "importante": true,
-   "ingles": false,
-   "ms": 1790206647913,
-   "nombre": "Fibra Storage",
-   "puntos": [
-    "Apertura de la sucursal \"Eje Central\" el 21 de septiembre de 2026 en la Alcaldía Cuauhtémoc, CDMX.",
-    "Es la propiedad número 39 en operación del portafolio de Fibra Storage.",
-    "Terreno y construcciones son 100% propiedad del portafolio del fideicomiso CIB/572.",
-    "Aviso publicado el 23 de septiembre de 2026 a través de BIVA."
-   ],
-   "resumen": "Fibra Storage informó que el 21 de septiembre de 2026 inició operaciones su nueva sucursal \"Eje Central\", ubicada en la Alcaldía Cuauhtémoc, CDMX. Con esta apertura, el portafolio alcanza 39 propiedades en operación, con terreno y construcciones 100% propiedad del fideicomiso.",
-   "titulo": "FIBRA STORAGE ANUNCIA LA APERTURA DE UNA NUEVA SUCURSAL DENOMINADA \"EJE CENTRAL\"",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120947_STORAGE_2026_120947-260923-9b4425ae_1790206647913.pdf"
   }
  ]
 }

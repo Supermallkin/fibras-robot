@@ -79,7 +79,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 7898285789,
+ "capitalizacion": 7913925959,
  "cbfis": 391004247,
  "clave": "FGAP",
  "desc_nav": null,
@@ -93,12 +93,12 @@
   "fecha": "2026-12-18T11:44",
   "moneda": "MXN",
   "simbolo": "FGAP26.MX",
-  "valor": 20.2
+  "valor": 20.24
  },
  "precios": [
   [
    "2026-12-18",
-   20.2
+   20.24
   ]
  ],
  "rendimiento": null,

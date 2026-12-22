@@ -134,8 +134,8 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 25024217584,
- "cbfis": 1443149803,
+ "capitalizacion": 25038215332,
+ "cbfis": 1443124803,
  "clave": "FEXI",
  "desc_nav": null,
  "distribucion": {
@@ -283,13 +283,9 @@
   "fecha": "2026-12-21T14:57",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.34
+  "valor": 17.35
  },
  "precios": [
-  [
-   "2025-12-15",
-   18.3
-  ],
   [
    "2025-12-22",
    19.0
@@ -500,14 +496,14 @@
   ],
   [
    "2026-12-21",
-   17.34
+   17.35
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 2,
-  "pct": 4.22,
+  "pct": 4.21,
   "suma_12m": 0.7312
  },
  "serie": "21",
@@ -518,5 +514,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": -5.2
+ "var_1a": -8.7
 }

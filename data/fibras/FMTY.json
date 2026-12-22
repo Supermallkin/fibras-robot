@@ -170,10 +170,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 84861170844,
+ "capitalizacion": 85064552919,
  "cbfis": 5084551878,
  "clave": "FMTY",
- "desc_nav": 23.0,
+ "desc_nav": 23.3,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -444,13 +444,9 @@
   "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.69
+  "valor": 16.73
  },
  "precios": [
-  [
-   "2025-12-15",
-   14.86
-  ],
   [
    "2025-12-22",
    15.35
@@ -661,14 +657,14 @@
   ],
   [
    "2026-12-21",
-   16.69
+   16.73
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 11,
-  "pct": 6.09,
+  "pct": 6.08,
   "suma_12m": 1.0167
  },
  "serie": "14",
@@ -685,5 +681,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 12.3
+ "var_1a": 9.0
 }

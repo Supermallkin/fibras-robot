@@ -1,6 +1,29 @@
 {
  "avisos": [
   {
+   "categoria": "adquisicion",
+   "clave": "FIBRAPL",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-22T07:04",
+   "id": 206033,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797944640631,
+   "nombre": "Fibra Prologis",
+   "puntos": [
+    "Venta de 9 propiedades con 1.7 millones de pies cuadrados",
+    "Precio bruto de US$129 millones",
+    "Propiedades ubicadas en Saltillo, San Luis Potosí y Monterrey",
+    "Recursos destinados al pago de deuda"
+   ],
+   "resumen": "FIBRA Prologis completó la venta de nueve propiedades logísticas en Saltillo, San Luis Potosí y Monterrey por un precio bruto de US$129 millones. Los recursos se destinarán al pago de deuda para fortalecer el balance.",
+   "rutina": false,
+   "titular": "Concluye venta de 9 propiedades por US$129 millones",
+   "titulo": "FIBRA Prologis Completa Venta de Portafolio por US$129 Millones",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122503_FIBRAPL_2026_122503-261222-4b9105e6_1797944640631.pdf"
+  },
+  {
    "categoria": "distribucion",
    "clave": "FORION",
    "con_ia": true,
@@ -2343,29 +2366,6 @@
    "rutina": false,
    "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121499_NEXT_2026_121499-261027-92395850_1793107498522.pdf"
-  },
-  {
-   "categoria": "deuda",
-   "clave": "NEXT",
-   "con_ia": true,
-   "distribucion": null,
-   "fecha": "2026-10-26T07:27",
-   "id": 205423,
-   "importante": false,
-   "ingles": false,
-   "ms": 1793021246016,
-   "nombre": "Fibra Next",
-   "puntos": [
-    "Se intercambiaron US$1.1 mil millones de Notas Existentes, equivalentes a ~76% del monto de bonos elegibles; el precio se fijó el 15 de octubre de 2026.",
-    "Notas 2036: US$572.7 millones, sobretasa UST10+170 pb, cupón 6.793%.",
-    "Notas 2056: US$544.4 millones, sobretasa UST30+230 pb, cupón 7.731%.",
-    "Calificaciones Baa3 por Moody's y BBB- por Fitch; el plazo promedio de los bonos en dólares pasa de 12 a 15 años y el de la deuda total de 8 a 10 años (proforma 2T26)."
-   ],
-   "resumen": "Fibra NEXT concluyó el intercambio de US$1.1 mil millones de notas senior existentes por dos nuevas series de Notas Senior Vinculadas a la Sustentabilidad con vencimiento en 2036 y 2056. La operación no implicó recursos nuevos ni mayor endeudamiento; al contrario, la deuda total se reduce en aproximadamente US$20 millones y el plazo promedio de la deuda se extiende.",
-   "rutina": false,
-   "titular": "Concluye intercambio de US$1.1 mil millones en notas senior",
-   "titulo": "INTERCAMBIO DE BONOS",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121447_NEXT_2026_121447-261026-454d8a9f_1793021246016.pdf"
   }
  ]
 }

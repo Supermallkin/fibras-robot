@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-22",
  "lista": [
   {
    "bolsa": "BMV",
@@ -39,7 +39,7 @@
   },
   {
    "bolsa": "BMV",
-   "cbfis": 1443149803,
+   "cbfis": 1443124803,
    "clave": "FEXI",
    "estatus": "Activa",
    "id": 11439,
@@ -183,7 +183,7 @@
   },
   {
    "bolsa": "BIVA",
-   "cbfis": 793580857,
+   "cbfis": 793568857,
    "clave": "FMX",
    "estatus": "Activa",
    "id": 17291,
@@ -207,7 +207,7 @@
   },
   {
    "bolsa": "BIVA",
-   "cbfis": 5831682,
+   "cbfis": 5831732,
    "clave": "FORION",
    "estatus": "Activa",
    "id": 3066,

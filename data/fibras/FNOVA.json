@@ -3,6 +3,13 @@
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-10",
+    "fecha_pago": "2026-11-11",
+    "monto": "$0.632280700539760 MXN por CBFI",
+    "monto_num": 0.63228070053976,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-29T17:22",
    "id": 250256,
    "importante": true,
@@ -15,12 +22,21 @@
     "Fecha de pago: 11 de noviembre de 2026, en una sola exhibición."
    ],
    "resumen": "Fibra Nova (FNOVA 17) anunció una distribución en efectivo por reembolso de capital correspondiente al trimestre de julio a septiembre de 2026, por un monto total de $375,531,000.00 pesos. El pago se realizará el 11 de noviembre de 2026 y equivale a $0.632280700539760 por CBFI entre 593,930,828 CBFIs en circulación.",
+   "rutina": false,
+   "titular": "Pago de reembolso de capital 3T26 por $0.6323 por CBFI",
    "titulo": "FNOVA 17 anuncia el monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de JULIO a SEPTIEMBRE de 2026.",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106215_1793316147437.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-10",
+    "fecha_pago": "2026-11-11",
+    "monto": "$0.63228070053976 MXN por CBFI",
+    "monto_num": 0.63228070053976,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-29T16:54",
    "id": 250246,
    "importante": true,
@@ -33,12 +49,15 @@
     "Fecha ex-derecho y fecha de registro: 10/11/2026; fecha de pago: 11/11/2026."
    ],
    "resumen": "Fibra Nova (FNOVA) anunció una distribución en efectivo de la serie 17 correspondiente al tercer trimestre de 2026, con recursos provenientes de reembolso de capital. El pago será el 11 de noviembre de 2026 y el ex derecho y registro se aplicarán el 10 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Distribución serie 17 de $0.6323 por CBFI el 11 de noviembre",
    "titulo": "Distribución en efectivo serie 17 11/11/2026",
    "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_106205_1793314450888.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-30T18:47",
    "id": 248736,
    "importante": true,
@@ -51,12 +70,15 @@
     "Asistieron 560,916,815 CBFIs de 593,930,828 en circulación, equivalentes al 94.44% del total."
    ],
    "resumen": "La asamblea ordinaria de tenedores de CBFIs FNOVA 17 aprobó un nuevo programa multivalor para emitir CBFIs Adicionales y Cebures, así como un contrato de cobertura y el presupuesto anual 2027 del administrador. La asamblea se celebró el 23 de septiembre de 2026 con el 94.44% de los CBFIs en circulación representados.",
+   "rutina": false,
+   "titular": "Asamblea aprueba programa multivalor y presupuesto 2027",
    "titulo": "Acta de asamblea Tenedores de títulos Serie 17 23/09/2026",
    "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/MNXCB/FNOVA17_Acta_-AT-2026-09-23_Autoridades_1790815629794.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-24T14:17",
    "id": 248464,
    "importante": true,
@@ -69,12 +91,15 @@
     "Se aprueba el Presupuesto Anual 2027 y se designan delegados especiales para dar cumplimiento a los acuerdos."
    ],
    "resumen": "La asamblea de tenedores de títulos Serie 17 de Fibra Nova, con 94.44% de asistencia, aprobó la estructuración de un programa multivalor para emitir CBFIs Adicionales y Cebures, así como su inscripción en el RNV. También se autorizó un contrato de cobertura (cross currency swap) para la primera emisión de Cebures y el Presupuesto Anual 2027.",
+   "rutina": false,
+   "titular": "Tenedores aprueban programa multivalor y cobertura con 94.44%",
    "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 17 23/09/2026",
    "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_104413_1790281020494.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-07T18:24",
    "id": 247900,
    "importante": true,
@@ -87,12 +112,15 @@
     "Se someterá a aprobación el Presupuesto Anual para el ejercicio 2027 presentado por el Administrador."
    ],
    "resumen": "Fibra Nova convoca a asamblea de tenedores de títulos Serie 17 para el 23 de septiembre de 2026, con el fin de discutir y aprobar un programa multivalor de emisión de CBFIs adicionales y Cebures, un contrato de cobertura y el presupuesto anual 2027.",
+   "rutina": false,
+   "titular": "Convocan a asamblea de tenedores Serie 17 el 23 de septiembre",
    "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 17 23/09/2026",
    "url": "https://www.biva.mx/storage/information-send/CASAMBLEAFC/FACTIN/Convocatoria_de_asamblea_FIBRAs_y_CKDs_103836_1788827062552.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-29T13:31",
    "id": 246227,
    "importante": false,
@@ -105,12 +133,21 @@
     "Gobernanza: Comité ASG formalizado el 7 de marzo de 2024, integrado por 6 consejeros independientes, con al menos 4 sesiones al año; Grupo Bafar mantiene 77% de la participación y el público inversionista 23%."
    ],
    "resumen": "Fibra Nova publicó su Informe de Sostenibilidad y Clima 2025 bajo los lineamientos IFRS S1-S2, en el que identifica riesgos y oportunidades climáticas y fija su primera meta de reducción de emisiones. El documento detalla también la estructura de gobernanza ASG del fideicomiso, encabezada por el Comité Técnico y apoyada por los comités de Auditoría, Prácticas Societarias y ASG.",
+   "rutina": false,
+   "titular": "Informe de sostenibilidad 2025 fija meta de reducir 10% emisiones",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/information-send/SOSTENIBILIDADXBRLFIDE/FACTIN/ReporteSostenibilidad_2025_FNOVA_2870_1785353515096.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-07-29",
+    "fecha_pago": "2026-07-30",
+    "monto": "$0.6222281114591810 MXN por CBFI",
+    "monto_num": 0.622228111459181,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-21T16:48",
    "id": 245802,
    "importante": true,
@@ -123,12 +160,21 @@
     "Fecha ex-derecho y de registro: 29 de julio de 2026"
    ],
    "resumen": "Fibra Nova (FNOVA 17) anunció el pago de una distribución en efectivo por reembolso de capital del trimestre abril-junio 2026 por un monto total de $369,530,000.00 pesos, equivalente a $0.6222281114591810 por CBFI. El pago se hará en una sola exhibición el 30 de julio de 2026, con ex-derecho y registro el 29 de julio de 2026.",
+   "rutina": false,
+   "titular": "Pago de reembolso de capital 2T26 por $0.6222 por CBFI",
    "titulo": "FNOVA 17 anuncia monto a ser pagado respecto de la distribución en efectivo correspondiente a reembolso de capital del trimestre de ABRIL a JUNIO de 2026",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_101734_1784674122548.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-07-29",
+    "fecha_pago": "2026-07-30",
+    "monto": "$0.622228111459181 MXN por CBFI",
+    "monto_num": 0.622228111459181,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-21T16:27",
    "id": 245800,
    "importante": true,
@@ -141,35 +187,58 @@
     "CBFIs en circulación considerados: 593,881,879; recurso: reembolso de capital."
    ],
    "resumen": "Fibra Nova (FNOVA, serie 17) anunció una distribución en efectivo por reembolso de capital correspondiente al trimestre abril-junio de 2026, por un monto total de $369,530,000.00 MXN. El pago se realizará el 30 de julio de 2026 y equivale a $0.622228111459181 por CBFI.",
+   "rutina": false,
+   "titular": "Distribución serie 17 de $0.6222 por CBFI el 30 de julio",
    "titulo": "Distribución en efectivo serie 17 30/07/2026",
    "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_101732_1784672879988.pdf"
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 25642141293,
+ "capitalizacion": 26010409248,
  "cbfis": 593980572,
  "clave": "FNOVA",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-29",
+  "aviso_id": 250256,
+  "fecha_ex": "2026-11-10",
+  "fecha_pago": "2026-11-11",
+  "monto": "$0.632280700539760 MXN por CBFI",
+  "monto_num": 0.63228070053976,
+  "periodo": "3T26",
+  "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106215_1793316147437.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "area_rentable": "738,203 metros cuadrados",
-   "ffo": "$386.6 millones de pesos (FFO ajustado)",
-   "ingresos": "$441.2 millones de pesos",
+   "area_rentable": "738,203 m2",
+   "ffo": "Ps. 386.6 millones",
+   "ingresos": "Ps. 441.2 millones",
    "ocupacion": "100%",
-   "plazo_contratos": "7.1 años en promedio (vigencia remanente)",
-   "propiedades": "126 propiedades"
+   "plazo_contratos": "7.1 años",
+   "propiedades": "126"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 249906,
+  "en_corto": "Fibra Nova reporta 100% de ocupación, ingresos por $441.2 millones y EBITDA de $479.6 millones, con crecimiento de 21.9% en EBITDA.",
   "fecha": "2026-10-26T18:43",
+  "num": {
+   "area_m2": 738203.0,
+   "ffo_mm": 386.6,
+   "ingresos_mm": 441.2,
+   "moneda": "MXN",
+   "ocupacion_pct": 100.0,
+   "propiedades": 126.0
+  },
   "otros": [
    {
     "nombre": "EBITDA trimestral",
-    "valor": "$479.6 millones de pesos"
+    "valor": "Ps. 479.6 millones"
    },
    {
-    "nombre": "Crecimiento EBITDA trimestral vs. mismo periodo año anterior",
+    "nombre": "Crecimiento EBITDA trimestral vs 3T25",
     "valor": "21.9%"
    },
    {
@@ -181,43 +250,371 @@
     "valor": "27.0%"
    },
    {
-    "nombre": "Distribución en efectivo del periodo",
-    "valor": "$369.5 millones de pesos"
+    "nombre": "Distribución en efectivo total",
+    "valor": "Ps. 369.5 millones"
    },
    {
-    "nombre": "Portafolio agroindustrial",
+    "nombre": "Hectáreas portafolio agroindustrial",
     "valor": "2,118 hectáreas"
    },
    {
-    "nombre": "Concentración Grupo Bafar en renta total anualizada",
+    "nombre": "Concentración Grupo Bafar en renta anualizada",
     "valor": "38.3%"
    },
    {
-    "nombre": "Concentración Visteon y Lauréate Education México en renta t",
-    "valor": "7.9% y 7.1%, respectivamente"
+    "nombre": "Concentración Visteon en renta anualizada",
+    "valor": "7.9%"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Portafolio al 30 de septiembre de 2026: 126 propiedades con 738,203 m2 de ABR y ocupación del 100%.",
-   "En el trimestre se registró la baja de una propiedad de oficinas con 6,512 m2 de ABR.",
-   "Ingresos totales por $441.2 millones de pesos y FFO ajustado de $386.6 millones de pesos.",
-   "EBITDA trimestral de $479.6 millones de pesos, con crecimiento de 21.9% anual.",
-   "En dólares, ingresos acumulados +18.2% y EBITDA acumulado +27.0%.",
-   "Vigencia remanente promedio de los contratos de arrendamiento de 7.1 años."
+   "Ocupación del 100% en el portafolio al cierre del trimestre.",
+   "Ingresos totales de $441.2 millones de pesos.",
+   "FFO ajustado de $386.6 millones de pesos.",
+   "EBITDA trimestral de $479.6 millones de pesos, +21.9% anual.",
+   "Distribución en efectivo de $369.5 millones de pesos.",
+   "Baja de una propiedad de oficinas con ABR de 6,512 m2."
   ],
-  "resumen": "Fibra Nova cerró el 3T26 con un portafolio de 738,203 metros cuadrados de área bruta rentable distribuidos en 126 propiedades y una ocupación del 100%, tras la baja de una propiedad del segmento de oficinas de 6,512 metros cuadrados. Los ingresos totales alcanzaron $441.2 millones de pesos y el FFO ajustado $386.6 millones de pesos, mientras el EBITDA se ubicó en $479.6 millones de pesos con un crecimiento del 21.9% contra el mismo trimestre del año anterior. Los resultados en pesos se vieron limitados por la apreciación cambiaria frente al dólar; en términos denominados en dólares los ingresos acumulados crecieron 18.2% y el EBITDA acumulado 27.0%. La vigencia remanente promedio de los contratos fue de 7.1 años y se destacó una distribución en efectivo por $369.5 millones de pesos.",
-  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_FNOVA_1793061838651.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "Fibra Nova cerró el tercer trimestre de 2026 con un portafolio de 126 propiedades y 738,203 metros cuadrados de área bruta rentable, manteniendo una ocupación del 100%. Los ingresos totales ascendieron a $441.2 millones de pesos y el FFO ajustado a $386.6 millones. El EBITDA trimestral fue de $479.6 millones, un incremento de 21.9% anual. La distribución en efectivo fue de $369.5 millones. La apreciación cambiaria limitó los resultados en pesos, pero en dólares los ingresos acumulados crecieron 18.2% y el EBITDA acumulado 27.0%.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_FNOVA_1793061838651.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242063,
+   "num": {
+    "area_m2": 722168.0,
+    "ingresos_mm": 397.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 100.0,
+    "propiedades": 125.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_4DT_2025-12-31_FNOVA_1777517517958.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 241638,
+   "num": {
+    "area_m2": 722168.0,
+    "ffo_mm": 374.4,
+    "ingresos_mm": 397.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 100.0,
+    "propiedades": 125.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_1T_2026-03-31_FNOVA_1777074606206.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 246039,
+   "num": {
+    "area_m2": 744715.0,
+    "distribucion_por_cbfi": 0.6216,
+    "ffo_mm": 382.3,
+    "ingresos_mm": 429.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 99.0,
+    "propiedades": 127.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_2T_2026-06-30_FNOVA_1785178333860.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 249906,
+   "num": {
+    "area_m2": 738203.0,
+    "ffo_mm": 386.6,
+    "ingresos_mm": 441.2,
+    "moneda": "MXN",
+    "ocupacion_pct": 100.0,
+    "propiedades": 126.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_FNOVA_1793061838651.pdf"
+  }
+ ],
  "nombre": "Fibra Nova",
+ "pagos": [
+  {
+   "fecha": "2025-02-25",
+   "monto": 0.517047
+  },
+  {
+   "fecha": "2025-04-28",
+   "monto": 0.554076
+  },
+  {
+   "fecha": "2025-11-05",
+   "monto": 0.607154
+  },
+  {
+   "fecha": "2026-02-24",
+   "monto": 0.61336
+  },
+  {
+   "fecha": "2026-04-28",
+   "monto": 0.621634
+  },
+  {
+   "fecha": "2026-07-29",
+   "monto": 0.622228
+  },
+  {
+   "fecha": "2026-11-10",
+   "monto": 0.632281
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:49",
+  "fecha": "2026-12-21T13:08",
   "moneda": "MXN",
   "simbolo": "FNOVA17.MX",
-  "valor": 43.17
+  "valor": 43.79
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   28.15
+  ],
+  [
+   "2025-12-22",
+   28.15
+  ],
+  [
+   "2025-12-29",
+   28.15
+  ],
+  [
+   "2026-01-05",
+   28.15
+  ],
+  [
+   "2026-01-12",
+   28.15
+  ],
+  [
+   "2026-01-19",
+   28.15
+  ],
+  [
+   "2026-01-26",
+   28.15
+  ],
+  [
+   "2026-02-02",
+   28.15
+  ],
+  [
+   "2026-02-09",
+   28.15
+  ],
+  [
+   "2026-02-16",
+   28.15
+  ],
+  [
+   "2026-02-23",
+   28.15
+  ],
+  [
+   "2026-03-02",
+   28.15
+  ],
+  [
+   "2026-03-09",
+   28.15
+  ],
+  [
+   "2026-03-16",
+   28.15
+  ],
+  [
+   "2026-03-23",
+   28.15
+  ],
+  [
+   "2026-03-30",
+   28.15
+  ],
+  [
+   "2026-04-06",
+   28.15
+  ],
+  [
+   "2026-04-13",
+   28.15
+  ],
+  [
+   "2026-04-20",
+   28.15
+  ],
+  [
+   "2026-04-27",
+   28.15
+  ],
+  [
+   "2026-05-04",
+   28.15
+  ],
+  [
+   "2026-05-11",
+   28.15
+  ],
+  [
+   "2026-05-18",
+   28.15
+  ],
+  [
+   "2026-05-25",
+   28.15
+  ],
+  [
+   "2026-06-01",
+   28.15
+  ],
+  [
+   "2026-06-08",
+   28.15
+  ],
+  [
+   "2026-06-15",
+   28.15
+  ],
+  [
+   "2026-06-22",
+   28.15
+  ],
+  [
+   "2026-06-29",
+   28.15
+  ],
+  [
+   "2026-07-06",
+   28.15
+  ],
+  [
+   "2026-07-13",
+   28.15
+  ],
+  [
+   "2026-07-20",
+   28.15
+  ],
+  [
+   "2026-07-27",
+   28.15
+  ],
+  [
+   "2026-08-03",
+   28.15
+  ],
+  [
+   "2026-08-10",
+   28.15
+  ],
+  [
+   "2026-08-17",
+   28.15
+  ],
+  [
+   "2026-08-24",
+   28.15
+  ],
+  [
+   "2026-08-31",
+   28.15
+  ],
+  [
+   "2026-09-07",
+   28.15
+  ],
+  [
+   "2026-09-14",
+   28.15
+  ],
+  [
+   "2026-09-21",
+   28.15
+  ],
+  [
+   "2026-09-28",
+   28.15
+  ],
+  [
+   "2026-10-05",
+   28.15
+  ],
+  [
+   "2026-10-12",
+   28.15
+  ],
+  [
+   "2026-10-19",
+   28.15
+  ],
+  [
+   "2026-10-26",
+   28.15
+  ],
+  [
+   "2026-11-02",
+   28.15
+  ],
+  [
+   "2026-11-09",
+   28.15
+  ],
+  [
+   "2026-11-16",
+   28.15
+  ],
+  [
+   "2026-11-23",
+   28.15
+  ],
+  [
+   "2026-11-30",
+   28.15
+  ],
+  [
+   "2026-12-07",
+   28.15
+  ],
+  [
+   "2026-12-14",
+   28.15
+  ],
+  [
+   "2026-12-21",
+   43.79
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 5.69,
+  "suma_12m": 2.4895
+ },
  "serie": "17",
  "sitio": "http://fibra-nova.com/es/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ffo_mm": 1.1,
+  "ingresos_mm": 2.8,
+  "ocupacion_pct": 1.0
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 55.6
 }

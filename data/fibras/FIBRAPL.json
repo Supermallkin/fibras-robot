@@ -3,6 +3,7 @@
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-27T13:42",
    "id": 205813,
    "importante": false,
@@ -15,12 +16,21 @@
     "Al 30 de septiembre de 2026, el portafolio comprendía 515 propiedades de inversión con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados)."
    ],
    "resumen": "FIBRA Prologis anunció la reestructura de su línea de crédito revolvente sustentable y no garantizada, que duplica su capacidad de US$500 millones a US$1,000 millones y mejora sus condiciones de costo. El margen actual es de 100 puntos base, 25 puntos base menor que el de la línea anterior, y la línea vence inicialmente en febrero de 2030.",
+   "rutina": false,
+   "titular": "Duplica línea de crédito a US$1,000 millones y baja margen",
    "titulo": "FIBRA Prologis Reestructura su Línea de Crédito, Duplica su Capacidad a US$1,000 Millones y Reduce el Margen de Financiamiento",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122117_FIBRAPL_2026_122117-261127-e37e1c6f_1795808539823.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-11-04",
+    "monto": "USD 0.0420 por unidad",
+    "monto_num": 0.042,
+    "periodo": ""
+   },
    "fecha": "2026-10-27T13:27",
    "id": 205465,
    "importante": true,
@@ -33,12 +43,21 @@
     "El aviso es válido 92 días desde su publicación (27 de octubre de 2026) y señala que FIBRA Prologis no realizó negocios dentro de EE. UU. durante el ejercicio fiscal 2026 hasta la fecha designada PTP."
    ],
    "resumen": "FIBRA Prologis publicó un aviso calificado (Reglamento del Tesoro de EE. UU.) sobre la distribución de 0.0420 dólares por unidad declarada el 21 de octubre de 2026. El pago será el 4 de noviembre de 2026 a tenedores registrados al 3 de noviembre de 2026, y para efectos de retención a extranjeros no residentes de EE. UU. el monto se clasifica como \"Todos los demás importes\" sin retención.",
+   "rutina": false,
+   "titular": "Aviso calificado por distribución de US$0.0420 por unidad",
    "titulo": "Aviso Calificado",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121514_FIBRAPL_2026_121514-261027-f2e4020b_1793129222644.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-03",
+    "fecha_pago": "2026-11-04",
+    "monto": "MXN 0.7766 por CBFI",
+    "monto_num": 0.7766,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-21T19:39",
    "id": 205371,
    "importante": true,
@@ -51,12 +70,15 @@
     "Corresponde al resultado fiscal distribuido de septiembre de 2026 (concepto: resultado fiscal distribuido en efectivo, artículo 187 fracción VI de la Ley del ISR)."
    ],
    "resumen": "FIBRA Prologis declaró una distribución en efectivo del trimestre por Ps. 1,295.5 millones (US$70.1 millones), equivalente a Ps. 0.7766 por CBFI (US$0.0420 por CBFI). El pago se realizará el 4 de noviembre de 2026 a los tenedores con derecho, con fecha ex-derecho y de registro el 3 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Declara distribución trimestral de Ps. 0.7766 por CBFI",
    "titulo": "FIBRA Prologis Declara Distribución del Trimestre",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121364_FIBRAPL_2026_121364-261021-12e03fca_1792633180680.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-21T16:08",
    "id": 205360,
    "importante": true,
@@ -69,12 +91,15 @@
     "Portafolio de 515 propiedades con 87.3 millones de pies cuadrados al 30 de septiembre de 2026; guía de distribución para el año completo 2026 de US$0.1700 por CBFI."
    ],
    "resumen": "FIBRA Prologis reportó sus resultados del tercer trimestre de 2026, con ocupación al cierre de 96.5% y un crecimiento en renta neta efectiva en renovaciones de 36.2%. La utilidad neta por CBFI fue de US$0.1095 y el FFO por CBFI de US$0.0574, con un apalancamiento de 24.2% y liquidez de US$1.2 mil millones.",
+   "rutina": false,
+   "titular": "Ocupación de 96.5% y FFO de US$0.0574 por CBFI",
    "titulo": "FIBRA Prologis Anuncia sus Resultados Financieros del Tercer Trimestre de 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121338_FIBRAPL_2026_121338-261021-84cdd455_1792620509702.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-14T12:45",
    "id": 205053,
    "importante": false,
@@ -87,12 +112,15 @@
     "Al 30 de junio de 2026, el portafolio comprendía 515 propiedades de inversión con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados), incluyendo 352 edificios logísticos y de manufactura en 6 mercados principales."
    ],
    "resumen": "FIBRA Prologis informó que desconoce las causas de los movimientos recientes en sus CBFIs y asume que se deben a condiciones propias del mercado. Señaló también que, según sus políticas, no tiene conocimiento de que miembros de su Comité Técnico o directivos relevantes hayan participado en dichos movimientos.",
+   "rutina": false,
+   "titular": "Desconoce causas de movimientos recientes en sus CBFIs",
    "titulo": "FIBRA Prologis Informa Sobre Actividad en sus Certificados",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120746_FIBRAPL_2026_120746-260914-f4b49961_1789411505628.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-11T10:56",
    "id": 204855,
    "importante": false,
@@ -105,12 +133,21 @@
     "Al 30 de junio de 2026 el portafolio comprendía 515 propiedades de inversión con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados)."
    ],
    "resumen": "FIBRA Prologis informó que, con efectos a partir del 7 de agosto de 2026, Mariano José Riva Palacio Leal dejó sus cargos de Vicepresidente Jurídico Corporativo y Secretario no miembro del Comité Técnico, y ya no tiene vínculo alguno con el fideicomiso. En la misma fecha, Daniela Curiel Cervantes, Directora Jurídica de Prologis México, fue nombrada Secretaria no miembro del Comité Técnico.",
+   "rutina": false,
+   "titular": "Sale directivo jurídico y nombra nueva secretaria del Comité",
    "titulo": "FIBRA Prologis Anuncia Salida de Directivo Jurídico",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120330_FIBRAPL_2026_120330-260811-1aba5715_1786467380623.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-03",
+    "fecha_pago": "2026-08-04",
+    "monto": "MXN 0.7314 por CBFI",
+    "monto_num": 0.7314,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-23T18:16",
    "id": 204270,
    "importante": true,
@@ -123,12 +160,21 @@
     "La distribución corresponde al resultado fiscal distribuido en efectivo del trimestre (Jun-26), conforme al Artículo 187, fracción VI de la Ley del ISR; la tabla no registra reembolso de capital."
    ],
    "resumen": "FIBRA Prologis declaró una distribución en efectivo del trimestre por Ps. 1,220.1 millones (US$70.1 millones), equivalente a Ps. 0.7314 por CBFI (US$0.0420 por CBFI). El pago se realizará el 4 de agosto de 2026, con fecha ex-derecho y de registro el 3 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Declara distribución trimestral de Ps. 0.7314 por CBFI",
    "titulo": "FIBRA Prologis Declara Distribución del Trimestre",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119633_FIBRAPL_2026_119633-260723-0881e942_1784852168187.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-03",
+    "fecha_pago": "2026-08-04",
+    "monto": "USD 0.0420 por unidad",
+    "monto_num": 0.042,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-23T15:34",
    "id": 204255,
    "importante": true,
@@ -141,83 +187,426 @@
     "Apalancamiento de 24.7% y liquidez de US$1.1 billones al 30 de junio de 2026; adquisiciones por US$94.5 millones y ventas por US$16.8 millones en el trimestre."
    ],
    "resumen": "FIBRA Prologis anunció sus resultados del segundo trimestre de 2026, con ocupación de 95.8%, crecimiento de NOI en efectivo sobre mismas propiedades de 13.1% y FFO por CBFI de US$0.0613. También declaró una distribución de US$0.0420 por unidad, pagadera el 4 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Ocupación de 95.8% y FFO de US$0.0613 por CBFI",
    "titulo": "FIBRA Prologis Anuncia sus Resultados Financieros del Segundo Trimestre de 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119607_FIBRAPL_2026_119607-260723-c48df039_1784842493454.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 144800134108,
+ "capitalizacion": 144966954539,
  "cbfis": 1668204310,
  "clave": "FIBRAPL",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-27",
+  "aviso_id": 205465,
+  "fecha_ex": null,
+  "fecha_pago": "2026-11-04",
+  "monto": "USD 0.0420 por unidad",
+  "monto_num": 0.042,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121514_FIBRAPL_2026_121514-261027-f2e4020b_1793129222644.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "area_rentable": "87.3 millones de pies cuadrados (8.1 millones de metros cuadrados)",
+   "area_rentable": "87.3 millones de pies cuadrados",
    "ltv": "24.2%",
    "ocupacion": "96.5%",
    "plazo_contratos": "65 meses",
    "propiedades": "515 propiedades",
-   "renta_promedio": "USD$8.37 por pie cuadrado arrendado en mercados de consumo y USD$7.34 en mercado"
+   "renta_promedio": "USD$8.37 por pie cuadrado arrendado para mercados de consumo y USD$7.34 para mer"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205359,
+  "en_corto": "FIBRA Prologis cerró el 3T26 con ocupación de 96.5% y crecimiento de renta neta efectiva de 36.2% en renovaciones.",
   "fecha": "2026-10-21T16:03",
+  "num": {
+   "ltv_pct": 24.2,
+   "moneda": "MXN",
+   "ocupacion_pct": 96.5,
+   "propiedades": 515.0
+  },
   "otros": [
    {
-    "nombre": "Potencial de incremento en rentas de contratos vigentes",
-    "valor": "25%"
+    "nombre": "Volumen de arrendamiento",
+    "valor": "2.9 millones de pies cuadrados"
+   },
+   {
+    "nombre": "Renovaciones",
+    "valor": "64% de la actividad de arrendamiento"
+   },
+   {
+    "nombre": "Crecimiento en renta neta efectiva en renovaciones",
+    "valor": "36.2%"
    },
    {
     "nombre": "Deuda a tasa fija",
     "valor": "71%"
    },
    {
-    "nombre": "Liquidez (efectivo y crédito disponible)",
-    "valor": "US$1.2 mil millones"
+    "nombre": "Liquidez",
+    "valor": "US$1.2 mil millones en efectivo y crédito disponible"
    },
    {
-    "nombre": "Tasa de retención de clientes",
-    "valor": "66.0% en el trimestre"
+    "nombre": "Potencial de incremento en rentas de contratos vigentes",
+    "valor": "25%"
    },
    {
-    "nombre": "Participación de los 10 principales clientes en renta neta e",
-    "valor": "24.3%"
-   },
-   {
-    "nombre": "Ingresos denominados en dólares estadounidenses",
+    "nombre": "Ingresos denominados en dólares",
     "valor": "77.2% de la renta neta efectiva anualizada"
    },
    {
-    "nombre": "CBFIs en circulación",
-    "valor": "1,668,204,310 CBFIs"
-   },
-   {
-    "nombre": "Absorción neta del mercado",
-    "valor": "alrededor de 12 millones de pies cuadrados incluyendo build-to-suit en Ciudad de"
+    "nombre": "Tasa de retención de clientes",
+    "valor": "66.0% para el trimestre"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
    "Ocupación de 96.5%, más de 360 puntos base por encima del mercado.",
-   "Volumen de arrendamiento de 2.9 millones de pies cuadrados con plazo promedio de 65 meses; 64% correspondió a renovaciones.",
-   "Crecimiento de 36.2% en la renta neta efectiva en renovaciones.",
-   "Nivel de endeudamiento de 24.2%, con 71% de la deuda a tasa fija y liquidez de US$1.2 mil millones.",
-   "Portafolio de 515 propiedades y un patio intermodal con 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados).",
-   "Las rentas de mercado en sus mercados disminuyeron 1.7% en el trimestre y la desocupación del mercado subió 10 puntos base a 7.1%."
+   "Volumen de arrendamiento de 2.9 millones de pies cuadrados con plazo promedio de 65 meses.",
+   "Renovaciones representaron 64% de la actividad de arrendamiento.",
+   "Crecimiento en renta neta efectiva de 36.2% en renovaciones.",
+   "Nivel de endeudamiento de 24.2%, con 71% de la deuda a tasa fija.",
+   "Liquidez de US$1.2 mil millones en efectivo y crédito disponible."
   ],
-  "resumen": "FIBRA Prologis cerró el tercer trimestre de 2026 con una ocupación de 96.5%, más de 360 puntos base por encima del mercado, en un entorno donde las rentas de mercado de sus mercados disminuyeron 1.7% y la desocupación del mercado subió 10 puntos base a 7.1%. El volumen de arrendamiento fue de 2.9 millones de pies cuadrados con plazo promedio de 65 meses, con 64% de la actividad en renovaciones y un crecimiento de 36.2% en la renta neta efectiva de renovaciones. El balance se mantuvo disciplinado con un nivel de endeudamiento de 24.2%, 71% de la deuda a tasa fija y US$1.2 mil millones en liquidez. El portafolio alcanzó 515 propiedades y 87.3 millones de pies cuadrados (8.1 millones de metros cuadrados) al 30 de septiembre de 2026.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_3_121337-261021-ef28f8d1_1792620203217.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "FIBRA Prologis reportó un sólido tercer trimestre con una ocupación de 96.5%, más de 360 puntos base por encima del mercado. El volumen de arrendamiento fue de 2.9 millones de pies cuadrados con plazo promedio de 65 meses, y las renovaciones representaron 64% de la actividad. El crecimiento en renta neta efectiva en renovaciones fue de 36.2%. El balance general mantiene un nivel de endeudamiento de 24.2%, con 71% de la deuda a tasa fija y US$1.2 mil millones en liquidez.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_3_121337-261021-ef28f8d1_1792620203217.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202619,
+   "num": {
+    "area_m2": 8100000.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 97.0,
+    "propiedades": 518.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2025_4D_112275-260330-43880189_1774909516042.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203066,
+   "num": {
+    "area_m2": 8100000.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 97.0,
+    "propiedades": 516.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_1_113049-260429-9bd72831_1777498145580.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204256,
+   "num": {
+    "area_m2": 8100000.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 95.8,
+    "propiedades": 515.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_2_119608-260723-e2074090_1784842509498.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205359,
+   "num": {
+    "ltv_pct": 24.2,
+    "moneda": "MXN",
+    "ocupacion_pct": 96.5,
+    "propiedades": 515.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAPL_2026_3_121337-261021-ef28f8d1_1792620203217.pdf"
+  }
+ ],
  "nombre": "Fibra Prologis",
+ "pagos": [
+  {
+   "fecha": "2025-02-06",
+   "monto": 0.721215
+  },
+  {
+   "fecha": "2025-05-12",
+   "monto": 0.73425
+  },
+  {
+   "fecha": "2025-08-11",
+   "monto": 0.695794
+  },
+  {
+   "fecha": "2025-12-10",
+   "monto": 0.6914
+  },
+  {
+   "fecha": "2026-02-13",
+   "monto": 0.646199
+  },
+  {
+   "fecha": "2026-02-24",
+   "monto": 0.7566
+  },
+  {
+   "fecha": "2026-08-03",
+   "monto": 0.731395
+  },
+  {
+   "fecha": "2026-11-03",
+   "monto": 0.776609
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "FIBRAPL14.MX",
-  "valor": 86.8
+  "valor": 86.9
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   75.69
+  ],
+  [
+   "2025-12-22",
+   77.38
+  ],
+  [
+   "2025-12-29",
+   75.92
+  ],
+  [
+   "2026-01-05",
+   79.8
+  ],
+  [
+   "2026-01-12",
+   84.58
+  ],
+  [
+   "2026-01-19",
+   80.76
+  ],
+  [
+   "2026-01-26",
+   80.1
+  ],
+  [
+   "2026-02-02",
+   86.31
+  ],
+  [
+   "2026-02-09",
+   84.02
+  ],
+  [
+   "2026-02-16",
+   83.19
+  ],
+  [
+   "2026-02-23",
+   84.91
+  ],
+  [
+   "2026-03-02",
+   78.74
+  ],
+  [
+   "2026-03-09",
+   74.01
+  ],
+  [
+   "2026-03-16",
+   76.53
+  ],
+  [
+   "2026-03-23",
+   77.01
+  ],
+  [
+   "2026-03-30",
+   78.5
+  ],
+  [
+   "2026-04-06",
+   80.07
+  ],
+  [
+   "2026-04-13",
+   83.29
+  ],
+  [
+   "2026-04-20",
+   84.11
+  ],
+  [
+   "2026-04-27",
+   80.0
+  ],
+  [
+   "2026-05-04",
+   80.75
+  ],
+  [
+   "2026-05-11",
+   79.88
+  ],
+  [
+   "2026-05-18",
+   79.7
+  ],
+  [
+   "2026-05-25",
+   83.18
+  ],
+  [
+   "2026-06-01",
+   79.63
+  ],
+  [
+   "2026-06-08",
+   80.0
+  ],
+  [
+   "2026-06-15",
+   79.91
+  ],
+  [
+   "2026-06-22",
+   75.37
+  ],
+  [
+   "2026-06-29",
+   76.39
+  ],
+  [
+   "2026-07-06",
+   77.35
+  ],
+  [
+   "2026-07-13",
+   77.32
+  ],
+  [
+   "2026-07-20",
+   75.8
+  ],
+  [
+   "2026-07-27",
+   77.52
+  ],
+  [
+   "2026-08-03",
+   74.95
+  ],
+  [
+   "2026-08-10",
+   72.85
+  ],
+  [
+   "2026-08-17",
+   75.43
+  ],
+  [
+   "2026-08-24",
+   75.75
+  ],
+  [
+   "2026-08-31",
+   74.85
+  ],
+  [
+   "2026-09-07",
+   75.69
+  ],
+  [
+   "2026-09-14",
+   73.29
+  ],
+  [
+   "2026-09-21",
+   74.77
+  ],
+  [
+   "2026-09-28",
+   75.95
+  ],
+  [
+   "2026-10-05",
+   76.36
+  ],
+  [
+   "2026-10-12",
+   79.38
+  ],
+  [
+   "2026-10-19",
+   80.54
+  ],
+  [
+   "2026-10-26",
+   83.28
+  ],
+  [
+   "2026-11-02",
+   83.3
+  ],
+  [
+   "2026-11-09",
+   82.68
+  ],
+  [
+   "2026-11-16",
+   83.14
+  ],
+  [
+   "2026-11-23",
+   86.38
+  ],
+  [
+   "2026-11-30",
+   84.8
+  ],
+  [
+   "2026-12-07",
+   86.01
+  ],
+  [
+   "2026-12-14",
+   86.8
+  ],
+  [
+   "2026-12-21",
+   86.9
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 3.35,
+  "suma_12m": 2.9108
+ },
  "serie": "14",
  "sitio": "http://www.fibraprologis.com/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ocupacion_pct": 0.7
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 14.8
 }

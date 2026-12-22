@@ -1,0 +1,1849 @@
+{
+ "avisos": [
+  {
+   "c": "FCFE",
+   "f": "2026-12-21",
+   "i": 206026,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Pagará $0.5857 por certificado del 4T26 el 31 de diciembre"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-21",
+   "i": 252578,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Pagará $27.48 por CBFE FORION 20 el 30 de diciembre"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-21",
+   "i": 252577,
+   "k": "otro",
+   "m": 0,
+   "r": 1,
+   "t": "Avisos corporativos serie 20"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-21",
+   "i": 252568,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Pagará $27.48 por certificado FORION 20 el 30 de diciembre"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-21",
+   "i": 206031,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-12-21",
+   "i": 206025,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara volumen inusitado en FSHOP13 sin información pendiente"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-18",
+   "i": 206015,
+   "k": "trimestral",
+   "m": 0,
+   "r": 1,
+   "t": "Retransmite reporte 3T26 para corregir cálculo del ICSD"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-18",
+   "i": 206014,
+   "k": "trimestral",
+   "m": 0,
+   "r": 1,
+   "t": "Ingresos 3T26 caen 8.8% anual a Ps. 197.0 millones"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-12-17",
+   "i": 206006,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Inn vende dos inmuebles en CDMX por Ps. 228.2 millones"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-17",
+   "i": 252385,
+   "k": "otro",
+   "m": 0,
+   "r": 1,
+   "t": "Avisos corporativos serie 23"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-17",
+   "i": 252384,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Reembolso de capital serie 23 por 0.1764 pesos por certificado"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-17",
+   "i": 252369,
+   "k": "recompra",
+   "m": 0,
+   "r": 1,
+   "t": "Recompra"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-16",
+   "i": 252294,
+   "k": "recompra",
+   "m": 0,
+   "r": 1,
+   "t": "Recompra"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-16",
+   "i": 252329,
+   "k": "recompra",
+   "m": 0,
+   "r": 1,
+   "t": "Recompra"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-16",
+   "i": 252318,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "AGSA firma nuevo Título de Concesión del Viaducto La Venta–Punta Diamante"
+  },
+  {
+   "c": "FGAP",
+   "f": "2026-12-11",
+   "i": 252093,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Convocan asamblea de tenedores Serie 26 el 22 de diciembre"
+  },
+  {
+   "c": "FIBRAHD",
+   "f": "2026-12-11",
+   "i": 205937,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra HD cierra financiamiento con Santander y adquiere inmuebles industriales en Sonora"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-11",
+   "i": 252106,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Solicita prorrogar concesión carretera de 2035 a 2065"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-11",
+   "i": 252088,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "FORION 20 aclara movimientos inusitados del 10 de diciembre"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-12-11",
+   "i": 205936,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Publica folleto de reestructura societaria; falta información financiera"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-12-10",
+   "i": 252044,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra SOMA concreta crédito revolvente sostenible por MXN$4,000 millones y USD$150 millones"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-12-09",
+   "i": 205904,
+   "k": "deuda",
+   "m": 1,
+   "r": 0,
+   "t": "FibraShop liquida anticipadamente bono FSHOP 17-2 por 1,600 mdp"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-12-09",
+   "i": 205912,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Concluye aportación parcial del Portafolio Objetivo con dos propiedades"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-12-08",
+   "i": 205893,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Upsite amplía línea de crédito con Bancomext a USD 180 millones"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-12-08",
+   "i": 205900,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Extiende contrato de formador de mercado hasta diciembre de 2027"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-12-08",
+   "i": 205901,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Firma contrato para adquirir activo de infraestructura social"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-12-07",
+   "i": 205879,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortizará anticipadamente CEBURES FMTY 20D por 215 millones de dólares"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-12-04",
+   "i": 205877,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Asamblea de tenedores el 21 de diciembre propondrá desliste de CBFIs"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-12-04",
+   "i": 205868,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Inn amplía información sobre movimiento inusitado de FINN13"
+  },
+  {
+   "c": "FIEMEX",
+   "f": "2026-12-03",
+   "i": 205860,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Convocan asamblea de tenedores el 17 de diciembre de 2026"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-12-02",
+   "i": 205857,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Inn reporta volumen inusitado de 8 millones de CBFIs FINN13"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-12-01",
+   "i": 251462,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Intereses devengados de octubre 2026 suman 105.9 millones de pesos"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-01",
+   "i": 251453,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Cierra suscripción adicional de acciones de META con 10.50%"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-01",
+   "i": 251466,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Julio Alberto Valle Pereña se integra al equipo de administración"
+  },
+  {
+   "c": "FGAP",
+   "f": "2026-11-30",
+   "i": 266783,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Prospecto de colocación o Folleto informativo"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-11-27",
+   "i": 205822,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Ajuste al tercer anticipo: pago de $0.6539846 por CBFI el 24 de noviembre"
+  },
+  {
+   "c": "FGAP",
+   "f": "2026-11-27",
+   "i": 266789,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Colocan 391 millones de CBFEs Serie 26 a 20 pesos"
+  },
+  {
+   "c": "FGAP",
+   "f": "2026-11-27",
+   "i": 266782,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Oferta pública inicial de 391 millones de CBFEs a 20 pesos"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-11-27",
+   "i": 205813,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Duplica línea de crédito a US$1,000 millones y baja margen"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-27",
+   "i": 205829,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Concluye venta de siete inmuebles por 911.4 millones de pesos"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-11-27",
+   "i": 205812,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortización anticipada total de FSHOP 17-2 el 8 de diciembre"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-11-27",
+   "i": 205806,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "FibraShop obtiene financiamientos por 8,550 mdp para refinanciar pasivos"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-11-26",
+   "i": 251297,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Acta de asamblea Tenedores de títulos Serie 20 19/11/2026"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-11-23",
+   "i": 251115,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Renueva contrato de formador de mercado por 6 meses"
+  },
+  {
+   "c": "FCFE",
+   "f": "2026-11-20",
+   "i": 205801,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Ejercen en total opciones de sobreasignación por 223.5 millones de CBFEs"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-11-20",
+   "i": 251092,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Asamblea aprueba deuda, oferta no restringida y programa dual"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-11-20",
+   "i": 205794,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Storage adquiere terreno Viaducto en CDMX por 76 millones de pesos"
+  },
+  {
+   "c": "FCFE",
+   "f": "2026-11-19",
+   "i": 205787,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Aviso con fines informativos - Oferta subsecuente"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-11-19",
+   "i": 250981,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Comité aprueba Proyecto 2 y difiere folleto de reestructura"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-11-19",
+   "i": 250982,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Comité aprueba Proyecto 1 y difiere folleto de reestructura"
+  },
+  {
+   "c": "FCFE",
+   "f": "2026-11-18",
+   "i": 205780,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Coloca 675 millones de CBFEs por 776 millones de dólares"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-18",
+   "i": 250975,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Movimientos inusitados en CBFIs FHIPO 14 el 18 de noviembre"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-18",
+   "i": 205776,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Celebra dos créditos por 825 millones de dólares"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-11-17",
+   "i": 205759,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Inn obtiene financiamiento de $3,200 millones para amortizar FINN18"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-11-17",
+   "i": 250902,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Reembolso de capital serie 23 por 0.1764 pesos por certificado"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-13",
+   "i": 250884,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "FHIPO atribuye movimientos inusitados a condiciones del mercado"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-11-13",
+   "i": 205748,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Upsite anuncia reembolso de capital de USD 0.11 por CBFI"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-13",
+   "i": 205754,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Concluye adquisición de portafolio industrial por 22 millones de dólares"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-11-13",
+   "i": 205757,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral Serie B de $0.34 por CBFE"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-11-12",
+   "i": 205732,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Tercer anticipo de $802.9 millones; pago de $0.65398 por CBFI el 24 de noviembre"
+  },
+  {
+   "c": "FCFE",
+   "f": "2026-11-12",
+   "i": 205746,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Anuncia distribución anticipada de 490.6 millones de pesos el 19 de noviembre"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-11-12",
+   "i": 205731,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Plaza Atrios obtiene certificación EDGE; suma 4 inmuebles certificados"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-11-11",
+   "i": 205728,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Upsite confirma segundo pago de reembolso de USD 0.55 por CBFI"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-11",
+   "i": 205724,
+   "k": "calificacion",
+   "m": 0,
+   "r": 0,
+   "t": "Fitch sube calificación crediticia de BBB- a BBB"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-11-11",
+   "i": 250790,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra SOMA decreta reembolso de capital por $750 millones pagadero el 20 de noviembre"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-10",
+   "i": 250740,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución 3T26 de 133 millones de pesos el 19 de noviembre"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-10",
+   "i": 250733,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución en efectivo serie 14 por 35.5 millones de pesos"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-10",
+   "i": 250734,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Reembolso de capital serie 14 por 97.5 millones de pesos"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-10",
+   "i": 250714,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortización final serie 00125 por 100 millones de pesos"
+  },
+  {
+   "c": "FHIPO",
+   "f": "2026-11-10",
+   "i": 250713,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Pago de intereses serie 00125 por 574 mil pesos"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-11-10",
+   "i": 250724,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra SOMA pagará $0.7895340370234 por certificado el 20 de noviembre"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-11-10",
+   "i": 250739,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral de $0.35 por CBFE Serie A; pago 19 de noviembre"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-11-10",
+   "i": 250720,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución en efectivo de $0.35 por CBFI serie 22"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-11-09",
+   "i": 250645,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Convocan asamblea de tenedores Serie 20 para el 19 de noviembre"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-11-06",
+   "i": 205700,
+   "k": "oferta",
+   "m": 0,
+   "r": 0,
+   "t": "Pondrá en circulación 10,332 CBFIs para emolumentos de octubre"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-11-06",
+   "i": 205699,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Desconoce causas de fluctuación extraordinaria del precio de FIBRAMQ12"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-11-05",
+   "i": 205695,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Inn anuncia distribución de $0.08 por CBFI del 3T26"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-11-04",
+   "i": 205689,
+   "k": "trimestral",
+   "m": 0,
+   "r": 1,
+   "t": "Reenvío reporte 3T26 corrige EBITDA de LIPSA y tasa de crédito"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-11-04",
+   "i": 205684,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra MTY alcanza 98.12% y cierra internalización de Fibra Macquarie"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-04",
+   "i": 205683,
+   "k": "directivos",
+   "m": 1,
+   "r": 0,
+   "t": "Cierra acuerdo de internalización de administración de Fibra Macquarie"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-11-03",
+   "i": 205674,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra MTY eleva participación a 98.12% tras oferta pública"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-11-03",
+   "i": 205666,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Consuma segunda OPA y eleva participación a 98.12% en Fibra Macquarie"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-10-30",
+   "i": 205640,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Publica resultados no auditados del tercer trimestre 2026"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-10-30",
+   "i": 205661,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Material de asamblea disponible; difiere declaración de reestructura"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-10-30",
+   "i": 250385,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra SOMA reporta ingresos de MXN$1,189 millones y AFFO de MXN$290 millones en 3T26"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-10-29",
+   "i": 250256,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Pago de reembolso de capital 3T26 por $0.6323 por CBFI"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-10-29",
+   "i": 250246,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución serie 17 de $0.6323 por CBFI el 11 de noviembre"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-10-29",
+   "i": 205577,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Publica folleto de reestructuración por adquisición de 4 inmuebles"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-10-29",
+   "i": 250221,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Renuncia de miembro independiente del Comité Técnico"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-10-28",
+   "i": 205531,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-10-27",
+   "i": 205497,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Sin evento relevante que explique volumen y precio inusuales"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-10-27",
+   "i": 205496,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Sin evento relevante que explique volumen y precio inusuales"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-10-27",
+   "i": 205465,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Aviso calificado por distribución de US$0.0420 por unidad"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-10-27",
+   "i": 205490,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "REPORTE DE RESULTADOS 3T26"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-10-27",
+   "i": 205489,
+   "k": "trimestral",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Upsite publica información suplementaria del 3T26 sin datos financieros"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-10-27",
+   "i": 205483,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Inn reporta ingresos de Ps. 674.3 millones en 3T26"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-10-27",
+   "i": 205457,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Asamblea de Fibra Inn aprueba compra de Secrets Puerto Los Cabos"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-10-27",
+   "i": 205488,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Resultados 3T26: ingresos Ps. 197.0 millones, ocupación 94.07%"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-10-27",
+   "i": 205455,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "FIBRA NEXT SUPLEMENTO INFORMATIVO 3T26"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-10-26",
+   "i": 205422,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Intercambian US$1.1 mil millones de notas senior por dos series"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-10-26",
+   "i": 205423,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Concluye intercambio de US$1.1 mil millones en notas senior"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-10-23",
+   "i": 205408,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Danhos decreta distribución 3T26 de $0.45 por CBFI"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-10-23",
+   "i": 205405,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "REPORTE DE RESULTADOS 3T 2026"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-10-23",
+   "i": 205407,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Storage reporta ingresos de 228.2 millones en el 3T26"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-10-22",
+   "i": 205389,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ingresos 3T26 crecen 8.6% y distribución $0.45 por CBFI"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-10-22",
+   "i": 205388,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ingresos 3T26 crecen 8.6%; distribución $0.45 por CBFI"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-10-22",
+   "i": 205397,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución 3T26 de Ps. 0.6125 por certificado; AFFO Ps. 0.6211"
+  },
+  {
+   "c": "FIBRAMQ",
+   "f": "2026-10-22",
+   "i": 205395,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ingresos récord de US$75.5 millones; guía de distribución Ps. 2.45"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-10-21",
+   "i": 205371,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Declara distribución trimestral de Ps. 0.7766 por CBFI"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-10-21",
+   "i": 205360,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ocupación de 96.5% y FFO de US$0.0574 por CBFI"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-10-20",
+   "i": 205323,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "FibraShop reporta ingresos de 704.45 mdp en 3T26"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-10-16",
+   "i": 249433,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Acta de asamblea Tenedores de títulos Serie 22 09/10/2026"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-10-15",
+   "i": 205294,
+   "k": "calificacion",
+   "m": 0,
+   "r": 0,
+   "t": "Fitch eleva calificación de FibraShop a AA-(mex), perspectiva estable"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-10-14",
+   "i": 249357,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra SOMA entregará 9,552,583 CBFIs adicionales el 21 de octubre de 2026"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-10-12",
+   "i": 205280,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Pago de distribuciones por 444 millones de pesos a tenedores"
+  },
+  {
+   "c": "FVIA",
+   "f": "2026-10-12",
+   "i": 205275,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Segunda colocación de CBFEs Serie L por $1,100.7 millones"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-10-12",
+   "i": 249184,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Amplían transición del contrato de administración hasta abril 2027"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-10-06",
+   "i": 205229,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Inn cancela 10.35 millones de CBFIs del fondo de recompra"
+  },
+  {
+   "c": "FINN",
+   "f": "2026-10-05",
+   "i": 205209,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Hotel de Fibra Inn en Playa del Carmen operará como Courtyard"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-10-05",
+   "i": 205210,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Concluye adquisición de Park Life Querétaro con 198 unidades"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-10-02",
+   "i": 205207,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Arrendatario en Nogales no renovará; impacto de 5.47%"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-10-02",
+   "i": 205203,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Adquiere Saturno por $11,550 millones en Estado de México"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-10-02",
+   "i": 248813,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Cambios en el equipo de administración de Xinfra"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-10-01",
+   "i": 205201,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral Serie B de $0.52 por CBFE"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-09-30",
+   "i": 248736,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Asamblea aprueba programa multivalor y presupuesto 2027"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-09-28",
+   "i": 248584,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Convocan asamblea de tenedores Serie 22 para el 9 de octubre"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-09-24",
+   "i": 248464,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Tenedores aprueban programa multivalor y cobertura con 94.44%"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-09-23",
+   "i": 205136,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Storage abre sucursal Eje Central en Cuauhtémoc, CDMX"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-09-17",
+   "i": 248265,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución de $8.5886436487581 por CBFE el 25 de septiembre"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-09-17",
+   "i": 205072,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Reabre bono local verde por Ps. 1,500 millones"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-09-17",
+   "i": 205075,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Storage abre sucursal Benítez en Tijuana, B.C."
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-09-15",
+   "i": 248138,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Cierre de cobertura cambiaria por USD 5 millones"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-09-14",
+   "i": 205053,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Desconoce causas de movimientos recientes en sus CBFIs"
+  },
+  {
+   "c": "FIHO",
+   "f": "2026-09-14",
+   "i": 248065,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Pago de intereses cupón 14 serie 19 el 17 de septiembre"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-09-09",
+   "i": 205036,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Canje de macrotítulo FUNO 26-2V el 18 de septiembre"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-09-08",
+   "i": 205027,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Storage adquiere terreno Carranza en Monterrey por 67 millones"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-09-07",
+   "i": 247900,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Convocan a asamblea de tenedores Serie 17 el 23 de septiembre"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-09-07",
+   "i": 247902,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Canje de títulos Serie 22 a PALX 22 el 17 de septiembre"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-09-04",
+   "i": 247841,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra SOMA cancela 49,482,836 CBFIs y canjea macrotítulo el 14 de septiembre"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-09-04",
+   "i": 247839,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra SOMA cancela 49,482,836 CBFIs y actualiza inscripción en el RNV"
+  },
+  {
+   "c": "SOMA",
+   "f": "2026-09-04",
+   "i": 247836,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra SOMA canjea macrotítulo serie 21 el 14 de septiembre de 2026"
+  },
+  {
+   "c": "FIHO",
+   "f": "2026-08-31",
+   "i": 263965,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Prospecto de colocación o Folleto informativo"
+  },
+  {
+   "c": "FIHO",
+   "f": "2026-08-31",
+   "i": 263961,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Prospecto de colocación o Folleto informativo"
+  },
+  {
+   "c": "FIHO",
+   "f": "2026-08-31",
+   "i": 263963,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Prospecto de colocación o Folleto informativo"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-08-31",
+   "i": 204960,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral Serie B de $0.52 por CBFE"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-08-28",
+   "i": 204952,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Adquiere inmueble de 51.5 hectáreas en Silao, Guanajuato"
+  },
+  {
+   "c": "FIDEAL",
+   "f": "2026-08-28",
+   "i": 204954,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "CBEFs FIDEAL 20 caen 20.45% en precio operado el 27 de agosto"
+  },
+  {
+   "c": "FIHO",
+   "f": "2026-08-27",
+   "i": 247528,
+   "k": "calificacion",
+   "m": 0,
+   "r": 0,
+   "t": "HR Ratings ratifica HR AA+ y cambia perspectiva a negativa"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-08-27",
+   "i": 204946,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortiza anticipadamente bonos FUNO-16U, 23-2L y 23-3L"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-08-25",
+   "i": 204933,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Ajuste al segundo anticipo: pago de $0.6513920 por CBFI"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-08-25",
+   "i": 204923,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Sin información pendiente de divulgar que explique alza del certificado"
+  },
+  {
+   "c": "FIBRAHD",
+   "f": "2026-08-24",
+   "i": 204920,
+   "k": "trimestral",
+   "m": 0,
+   "r": 1,
+   "t": "Fibra HD retransmite reporte 2T26 con ajustes en deuda y EBITDA"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-08-19",
+   "i": 204903,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Nombra director de Mercado de Capitales y Relación con Inversionistas"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-08-17",
+   "i": 204884,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Segundo anticipo de $799.75 millones; pago de $0.65139 por CBFI el 26 de agosto"
+  },
+  {
+   "c": "EDUCA",
+   "f": "2026-08-14",
+   "i": 204879,
+   "k": "oferta",
+   "m": 0,
+   "r": 0,
+   "t": "Pondrá en circulación 9,714 CBFIs para emolumentos de julio"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-08-13",
+   "i": 204873,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Renueva contrato de formador de mercado con BTG Pactual"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-08-13",
+   "i": 204871,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortizará anticipadamente 17.3 millones de certificados FUNO 23-2L"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-08-13",
+   "i": 204870,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortizará anticipadamente 15 millones de certificados FUNO 23-3L"
+  },
+  {
+   "c": "FUNO",
+   "f": "2026-08-13",
+   "i": 204869,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Amortizará anticipadamente 4.58 millones de certificados FUNO 16U"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-08-13",
+   "i": 204874,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Incorpora a Jhovany Alfan Galvan como Director Jurídico"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-08-12",
+   "i": 246917,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral de $0.35 por CBFE Serie A; pago 20 de agosto"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-08-12",
+   "i": 246902,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Reembolso de capital de $0.35 por certificado serie 22"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-08-11",
+   "i": 204855,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Sale directivo jurídico y nombra nueva secretaria del Comité"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-08-07",
+   "i": 204841,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Concluye revisión y auditoría fiscal del fideicomiso 3369"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-08-04",
+   "i": 204807,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Storage abre sucursal Cuemanco en Xochimilco, CDMX"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-07-31",
+   "i": 204782,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Informe de sostenibilidad 2025 sin texto legible en el documento"
+  },
+  {
+   "c": "FIEMEX",
+   "f": "2026-07-31",
+   "i": 204780,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Publican Informe de Sostenibilidad 2025 sin cifras financieras"
+  },
+  {
+   "c": "FSOCIAL",
+   "f": "2026-07-31",
+   "i": 204784,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Publica informe de sostenibilidad 2025 sin datos financieros verificables"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-07-31",
+   "i": 204743,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Storage reporta ingresos de 221.5 millones en el 2T26"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-07-31",
+   "i": 204739,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra Storage publica Informe de Sostenibilidad 2025"
+  },
+  {
+   "c": "FVIA",
+   "f": "2026-07-30",
+   "i": 204666,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Primera colocación de CBFEs Serie L por $905.4 millones"
+  },
+  {
+   "c": "XFRA",
+   "f": "2026-07-30",
+   "i": 246313,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Publica Informe de Sostenibilidad 2025 bajo IFRS S1-S2"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-07-29",
+   "i": 246227,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Informe de sostenibilidad 2025 fija meta de reducir 10% emisiones"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-07-28",
+   "i": 204573,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Resultados 2T26: ingresos Ps. 201.7 millones, utilidad Ps. 95.9 millones"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-07-28",
+   "i": 204563,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Presenta Informe de Sostenibilidad 2025 sin métricas ni objetivos"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-07-27",
+   "i": 204520,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Upsite reporta ingresos del 2T26 por Ps. 73.5 millones, baja de 5.0%"
+  },
+  {
+   "c": "FIBRAUP",
+   "f": "2026-07-27",
+   "i": 204519,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Fibra Upsite presenta información suplementaria 2T26 con FFO de Ps. 0.257 por CBFI"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-07-27",
+   "i": 204511,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Resultados 2T26 y distribución de $1.5455 por CBFI"
+  },
+  {
+   "c": "FVIA",
+   "f": "2026-07-24",
+   "i": 204298,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Publica informe de sostenibilidad 2025 con dos riesgos climáticos"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-07-24",
+   "i": 245982,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Difieren cobro de renta mensual de USD 19,100 en activo GEAR"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-07-24",
+   "i": 204306,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Reporta resultados 2T26 con utilidad neta de MXN$8,688 miles"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-07-23",
+   "i": 204270,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Declara distribución trimestral de Ps. 0.7314 por CBFI"
+  },
+  {
+   "c": "FIBRAPL",
+   "f": "2026-07-23",
+   "i": 204255,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ocupación de 95.8% y FFO de US$0.0613 por CBFI"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-07-22",
+   "i": 204203,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "FibraShop reporta ingresos de 684.37 mdp en 2T26"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-07-21",
+   "i": 204191,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Danhos decreta distribución 2T26 de $0.45 por CBFI"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-07-21",
+   "i": 204185,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ingresos 2T26 crecen 9.4%; distribución $0.45 por CBFI"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-07-21",
+   "i": 204182,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Ingresos 2T26 crecen 9.4%; distribución $0.45 por CBFI"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-07-21",
+   "i": 204174,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Danhos publica Informe de Sostenibilidad y Clima 2025"
+  },
+  {
+   "c": "FIBRAHD",
+   "f": "2026-07-21",
+   "i": 204198,
+   "k": "directivos",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra HD nombra a Mario del Bosque Martínez como Director General"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-07-21",
+   "i": 245802,
+   "k": "trimestral",
+   "m": 1,
+   "r": 0,
+   "t": "Pago de reembolso de capital 2T26 por $0.6222 por CBFI"
+  },
+  {
+   "c": "FNOVA",
+   "f": "2026-07-21",
+   "i": 245800,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución serie 17 de $0.6222 por CBFI el 30 de julio"
+  },
+  {
+   "c": "PLIFE",
+   "f": "2026-07-21",
+   "i": 204197,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Realiza primera distribución en efectivo de $2.20 por CBFI"
+  },
+  {
+   "c": "FVIA",
+   "f": "2026-07-10",
+   "i": 204091,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Actualiza inscripción en RNV de CBFEs Serie L"
+  },
+  {
+   "c": "FSOCIAL",
+   "f": "2026-06-30",
+   "i": 204052,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Paga 5.2561 pesos por certificado, 100% reembolso de capital"
+  },
+  {
+   "c": "NEXT",
+   "f": "2026-06-30",
+   "i": 204038,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Aprueba adquisición del Portafolio Saturno"
+  },
+  {
+   "c": "FEXI",
+   "f": "2026-06-26",
+   "i": 204006,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Prepago de deuda por 4,547 millones de pesos con Goldman Sachs"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-06-26",
+   "i": 204008,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados y operaciones del fondo de recompra"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-06-24",
+   "i": 203995,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Fe de erratas sobre movimientos inusitados en la negociación"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-06-19",
+   "i": 203979,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
+  },
+  {
+   "c": "FSOCIAL",
+   "f": "2026-06-19",
+   "i": 203984,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Contrata crédito simple con BBVA por hasta 1,100 millones de pesos"
+  },
+  {
+   "c": "PALX",
+   "f": "2026-06-19",
+   "i": 244507,
+   "k": "otro",
+   "m": 0,
+   "r": 0,
+   "t": "Amplían tres meses vigencia del contrato de administración en transición"
+  },
+  {
+   "c": "FSHOP",
+   "f": "2026-06-18",
+   "i": 203973,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Venta de 6.77 millones de CBFIs FSHOP13 por Salvador Cayón"
+  },
+  {
+   "c": "INFRAEX",
+   "f": "2026-06-17",
+   "i": 203964,
+   "k": "distribucion",
+   "m": 1,
+   "r": 0,
+   "t": "Distribución trimestral Serie B de $0.52 por CBFE"
+  },
+  {
+   "c": "DANHOS",
+   "f": "2026-06-11",
+   "i": 203923,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Danhos liquida anticipadamente emisión DANHOS 16 por $3,000 millones"
+  },
+  {
+   "c": "FVIA",
+   "f": "2026-06-10",
+   "i": 203919,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Obtiene modificación al título de concesión Nueva Italia-Lázaro Cárdenas"
+  }
+ ]
+}

@@ -1,8 +1,30 @@
 {
  "avisos": [
   {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-21T12:54",
+   "id": 206025,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797879246098,
+   "puntos": [
+    "Volumen de negociación inusitado en los CBFIs FSHOP13 el 21 de diciembre de 2026",
+    "La emisora afirma que no existe información relevante pendiente de informar al público inversionista",
+    "No tiene conocimiento de participación de miembros del comité técnico o directivos relevantes en los movimientos",
+    "El fondo de recompra, anunciado el 23 de febrero de 2017, no operó durante el día"
+   ],
+   "resumen": "FibraShop informó que el volumen inusitado de negociación de los CBFIs FSHOP13 registrado el 21 de diciembre de 2026 se debe a causas desconocidas ajenas a la empresa. La emisora señaló que no tiene información relevante pendiente de divulgar y que su fondo de recompra no operó ese día.",
+   "rutina": false,
+   "titular": "Aclara volumen inusitado en FSHOP13 sin información pendiente",
+   "titulo": "FIBRASHOP ANUNCIA MOVIMIENTOS INUSITADOS EN LOS CBFIs IDENTIFICADOS CON CLAVE DE PIZARRA FSHOP13",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122460_FSHOP_2026_122460-261221-68b180c9_1797879246098.pdf"
+  },
+  {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-09T10:18",
    "id": 205904,
    "importante": true,
@@ -15,12 +37,21 @@
     "La operación reduce el costo promedio ponderado de la deuda refinanciada en aproximadamente 35 puntos base, disminuye vencimientos de principal en 2027 y 2028 y libera capacidad en la línea revolvente Tramo A."
    ],
    "resumen": "FibraShop liquidó anticipadamente la totalidad del bono FSHOP 17-2, cuyo vencimiento estaba previsto para julio de 2027 y cuyo saldo de principal era de 1,600 millones de pesos. La amortización se financió con parte de los recursos de dos créditos bancarios suscritos el 26 de noviembre por hasta 8,550 millones de pesos, en lo que describió como la mayor operación de refinanciamiento de su historia.",
+   "rutina": false,
+   "titular": "FibraShop liquida anticipadamente bono FSHOP 17-2 por 1,600 mdp",
    "titulo": "FIBRASHOP ANUNCIA LA LIQUIDACIÓN DEL BONO FSHOP 17-2",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122254_FSHOP_2026_122254-261209-74b740ec_1796833126684.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-12-08",
+    "monto": "",
+    "monto_num": null,
+    "periodo": ""
+   },
    "fecha": "2026-11-27T13:42",
    "id": 205812,
    "importante": false,
@@ -33,12 +64,15 @@
     "Monex Casa de Bolsa, S.A. de C.V., Monex Grupo Financiero participa como representante común de los tenedores y el pago se realizará vía Indeval"
    ],
    "resumen": "Monex Casa de Bolsa, como representante común, informó que el 8 de diciembre de 2026 se realizará la amortización anticipada voluntaria total de los certificados bursátiles fiduciarios FSHOP 17-2. El Emisor notificó su intención el 23 de noviembre de 2026 y el pago se hará a través de Indeval mediante transferencia electrónica de fondos.",
+   "rutina": false,
+   "titular": "Amortización anticipada total de FSHOP 17-2 el 8 de diciembre",
    "titulo": "FSHOP 17-2: Aviso de amortización anticipada total.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122122_FSHOP_2026_122122-261127-e685c0d5_1795808531440.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-27T13:41",
    "id": 205806,
    "importante": false,
@@ -51,12 +85,15 @@
     "La operación elimina la necesidad de refinanciar vencimientos de 2027 y 2028; FibraShop indica que cuenta con 3 calificadoras en el rango AA."
    ],
    "resumen": "FibraShop firmó dos financiamientos bancarios por hasta $8,550 millones de pesos para refinanciar pasivos existentes, en la mayor operación de refinanciamiento de su historia. La operación reduce el costo financiero y los vencimientos de deuda previstos para 2027 y 2028.",
+   "rutina": false,
+   "titular": "FibraShop obtiene financiamientos por 8,550 mdp para refinanciar pasivos",
    "titulo": "FIBRASHOP ANUNCIA FINANCIAMIENTOS POR $8,550 MILLONES DE PESOS PARA REFINANCIAR PASIVOS EXISTENTES",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122143_FSHOP_2026_122143-261127-47738983_1795808485763.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-12T15:23",
    "id": 205731,
    "importante": false,
@@ -69,12 +106,21 @@
     "El anuncio se publicó el 12 de noviembre de 2026 y señala alineación con los estándares IFRS S1 e IFRS S2 y con la Taxonomía Sostenible."
    ],
    "resumen": "FibraShop informó que Plaza Atrios, ubicada en Cuautla, Morelos, obtuvo la certificación EDGE el pasado 9 de noviembre de 2026. Con ello, el fideicomiso suma 4 inmuebles certificados y alcanza su meta de certificar el 42% de los metros cuadrados de construcción de su portafolio para 2026.",
+   "rutina": false,
+   "titular": "Plaza Atrios obtiene certificación EDGE; suma 4 inmuebles certificados",
    "titulo": "FIBRASHOP ANUNCIA QUE OBTUVO LA CERTIFICACIÓN EDGE DE PLAZA ATRIOS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121943_FSHOP_2026_121943-261112-72e32e74_1794518612265.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-11-10",
+    "monto": "0.2119 pesos por CBFI",
+    "monto_num": 0.2119,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-20T12:08",
    "id": 205323,
    "importante": true,
@@ -87,12 +133,15 @@
     "Fitch Ratings elevó la calificación de largo plazo de A+(mex) a AA-(mex) con perspectiva estable; refinanciamiento de hasta $8,550 millones (BBVA $7,300 millones y Banco del Bajío $1,250 millones) en proceso de formalización."
    ],
    "resumen": "Fibra Shop reportó resultados del tercer trimestre de 2026 con ingresos consolidados de $704.45 millones (+7.33% anual) y un FFO de $209.32 millones (+23.03% anual). El Comité Técnico decretó una distribución de $0.2119 por CBFI y la calificadora Fitch elevó la calificación crediticia de la Fibra a AA-(mex).",
+   "rutina": false,
+   "titular": "FibraShop reporta ingresos de 704.45 mdp en 3T26",
    "titulo": "FIBRA SHOP ANUNCIA LOS RESULTADOS CORRESPONDIENTES AL TERCER TRIMESTRE DE 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121253_FSHOP_2026_121253-261020-18904fca_1792519738761.pdf"
   },
   {
    "categoria": "calificacion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-15T19:11",
    "id": 205294,
    "importante": false,
@@ -105,12 +154,21 @@
     "Con esta actualización, FibraShop tiene calificaciones en el rango AA en escala nacional por HR Ratings, Fitch Ratings y Moody's Local México."
    ],
    "resumen": "FibraShop informó que Fitch Ratings subió su calificación nacional de largo plazo de A+(mex) con perspectiva positiva a AA-(mex) con perspectiva estable, y ratificó su calificación de corto plazo en F1+(mex). La mejora refleja el fortalecimiento de su perfil financiero, la solidez operativa y su estrategia de refinanciamiento.",
+   "rutina": false,
+   "titular": "Fitch eleva calificación de FibraShop a AA-(mex), perspectiva estable",
    "titulo": "FIBRA SHOP ANUNCIA MEJORA EN SU CALIFICACIÓN CREDITICIA POR PARTE DE FITCH RATINGS A AA-(MEX), CON PERSPECTIVA ESTABLE",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121187_FSHOP_2026_121187-261015-8e25da3a_1792113074121.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-08-06",
+    "monto": "0.2040 pesos por CBFI",
+    "monto_num": 0.204,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-22T10:06",
    "id": 204203,
    "importante": true,
@@ -123,12 +181,15 @@
     "Ocupación consolidada del portafolio de 94.88% (96.92% en portafolio estabilizado) y 2,131 contratos firmados al 30 de junio; apalancamiento de 39.89% en el texto del reporte (LTV de 38.79% en la tabla)."
    ],
    "resumen": "Fibra Shop reportó sus resultados del segundo trimestre de 2026, con ingresos consolidados de $684.37 millones de pesos (+5.25% anual) y un NOI de $508.2 millones de pesos con margen de 74.26%. La utilidad neta ajustada creció 16% a $198 millones de pesos ($0.3107 por CBFI) y el Comité Técnico decretó un dividendo de $0.2040 por CBFI pagadero a más tardar el 6 de agosto de 2026.",
+   "rutina": false,
+   "titular": "FibraShop reporta ingresos de 684.37 mdp en 2T26",
    "titulo": "FIBRA SHOP ANUNCIA LOS RESULTADOS CORRESPONDIENTES AL SEGUNDO TRIMESTRE DE 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119535_FSHOP_2026_119535-260722-942d4e33_1784736371234.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-18T17:40",
    "id": 203973,
    "importante": false,
@@ -141,43 +202,76 @@
     "La Emisora señala que no tiene conocimiento de información adicional pendiente de revelar que explique los movimientos observados en FSHOP13; fecha del aviso: 18 de junio de 2026."
    ],
    "resumen": "Fibra Shop informó que los movimientos inusitados en la negociación de los CBFIs FSHOP13 se explican por una venta de 6,774,998 CBFIs (aproximadamente 1.0% de los CBFIs en circulación) realizada por Salvador Cayón Ceballos, Presidente del Comité Técnico y Director General, a favor de BBVA México. De forma simultánea celebró con BBVA un derivado tipo Forward a tres años sobre el mismo número de CBFIs, por lo que la Emisora aclara que no se trata de una desinversión definitiva ni afecta la estrategia, situación financiera o gobierno corporativo.",
+   "rutina": false,
+   "titular": "Venta de 6.77 millones de CBFIs FSHOP13 por Salvador Cayón",
    "titulo": "Movimientos Inusitados en la Negociación de los Certificados Bursátiles Fiduciarios Inmobiliarios con Clave de Pizarra FSHOP13",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119018_FSHOP_2026_119018-260618-94ec71fc_1781826020830.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 8875234398,
+ "capitalizacion": 9579833159,
  "cbfis": 677498809,
  "clave": "FSHOP",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-11-27",
+  "aviso_id": 205812,
+  "fecha_ex": null,
+  "fecha_pago": "2026-12-08",
+  "monto": "",
+  "monto_num": null,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122122_FSHOP_2026_122122-261127-e685c0d5_1795808531440.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "area_rentable": "695,226 m2",
-   "distribucion_por_cbfi": "$0.2119 por CBFI",
-   "ffo": "$209.32 millones de pesos",
-   "ingresos": "$704.45 millones de pesos",
+   "distribucion_por_cbfi": "Ps. 0.2119",
+   "ffo": "Ps. 209.32 millones",
+   "ingresos": "Ps. 704.45 millones",
    "margen_noi": "74.45%",
-   "noi": "$524.44 millones de pesos",
+   "noi": "Ps. 524.44 millones",
    "ocupacion": "94%",
    "plazo_contratos": "aproximadamente 5 años",
-   "propiedades": "19 Bienes Inmuebles en operación",
-   "valor_propiedades": "$31,066 millones de pesos"
+   "propiedades": "19",
+   "valor_propiedades": "Ps. 31,066 millones"
   },
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.2119,
   "doc_id": 205321,
+  "en_corto": "Ingresos récord de $704.45 millones, NOI de $524.44 millones y distribución de $0.2119 por CBFI.",
   "fecha": "2026-10-20T12:03",
+  "num": {
+   "area_m2": 695226.0,
+   "distribucion_por_cbfi": 0.2119,
+   "ffo_mm": 209.32,
+   "ingresos_mm": 704.45,
+   "moneda": "MXN",
+   "noi_mm": 524.44,
+   "ocupacion_pct": 94.0,
+   "propiedades": 19.0
+  },
   "otros": [
    {
     "nombre": "EBITDA",
-    "valor": "$504.44 millones de pesos"
+    "valor": "Ps. 504.44 millones"
    },
    {
     "nombre": "Utilidad neta ajustada",
-    "valor": "$202.52 millones de pesos"
+    "valor": "Ps. 202.52 millones"
    },
    {
-    "nombre": "Crecimiento utilidad neta ajustada",
+    "nombre": "Crecimiento anual de ingresos",
+    "valor": "7.33%"
+   },
+   {
+    "nombre": "Crecimiento anual de FFO",
+    "valor": "23.03%"
+   },
+   {
+    "nombre": "Crecimiento anual de utilidad neta ajustada",
     "valor": "23.19%"
    },
    {
@@ -185,47 +279,371 @@
     "valor": "96%"
    },
    {
-    "nombre": "Distribución anualizada",
-    "valor": "$0.8476 por CBFI"
+    "nombre": "Contratos de arrendamiento",
+    "valor": "2,100"
    },
    {
     "nombre": "Energía renovable",
     "valor": "46.9%"
-   },
-   {
-    "nombre": "Reducción intensidad energética",
-    "valor": "10.9%"
-   },
-   {
-    "nombre": "Contratos firmados",
-    "valor": "2,100"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos consolidados alcanzaron un máximo histórico de $704.45 millones de pesos, +7.33% anual.",
-   "NOI de $524.44 millones de pesos con margen de 74.45%; EBITDA de $504.44 millones.",
-   "FFO de $209.32 millones de pesos, +23.03% anual, equivalente a $0.2119 por CBFI.",
-   "Ocupación promedio del portafolio de 94%; ocupación del portafolio estabilizado de 96%.",
-   "Dos financiamientos aprobados: crédito sindicado BBVA por hasta $7,300 millones y Banco del Bajío por $1,250 millones, a formalizar en noviembre.",
-   "Fitch Ratings elevó la calificación de largo plazo a AA-(mex) con perspectiva estable."
+   "Ingresos consolidados récord de $704.45 millones, +7.33% anual.",
+   "NOI de $524.44 millones con margen de 74.45%.",
+   "FFO de $209.32 millones, +23.03% anual, equivalente a $0.2119 por CBFI.",
+   "Utilidad neta ajustada de $202.52 millones, +23.19% anual.",
+   "Distribución de $0.2119 por CBFI ($0.8476 anualizados), por encima del rango superior de la guía 2026.",
+   "Fitch elevó la calificación de largo plazo a AA-(mex) con perspectiva estable."
   ],
-  "resumen": "FibraShop reportó en el 3T26 ingresos consolidados récord de $704.45 millones de pesos, un crecimiento anual de 7.33%, con un NOI de $524.44 millones y margen de 74.45%. El FFO alcanzó $209.32 millones (+23.03% anual) y la utilidad neta ajustada creció 23.19% a $202.52 millones. La ocupación promedio del portafolio fue de 94% (96% en portafolio estabilizado). Se aprobaron dos financiamientos para refinanciar deuda y Fitch elevó la calificación a AA-(mex). El Comité Técnico decretó una distribución de $0.2119 por CBFI.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_3_121252-261020-af8f82e0_1792519423319.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "FibraShop reportó en el 3T26 ingresos consolidados máximos históricos de $704.45 millones, un crecimiento anual de 7.33%, con un NOI de $524.44 millones y margen de 74.45%. El FFO alcanzó $209.32 millones, un alza anual de 23.03%, equivalente a $0.2119 por CBFI. La utilidad neta ajustada creció 23.19% a $202.52 millones. El Comité Técnico decretó una distribución de $0.2119 por CBFI, equivalente a $0.8476 anualizados. La ocupación promedio del portafolio fue de 94% y la del portafolio estabilizado de 96%.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_3_121252-261020-af8f82e0_1792519423319.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202912,
+   "num": {
+    "area_m2": 813194.0,
+    "distribucion_por_cbfi": 0.1805,
+    "ffo_mm": 196.0,
+    "ingresos_mm": 674.0,
+    "moneda": "MXN",
+    "noi_mm": 509.0,
+    "ocupacion_pct": 94.36,
+    "propiedades": 19.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2025_4D_112796-260427-63f66fec_1777314274841.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202911,
+   "num": {
+    "area_m2": 698322.0,
+    "moneda": "MXN",
+    "ocupacion_pct": 94.42,
+    "propiedades": 19.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_1_112795-260427-6f77ca2a_1777313944371.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204201,
+   "num": {
+    "area_m2": 812325.0,
+    "distribucion_por_cbfi": 0.816,
+    "ingresos_mm": 684.37,
+    "moneda": "MXN",
+    "noi_mm": 508.2,
+    "ocupacion_pct": 94.88,
+    "propiedades": 19.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_2_119534-260722-2a464399_1784735155918.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205321,
+   "num": {
+    "area_m2": 695226.0,
+    "distribucion_por_cbfi": 0.2119,
+    "ffo_mm": 209.32,
+    "ingresos_mm": 704.45,
+    "moneda": "MXN",
+    "noi_mm": 524.44,
+    "ocupacion_pct": 94.0,
+    "propiedades": 19.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSHOP_2026_3_121252-261020-af8f82e0_1792519423319.pdf"
+  }
+ ],
  "nombre": "Fibra Shop",
+ "pagos": [
+  {
+   "fecha": "2025-03-04",
+   "monto": 0.14911
+  },
+  {
+   "fecha": "2025-05-09",
+   "monto": 0.156957
+  },
+  {
+   "fecha": "2025-08-12",
+   "monto": 0.164805
+  },
+  {
+   "fecha": "2025-11-07",
+   "monto": 0.172653
+  },
+  {
+   "fecha": "2026-03-04",
+   "monto": 0.180501
+  },
+  {
+   "fecha": "2026-05-11",
+   "monto": 0.196197
+  },
+  {
+   "fecha": "2026-08-04",
+   "monto": 0.204045
+  },
+  {
+   "fecha": "2026-11-06",
+   "monto": 0.211893
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:58",
+  "fecha": "2026-12-21T14:39",
   "moneda": "MXN",
   "simbolo": "FSHOP13.MX",
-  "valor": 13.1
+  "valor": 14.14
  },
+ "precios": [
+  [
+   "2025-12-15",
+   8.7
+  ],
+  [
+   "2025-12-22",
+   9.0
+  ],
+  [
+   "2025-12-29",
+   9.09
+  ],
+  [
+   "2026-01-05",
+   9.14
+  ],
+  [
+   "2026-01-12",
+   9.25
+  ],
+  [
+   "2026-01-19",
+   9.24
+  ],
+  [
+   "2026-01-26",
+   9.2
+  ],
+  [
+   "2026-02-02",
+   8.99
+  ],
+  [
+   "2026-02-09",
+   8.99
+  ],
+  [
+   "2026-02-16",
+   9.48
+  ],
+  [
+   "2026-02-23",
+   10.03
+  ],
+  [
+   "2026-03-02",
+   10.2
+  ],
+  [
+   "2026-03-09",
+   10.43
+  ],
+  [
+   "2026-03-16",
+   10.48
+  ],
+  [
+   "2026-03-23",
+   10.69
+  ],
+  [
+   "2026-03-30",
+   11.25
+  ],
+  [
+   "2026-04-06",
+   11.61
+  ],
+  [
+   "2026-04-13",
+   11.66
+  ],
+  [
+   "2026-04-20",
+   11.6
+  ],
+  [
+   "2026-04-27",
+   11.9
+  ],
+  [
+   "2026-05-04",
+   12.6
+  ],
+  [
+   "2026-05-11",
+   12.06
+  ],
+  [
+   "2026-05-18",
+   12.79
+  ],
+  [
+   "2026-05-25",
+   12.1
+  ],
+  [
+   "2026-06-01",
+   11.96
+  ],
+  [
+   "2026-06-08",
+   11.96
+  ],
+  [
+   "2026-06-15",
+   11.58
+  ],
+  [
+   "2026-06-22",
+   11.85
+  ],
+  [
+   "2026-06-29",
+   12.0
+  ],
+  [
+   "2026-07-06",
+   11.87
+  ],
+  [
+   "2026-07-13",
+   11.9
+  ],
+  [
+   "2026-07-20",
+   11.9
+  ],
+  [
+   "2026-07-27",
+   11.8
+  ],
+  [
+   "2026-08-03",
+   11.8
+  ],
+  [
+   "2026-08-10",
+   12.12
+  ],
+  [
+   "2026-08-17",
+   11.92
+  ],
+  [
+   "2026-08-24",
+   11.88
+  ],
+  [
+   "2026-08-31",
+   12.0
+  ],
+  [
+   "2026-09-07",
+   11.83
+  ],
+  [
+   "2026-09-14",
+   11.94
+  ],
+  [
+   "2026-09-21",
+   11.85
+  ],
+  [
+   "2026-09-28",
+   11.72
+  ],
+  [
+   "2026-10-05",
+   11.8
+  ],
+  [
+   "2026-10-12",
+   11.89
+  ],
+  [
+   "2026-10-19",
+   11.92
+  ],
+  [
+   "2026-10-26",
+   11.99
+  ],
+  [
+   "2026-11-02",
+   12.14
+  ],
+  [
+   "2026-11-09",
+   12.4
+  ],
+  [
+   "2026-11-16",
+   12.39
+  ],
+  [
+   "2026-11-23",
+   12.32
+  ],
+  [
+   "2026-11-30",
+   12.28
+  ],
+  [
+   "2026-12-07",
+   12.46
+  ],
+  [
+   "2026-12-14",
+   13.1
+  ],
+  [
+   "2026-12-21",
+   14.14
+  ]
+ ],
  "rendimiento": {
-  "anualizado": 0.8476,
-  "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 6.47
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 5.61,
+  "suma_12m": 0.7926
  },
  "serie": "13",
  "sitio": "http://www.fibrashop.mx/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": -74.0,
+  "ingresos_mm": 2.9,
+  "noi_mm": 3.2,
+  "ocupacion_pct": -0.88
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 62.5
 }

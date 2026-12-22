@@ -3,6 +3,7 @@
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-10T10:10",
    "id": 252044,
    "importante": false,
@@ -15,12 +16,21 @@
     "Los recursos podrán usarse para fines corporativos generales; el aviso es del 10 de diciembre de 2026."
    ],
    "resumen": "Fibra SOMA concretó su primer préstamo vinculado a la sostenibilidad: un crédito sindicado revolvente, multitramo y multidivisa por MXN$4,000 millones y USD$150 millones, cuyas condiciones financieras dependen del cumplimiento de indicadores ambientales y sociales. Los recursos podrán destinarse a fines corporativos generales.",
+   "rutina": false,
+   "titular": "Fibra SOMA concreta crédito revolvente sostenible por MXN$4,000 millones y USD$150 millones",
    "titulo": "FIBRA SOMA Crédito Revolvente",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108019_1796919056696.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-11-20",
+    "monto": "",
+    "monto_num": null,
+    "periodo": ""
+   },
    "fecha": "2026-11-11T17:45",
    "id": 250790,
    "importante": true,
@@ -33,12 +43,21 @@
     "Se paga como reembolso de capital conforme a la Cláusula 16.4 incisos (a)(e) y (h) del Contrato de Fideicomiso; no se considera dividendo y no se apega al artículo 187 de la Ley del Impuesto Sobre la Renta."
    ],
    "resumen": "Fibra Soma avisó a los tenedores de los Certificados Bursátiles Fiduciarios Inmobiliarios clave \"SOMA 21\" que, tras la aprobación del Comité Técnico del 30 de octubre de 2026, se decretó una distribución por reembolso de capital de $750,000,000 de forma prorrata entre los Certificados en circulación, pagadera el 20 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Fibra SOMA decreta reembolso de capital por $750 millones pagadero el 20 de noviembre",
    "titulo": "AVISO A LOS TENEDORES DE LOS CERTIFICADOS",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106753_1794440711678.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-19",
+    "fecha_pago": "2026-11-20",
+    "monto": "$0.7895340370234 MXN por certificado",
+    "monto_num": 0.7895340370234,
+    "periodo": ""
+   },
    "fecha": "2026-11-10T16:29",
    "id": 250724,
    "importante": true,
@@ -51,12 +70,15 @@
     "Pago en S.D. INDEVAL; aprobado por el Comité Técnico el 30 de octubre de 2026 conforme a la Cláusula 16.4 del contrato de fideicomiso."
    ],
    "resumen": "Fibra Soma (SOMA) avisó el decreto de una distribución en concepto de reembolso de capital por $750,000,000 MXN, aprobada por el Comité Técnico el 30 de octubre de 2026. El pago se realizará el 20 de noviembre de 2026 a los tenedores de los certificados bursátiles fiduciarios inmobiliarios serie 21, con registro y fecha ex-derecho el 19 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Fibra SOMA pagará $0.7895340370234 por certificado el 20 de noviembre",
    "titulo": "Reembolso serie 21 20/11/2026",
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/FACTIN/Reembolso_-_FIBRAs_106686_1794349781367.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-30T19:45",
    "id": 250385,
    "importante": true,
@@ -69,12 +91,15 @@
     "Portafolio de 21 propiedades con cerca de 874,000 m2 (634,000 m2 en operación y 240,000 m2 en desarrollo); ocupación de 99% y lease spread de 7%-8%; 940,374,798 CBFIs en circulación al 30 de septiembre de 2026"
    ],
    "resumen": "Fibra SOMA reportó resultados del tercer trimestre de 2026 con ingresos de MXN$1,189 millones (+34% vs 3T25), NOI de MXN$900 millones (+40%) y AFFO de MXN$290 millones (+122%), con una ocupación de 99% y 1,623 arrendatarios. El 16 de julio pagó una distribución de MXN$750 millones como reembolso de capital a tenedores de CBFIs y firmó un crédito puente de hasta MXN$1,700 millones para el proyecto Reforma.",
+   "rutina": false,
+   "titular": "Fibra SOMA reporta ingresos de MXN$1,189 millones y AFFO de MXN$290 millones en 3T26",
    "titulo": "REPORTE TRIMESTRAL 3Q 2026",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106343_1793411113499.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-14T20:18",
    "id": 249357,
    "importante": true,
@@ -87,12 +112,15 @@
     "El Aumento fue aprobado por el Comité Técnico y conforme a resoluciones de la Asamblea de Tenedores del 19 de agosto de 2025."
    ],
    "resumen": "Fibra SOMA informó que, al no realizarse el pago de la Distribución Mínima del Primer Periodo Anual del Aumento, el Valor de Suscripción Inicial de $55.00 por CBFI se redujo a $50.21 por CBFI. En consecuencia, se entregarán 9,552,583 CBFIs adicionales a los Participantes del Aumento el 21 de octubre de 2026, a prorrata de los CBFIs Iniciales suscritos y pagados.",
+   "rutina": false,
+   "titular": "Fibra SOMA entregará 9,552,583 CBFIs adicionales el 21 de octubre de 2026",
    "titulo": "Entrega de los CBFIs adicionales",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_105310_1792030717391.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-04T12:39",
    "id": 247841,
    "importante": false,
@@ -105,12 +133,15 @@
     "Se canjeará el macrotítulo de CBFIs depositado en S.D. Indeval por un nuevo macrotítulo."
    ],
    "resumen": "Fibra Soma informó un canje de certificados bursátiles fiduciarios inmobiliarios serie 21 derivado de la cancelación de 49,482,836 CBFIs adquiridos por su fondo de recompra, aprobada en asamblea del 24 de abril de 2026. La CNBV autorizó la actualización de la inscripción y la Emisora canjeará el macrotítulo depositado en Indeval por uno nuevo.",
+   "rutina": false,
+   "titular": "Fibra SOMA cancela 49,482,836 CBFIs y canjea macrotítulo el 14 de septiembre",
    "titulo": "Canje serie 21 14/09/2026",
    "url": "https://www.biva.mx/storage/information-send/CFIBRAS/FACTIN/Canje_-_FIBRAs_103776_1788547198960.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-04T12:38",
    "id": 247839,
    "importante": false,
@@ -123,12 +154,15 @@
     "El canje se lleva a cabo ante Indeval, en Paseo de la Reforma 255, 3er piso, Col. Cuauhtémoc, CDMX."
    ],
    "resumen": "Fibra Soma informó que, conforme a lo aprobado en la asamblea de tenedores del 24 de abril de 2026, se cancelarán 49,482,836 CBFIs que estaban en el fondo de recompra y se actualizará la inscripción de los certificados en el Registro Nacional de Valores. El canje del macrotítulo por uno nuevo se realizará el 14 de septiembre de 2026 ante Indeval.",
+   "rutina": false,
+   "titular": "Fibra SOMA cancela 49,482,836 CBFIs y actualiza inscripción en el RNV",
    "titulo": "SOMA Aviso de Canje",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_103775_1788547132157.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-04T12:20",
    "id": 247836,
    "importante": false,
@@ -141,6 +175,8 @@
     "El evento consiste en canjear el macrotítulo depositado en S.D. Indeval por un nuevo macrotítulo; cupón de pago 0, sin lugar de pago distinto a Indeval"
    ],
    "resumen": "Fibra Soma informó el canje del macrotítulo de sus CBFIs serie \"SOMA 21\" para reflejar la cancelación de 49,482,836 CBFIs que había adquirido su fondo de recompra, acuerdo aprobado en la asamblea de tenedores del 24 de abril de 2026. La CNBV autorizó el 2 de septiembre de 2026 la actualización de la inscripción de los CBFIs en el Registro Nacional de Valores, y el canje se realizará el 14 de septiembre de 2026.",
+   "rutina": false,
+   "titular": "Fibra SOMA canjea macrotítulo serie 21 el 14 de septiembre de 2026",
    "titulo": "Canje serie 21 14/09/2026",
    "url": "https://www.biva.mx/storage/information-send/CFIBRAS/FACTIN/Canje_-_FIBRAs_103772_1788546017093.pdf"
   }
@@ -149,7 +185,19 @@
  "capitalizacion": 44076630478,
  "cbfis": 949927381,
  "clave": "SOMA",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-11-11",
+  "aviso_id": 250790,
+  "fecha_ex": null,
+  "fecha_pago": "2026-11-20",
+  "monto": "",
+  "monto_num": null,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106753_1794440711678.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "affo": "MXN$290 millones",
@@ -161,12 +209,17 @@
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 250351,
+  "en_corto": "Ingresos crecieron 34% a MXN$1,189 millones y NOI 40% a MXN$900 millones; distribución de MXN$750 millones por reembolso de capital.",
   "fecha": "2026-10-30T15:26",
+  "num": {
+   "affo_mm": 290.0,
+   "ingresos_mm": 1189.0,
+   "ltv_pct": 29.6,
+   "moneda": "MXN",
+   "noi_mm": 900.0,
+   "propiedades": 21.0
+  },
   "otros": [
-   {
-    "nombre": "Distribución total pagada en el trimestre",
-    "valor": "MXN$750 millones"
-   },
    {
     "nombre": "Crecimiento de ingresos vs 3T25",
     "valor": "34%"
@@ -174,6 +227,18 @@
    {
     "nombre": "Crecimiento de NOI vs 3T25",
     "valor": "40%"
+   },
+   {
+    "nombre": "Distribución total pagada en el trimestre",
+    "valor": "MXN$750 millones"
+   },
+   {
+    "nombre": "Concepto de la distribución",
+    "valor": "Reembolso de capital"
+   },
+   {
+    "nombre": "Fecha de pago de la distribución",
+    "valor": "16 de julio de 2026"
    },
    {
     "nombre": "Índice de cobertura de servicio de la deuda",
@@ -186,14 +251,6 @@
    {
     "nombre": "Top 5 arrendatarios como % de ARB",
     "valor": "26.70%"
-   },
-   {
-    "nombre": "Propiedades en operación",
-    "valor": "16"
-   },
-   {
-    "nombre": "Propiedades en desarrollo",
-    "valor": "5"
    }
   ],
   "periodo": "3T26",
@@ -201,22 +258,311 @@
    "Ingresos de MXN$1,189 millones, un crecimiento de 34% respecto al 3T25.",
    "NOI de MXN$900 millones, un incremento de 40% frente al 3T25.",
    "AFFO de MXN$290 millones en el trimestre.",
-   "Pago de distribución de MXN$750 millones como reembolso de capital el 16 de julio.",
-   "Nivel de endeudamiento de 29.6% (total deuda/total activo), sin vencimientos importantes hasta 2029.",
-   "Publicación del informe voluntario de sostenibilidad 2025 el 27 de agosto."
+   "Distribución de MXN$750 millones por reembolso de capital pagada el 16 de julio.",
+   "Nivel de endeudamiento de 29.6% (deuda total/activo total) y sin vencimientos importantes hasta 2029.",
+   "Tres proyectos de desarrollo programados para apertura en el 4T26."
   ],
-  "resumen": "Fibra SOMA reportó un sólido crecimiento en el 3T26, con ingresos de MXN$1,189 millones (+34% vs 3T25) y NOI de MXN$900 millones (+40%). El AFFO alcanzó MXN$290 millones. La compañía pagó una distribución de MXN$750 millones como reembolso de capital el 16 de julio. El nivel de endeudamiento se mantuvo en 29.6% (deuda total/activo total), sin vencimientos importantes hasta 2029. Se esperan aperturas de 3 proyectos de desarrollo en el 4T26.",
-  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_SOMA_1793395622795.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "Fibra SOMA reportó un sólido crecimiento en el 3T26, con ingresos de MXN$1,189 millones (+34% vs 3T25) y NOI de MXN$900 millones (+40%). El AFFO alcanzó MXN$290 millones. La compañía realizó una distribución de MXN$750 millones como reembolso de capital el 16 de julio. El nivel de endeudamiento se mantuvo en 29.6% (deuda total/activo total), sin vencimientos importantes hasta 2029. Se esperan aperturas de 3 proyectos de desarrollo en el 4T26.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_SOMA_1793395622795.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242742,
+   "num": {
+    "ffo_mm": 598.0,
+    "ingresos_mm": 1169.0,
+    "ltv_pct": 25.8,
+    "moneda": "MXN",
+    "noi_mm": 892.0,
+    "propiedades": 20.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_4DT_2025-12-31_SOMA_1778190905078.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 242243,
+   "num": {
+    "affo_mm": 486.0,
+    "ffo_mm": 454.0,
+    "ingresos_mm": 1048.0,
+    "moneda": "MXN",
+    "noi_mm": 775.0,
+    "propiedades": 20.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_1T_2026-03-31_SOMA_1777597452975.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 246200,
+   "num": {
+    "affo_mm": 438.0,
+    "ingresos_mm": 1086.0,
+    "ltv_pct": 29.7,
+    "moneda": "MXN",
+    "noi_mm": 734.0,
+    "propiedades": 21.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_2T_2026-06-30_SOMA_1785331068611.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 250351,
+   "num": {
+    "affo_mm": 290.0,
+    "ingresos_mm": 1189.0,
+    "ltv_pct": 29.6,
+    "moneda": "MXN",
+    "noi_mm": 900.0,
+    "propiedades": 21.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/FACTIN/ReporteTrimestral_3T_2026-09-30_SOMA_1793395622795.pdf"
+  }
+ ],
  "nombre": "Fibra Soma",
+ "pagos": [],
  "precio": {
   "fecha": "2026-12-15T09:59",
   "moneda": "MXN",
   "simbolo": "SOMA21.MX",
   "valor": 46.4
  },
+ "precios": [
+  [
+   "2025-12-15",
+   50.0
+  ],
+  [
+   "2025-12-22",
+   50.0
+  ],
+  [
+   "2025-12-29",
+   50.0
+  ],
+  [
+   "2026-01-05",
+   50.0
+  ],
+  [
+   "2026-01-12",
+   50.0
+  ],
+  [
+   "2026-01-19",
+   50.0
+  ],
+  [
+   "2026-01-26",
+   50.0
+  ],
+  [
+   "2026-02-02",
+   50.0
+  ],
+  [
+   "2026-02-09",
+   50.0
+  ],
+  [
+   "2026-02-16",
+   50.0
+  ],
+  [
+   "2026-02-23",
+   50.0
+  ],
+  [
+   "2026-03-02",
+   50.0
+  ],
+  [
+   "2026-03-09",
+   50.0
+  ],
+  [
+   "2026-03-16",
+   50.0
+  ],
+  [
+   "2026-03-23",
+   50.0
+  ],
+  [
+   "2026-03-30",
+   50.0
+  ],
+  [
+   "2026-04-06",
+   50.0
+  ],
+  [
+   "2026-04-13",
+   50.0
+  ],
+  [
+   "2026-04-20",
+   50.0
+  ],
+  [
+   "2026-04-27",
+   50.0
+  ],
+  [
+   "2026-05-04",
+   50.0
+  ],
+  [
+   "2026-05-11",
+   50.0
+  ],
+  [
+   "2026-05-18",
+   45.0
+  ],
+  [
+   "2026-05-25",
+   45.0
+  ],
+  [
+   "2026-06-01",
+   45.0
+  ],
+  [
+   "2026-06-08",
+   49.0
+  ],
+  [
+   "2026-06-15",
+   49.0
+  ],
+  [
+   "2026-06-22",
+   49.0
+  ],
+  [
+   "2026-06-29",
+   49.0
+  ],
+  [
+   "2026-07-06",
+   49.0
+  ],
+  [
+   "2026-07-13",
+   48.0
+  ],
+  [
+   "2026-07-20",
+   48.0
+  ],
+  [
+   "2026-07-27",
+   48.0
+  ],
+  [
+   "2026-08-03",
+   48.0
+  ],
+  [
+   "2026-08-10",
+   47.99
+  ],
+  [
+   "2026-08-17",
+   47.99
+  ],
+  [
+   "2026-08-24",
+   47.99
+  ],
+  [
+   "2026-08-31",
+   47.99
+  ],
+  [
+   "2026-09-07",
+   47.99
+  ],
+  [
+   "2026-09-14",
+   47.99
+  ],
+  [
+   "2026-09-21",
+   47.99
+  ],
+  [
+   "2026-09-28",
+   47.99
+  ],
+  [
+   "2026-10-05",
+   47.99
+  ],
+  [
+   "2026-10-12",
+   47.99
+  ],
+  [
+   "2026-10-19",
+   47.99
+  ],
+  [
+   "2026-10-26",
+   47.99
+  ],
+  [
+   "2026-11-02",
+   47.99
+  ],
+  [
+   "2026-11-09",
+   47.6
+  ],
+  [
+   "2026-11-16",
+   47.0
+  ],
+  [
+   "2026-11-23",
+   47.0
+  ],
+  [
+   "2026-11-30",
+   46.95
+  ],
+  [
+   "2026-12-07",
+   46.4
+  ],
+  [
+   "2026-12-14",
+   46.4
+  ]
+ ],
  "rendimiento": null,
  "serie": "21",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ingresos_mm": 9.5,
+  "ltv_pct": -0.1,
+  "noi_mm": 22.6
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": -7.2
 }

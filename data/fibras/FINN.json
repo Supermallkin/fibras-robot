@@ -3,6 +3,7 @@
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-17T18:03",
    "id": 206006,
    "importante": true,
@@ -15,12 +16,15 @@
     "La transmisión del Inmueble 1 está sujeta a una condición suspensiva y la del Inmueble 2 a un plazo determinado"
    ],
    "resumen": "Fibra Inn vendió dos inmuebles en Calzada de Tlalpan, Ciudad de México, por un total de Ps. 228.2 millones. El Inmueble 1 albergaba un hotel cerrado en 2020 y el Inmueble 2 funcionaba como estacionamiento sin uso; los recursos se destinarán a proyectos con perfiles de rentabilidad más atractivos.",
+   "rutina": false,
+   "titular": "Fibra Inn vende dos inmuebles en CDMX por Ps. 228.2 millones",
    "titulo": "Fibra Inn informa sobre desinversión de dos inmuebles en la Ciudad de México",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122399_FINN_2026_122399-261217-fe606f47_1797552227474.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-04T10:32",
    "id": 205868,
    "importante": false,
@@ -33,12 +37,15 @@
     "No se identificaron operaciones de miembros del Comité Técnico, directivos relevantes ni del fondo de recompra el 2 de diciembre; la revisión continúa y cualquier hallazgo se dará a conocer a más tardar el día hábil siguiente"
    ],
    "resumen": "Fibra Inn amplió la información sobre el movimiento inusitado en la negociación de sus CBFIs FINN13 del 2 de diciembre de 2026, a solicitud de la CNBV. El fideicomiso señaló que no tiene información pendiente de revelar que explique la operatividad y que, hasta ahora, no identifica operaciones de su Comité Técnico, directivos relevantes ni de su fondo de recompra con esos CBFIs.",
+   "rutina": false,
+   "titular": "Fibra Inn amplía información sobre movimiento inusitado de FINN13",
    "titulo": "Fibra Inn Amplía la Información sobre los Movimientos Inusitados en la Negociación de sus CBFIs con Clave de Pizarra FINN13",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122206_FINN_2026_122206-261204-163bf555_1796401979479.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-02T18:38",
    "id": 205857,
    "importante": false,
@@ -51,12 +58,15 @@
     "Aclaración realizada a solicitud de la BMV con fundamento en el artículo 50 de la Circular Única de Emisoras y las disposiciones 4.046.00 y 4.047.00 de su Reglamento Interior"
    ],
    "resumen": "Fibra Inn informó, a solicitud de la Bolsa Mexicana de Valores, que el 2 de diciembre de 2026 sus CBFIs FINN13 registraron un volumen inusitado de operación, el mayor del último año, sin que exista información pendiente de revelar que lo explique. La emisora señaló que, conforme al artículo 53 de la Circular Única de Emisoras, no tiene conocimiento de que miembros del Comité Técnico o directivos relevantes participaran en esos movimientos.",
+   "rutina": false,
+   "titular": "Fibra Inn reporta volumen inusitado de 8 millones de CBFIs FINN13",
    "titulo": "Fibra Inn Informa sobre los Movimientos Inusitados en la Negociación de sus CBFIs con Clave de Pizarra FINN13",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122194_FINN_2026_122194-261202-80df8e41_1796258325408.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-17T15:43",
    "id": 205759,
    "importante": false,
@@ -69,12 +79,21 @@
     "Los FINN18 fueron emitidos el 14 de febrero de 2018, con reapertura el 11 de octubre de 2019; el director general Jaime Cohen destacó que el refinanciamiento fortalece la estructura financiera de Fibra Inn."
    ],
    "resumen": "Fibra Inn cerró un financiamiento bancario por $3,200 millones de pesos con BBVA México y Banorte, cuyos recursos usará para amortizar de forma anticipada y voluntaria la totalidad de los certificados bursátiles FINN18 en circulación. La operación busca optimizar el costo de la deuda, extender el perfil de vencimientos y dar flexibilidad financiera al fideicomiso.",
+   "rutina": false,
+   "titular": "Fibra Inn obtiene financiamiento de $3,200 millones para amortizar FINN18",
    "titulo": "Fibra Inn acuerda Financiamiento Bancario para la Amortización Anticipada Voluntaria de los Certificados Bursátiles FINN 18",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121978_FINN_2026_121978-261117-fec577a1_1794951818249.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-12",
+    "fecha_pago": "2026-11-13",
+    "monto": "$0.08 M.N. por CBFI",
+    "monto_num": 0.08,
+    "periodo": "3T26"
+   },
    "fecha": "2026-11-05T16:03",
    "id": 205695,
    "importante": true,
@@ -87,12 +106,21 @@
     "Fecha ex-derecho y de registro: 12 de noviembre de 2026; fecha de pago: 13 de noviembre de 2026"
    ],
    "resumen": "Fibra Inn anunció una distribución en efectivo con cargo al tercer trimestre de 2026 (del 1 de julio al 30 de septiembre de 2026) por un monto total de $58,024,782.64 M.N., proveniente en su totalidad de reembolso de capital. La distribución equivale a $0.08 por CBFI entre 725,309,783 CBFIs con derecho.",
+   "rutina": false,
+   "titular": "Fibra Inn anuncia distribución de $0.08 por CBFI del 3T26",
    "titulo": "Fibra Inn Anuncia la Distribución en Efectivo Correspondiente al Tercer Trimestre de 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121881_FINN_2026_121881-261105-37125e23_1793916200736.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-11-30",
+    "monto": "$0.0800 M.N. por CBFI",
+    "monto_num": 0.08,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-27T17:18",
    "id": 205483,
    "importante": true,
@@ -105,12 +133,15 @@
     "Ocupación de 59.4%, tarifa de Ps. 2,017.2 (+4.6%) y RevPAR de Ps. 1,198.0 (+5.8%); la Asamblea aprobó la adquisición de Secrets Puerto Los Cabos."
    ],
    "resumen": "Fibra Inn reportó resultados del tercer trimestre de 2026 con ingresos totales de Ps. 674.3 millones (+3.0% anual) y NOI de Ps. 195.4 millones (+4.1%), aunque el EBITDA Ajustado y el FFO cayeron. El Comité Técnico autorizó una distribución en efectivo de Ps. 58.0 millones, equivalente a Ps. 0.0800 por CBFI, pagadera a más tardar el 30 de noviembre de 2026. También se aprobó la adquisición del hotel Secrets Puerto Los Cabos.",
+   "rutina": false,
+   "titular": "Fibra Inn reporta ingresos de Ps. 674.3 millones en 3T26",
    "titulo": "Fibra Inn Anuncia Resultados del Tercer Trimestre 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121549_FINN_2026_121549-261027-967d8b5b_1793143122304.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-27T09:31",
    "id": 205457,
    "importante": true,
@@ -123,12 +154,15 @@
     "Se designó a Jaime Cohen Bistre, Héctor Rodrigo Vázquez Montoya y Lizeth Mariel Pedraza Nava como Delegados Especiales de la Transacción; para el cálculo en moneda nacional se usará el promedio del tipo de cambio peso-dólar de Banxico de lo"
    ],
    "resumen": "Fibra Inn informó que su Asamblea General Ordinaria de Tenedores, celebrada el 26 de octubre de 2026, aprobó la adquisición del Hotel Secrets Puerto Los Cabos Golf & Spa Resort, en San José del Cabo, Baja California Sur. La operación se pactó sobre un precio de referencia de USD $200 millones, que incluye deuda existente del hotel, y el remanente se pagará con CBFIs a $5.40 cada uno.",
+   "rutina": false,
+   "titular": "Asamblea de Fibra Inn aprueba compra de Secrets Puerto Los Cabos",
    "titulo": "Fibra Inn Anuncia las Resoluciones de su Asamblea Ordinaria de Tenedores",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121501_FINN_2026_121501-261027-3f3569bd_1793115064342.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-06T12:45",
    "id": 205229,
    "importante": false,
@@ -141,12 +175,15 @@
     "Monto de la Emisión después de la actualización: $7,415,692,210.43, considerando un Precio por CBFI de $4.69 fijado con la cotización de cierre del 30 de septiembre de 2026."
    ],
    "resumen": "Fibra Inn (FINN 13) informó la cancelación de 10,352,852 CBFIs que había readquirido a través de su Fondo de Recompra entre mayo de 2025 y marzo de 2026, acuerdo tomado por unanimidad en la sesión del Comité Técnico del 22 de abril de 2026. Tras la actualización del registro, los CBFIs emitidos pasan a 1,581,171,047 y los que están en circulación a 725,407,921.",
+   "rutina": false,
+   "titular": "Fibra Inn cancela 10.35 millones de CBFIs del fondo de recompra",
    "titulo": "AVISO CON FINES INFORMATIVOS CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS \"FINN 13\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121091_FINN_2026_121091-261006-14bf77f9_1791312327625.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-05T09:16",
    "id": 205209,
    "importante": false,
@@ -159,15 +196,29 @@
     "El aviso fue publicado el 5 de octubre de 2026 por Banco Multiva como fiduciario del Fideicomiso DB/1616 (FINN13)."
    ],
    "resumen": "Fibra Inn informó que uno de sus hoteles en Playa del Carmen cambiará de marca para operar como Courtyard by Marriott Playa del Carmen, con apertura y arranque de operaciones bajo esta nueva identidad el 5 de octubre de 2026. El ajuste forma parte de sus esfuerzos por fortalecer la competitividad de sus activos mediante licencias y modelos operativos.",
+   "rutina": false,
+   "titular": "Hotel de Fibra Inn en Playa del Carmen operará como Courtyard",
    "titulo": "Fibra Inn informa sobre conversión de uno de sus hoteles a Courtyard by Marriott Playa del Carmen",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121068_FINN_2026_121068-261005-1d49a490_1791213371173.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3525482496,
+ "capitalizacion": 3467449862,
  "cbfis": 725407921,
  "clave": "FINN",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-27",
+  "aviso_id": 205483,
+  "fecha_ex": null,
+  "fecha_pago": "2026-11-30",
+  "monto": "$0.0800 M.N. por CBFI",
+  "monto_num": 0.08,
+  "periodo": "3T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121549_FINN_2026_121549-261027-967d8b5b_1793143122304.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "ingresos": "Ps. 674.3 millones",
@@ -179,50 +230,357 @@
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205478,
+  "en_corto": "Fibra Inn supera 3T25 con tarifa promedio Ps. 2,017.2 y ocupación 59.4%; ingresos Ps. 674.3 millones y NOI Ps. 195.4 millones.",
   "fecha": "2026-10-27T16:17",
+  "num": {
+   "ingresos_mm": 674.3,
+   "moneda": "MXN",
+   "noi_mm": 195.4,
+   "ocupacion_pct": 59.4
+  },
   "otros": [
    {
     "nombre": "RevPAR",
     "valor": "Ps. 1,198.0"
    },
    {
-    "nombre": "Variación de tarifa promedio",
-    "valor": "4.6% por encima del 3T25"
-   },
-   {
-    "nombre": "Adquisición aprobada",
-    "valor": "Secrets Puerto Los Cabos"
-   },
-   {
-    "nombre": "Nuevo segmento",
-    "valor": "all inclusive"
-   },
-   {
-    "nombre": "Nueva marca",
-    "valor": "Hyatt"
+    "nombre": "Variación tarifa promedio vs 3T25",
+    "valor": "4.6%"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ocupación de 59.4% en el 3T26.",
-   "Tarifa promedio de Ps. 2,017.2, 4.6% por encima del 3T25.",
-   "RevPAR de Ps. 1,198.0.",
-   "Ingresos totales de Ps. 674.3 millones.",
-   "NOI de Ps. 195.4 millones con margen de 29.0%.",
-   "Aprobación de la Asamblea de Tenedores para adquirir Secrets Puerto Los Cabos."
+   "Tarifa promedio de Ps. 2,017.2, 4.6% superior al 3T25.",
+   "Ocupación de 59.4% y RevPAR de Ps. 1,198.0.",
+   "Ingresos totales de Ps. 674.3 millones y NOI de Ps. 195.4 millones (margen 29.0%).",
+   "Aprobación de la Asamblea de Tenedores para adquirir el hotel Secrets Puerto Los Cabos.",
+   "Primera incursión en el segmento all inclusive y nueva marca Hyatt en el portafolio.",
+   "Expectativa de mayor actividad en el 4T26 por estacionalidad de fin de año."
   ],
-  "resumen": "Durante el tercer trimestre de 2026, Fibra Inn reportó un desempeño superior al mismo periodo del año anterior, con una ocupación de 59.4% y una tarifa promedio de Ps. 2,017.2, lo que permitió alcanzar un RevPAR de Ps. 1,198.0. Los ingresos totales sumaron Ps. 674.3 millones y el NOI alcanzó Ps. 195.4 millones, con un margen de 29.0%. La Asamblea de Tenedores aprobó la adquisición del hotel Secrets Puerto Los Cabos, con lo que la Fibra incursionaría por primera vez en el segmento all inclusive y sumaría una nueva marca de Hyatt. La administración espera un cuarto trimestre con mayor actividad por la estacionalidad favorable de fin de año.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2026_3_121537-261027-2a537d57_1793139471842.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26, Fibra Inn mostró mejor desempeño que en 3T25, con tarifa promedio de Ps. 2,017.2 (+4.6%) y ocupación de 59.4%, alcanzando un RevPAR de Ps. 1,198.0. Los ingresos totales sumaron Ps. 674.3 millones y el NOI Ps. 195.4 millones, con margen de 29.0%. La Asamblea de Tenedores aprobó la adquisición del hotel Secrets Puerto Los Cabos, incursionando en el segmento all inclusive y sumando una nueva marca Hyatt. La administración espera un cuarto trimestre con mayor actividad por estacionalidad favorable.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2026_3_121537-261027-2a537d57_1793139471842.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203407,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2025_4D_117499-260506-ed4d1ede_1778113157344.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202848,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2026_1_112710-260423-982c4941_1776992648564.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204294,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2026_2_119680-260724-265cf0c7_1784928160380.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205478,
+   "num": {
+    "ingresos_mm": 674.3,
+    "moneda": "MXN",
+    "noi_mm": 195.4,
+    "ocupacion_pct": 59.4
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FINN_2026_3_121537-261027-2a537d57_1793139471842.pdf"
+  }
+ ],
  "nombre": "Fibra Inn",
+ "pagos": [
+  {
+   "fecha": "2025-03-26",
+   "monto": 0.090018
+  },
+  {
+   "fecha": "2025-05-21",
+   "monto": 0.090341
+  },
+  {
+   "fecha": "2025-08-13",
+   "monto": 0.090058
+  },
+  {
+   "fecha": "2025-11-25",
+   "monto": 0.090334
+  },
+  {
+   "fecha": "2026-03-24",
+   "monto": 0.090009
+  },
+  {
+   "fecha": "2026-05-18",
+   "monto": 0.09
+  },
+  {
+   "fecha": "2026-08-13",
+   "monto": 0.09
+  },
+  {
+   "fecha": "2026-11-12",
+   "monto": 0.08
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:55",
+  "fecha": "2026-12-21T14:57",
   "moneda": "MXN",
   "simbolo": "FINN13.MX",
-  "valor": 4.86
+  "valor": 4.78
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   5.05
+  ],
+  [
+   "2025-12-22",
+   5.68
+  ],
+  [
+   "2025-12-29",
+   5.7
+  ],
+  [
+   "2026-01-05",
+   5.7
+  ],
+  [
+   "2026-01-12",
+   5.6
+  ],
+  [
+   "2026-01-19",
+   5.49
+  ],
+  [
+   "2026-01-26",
+   5.38
+  ],
+  [
+   "2026-02-02",
+   5.17
+  ],
+  [
+   "2026-02-09",
+   5.07
+  ],
+  [
+   "2026-02-16",
+   5.22
+  ],
+  [
+   "2026-02-23",
+   5.2
+  ],
+  [
+   "2026-03-02",
+   5.15
+  ],
+  [
+   "2026-03-09",
+   5.1
+  ],
+  [
+   "2026-03-16",
+   5.19
+  ],
+  [
+   "2026-03-23",
+   5.14
+  ],
+  [
+   "2026-03-30",
+   5.17
+  ],
+  [
+   "2026-04-06",
+   5.1
+  ],
+  [
+   "2026-04-13",
+   5.07
+  ],
+  [
+   "2026-04-20",
+   5.1
+  ],
+  [
+   "2026-04-27",
+   5.2
+  ],
+  [
+   "2026-05-04",
+   5.09
+  ],
+  [
+   "2026-05-11",
+   5.13
+  ],
+  [
+   "2026-05-18",
+   4.99
+  ],
+  [
+   "2026-05-25",
+   4.87
+  ],
+  [
+   "2026-06-01",
+   4.98
+  ],
+  [
+   "2026-06-08",
+   4.95
+  ],
+  [
+   "2026-06-15",
+   4.68
+  ],
+  [
+   "2026-06-22",
+   4.64
+  ],
+  [
+   "2026-06-29",
+   4.66
+  ],
+  [
+   "2026-07-06",
+   4.7
+  ],
+  [
+   "2026-07-13",
+   4.8
+  ],
+  [
+   "2026-07-20",
+   4.78
+  ],
+  [
+   "2026-07-27",
+   4.7
+  ],
+  [
+   "2026-08-03",
+   4.78
+  ],
+  [
+   "2026-08-10",
+   4.8
+  ],
+  [
+   "2026-08-17",
+   4.85
+  ],
+  [
+   "2026-08-24",
+   4.72
+  ],
+  [
+   "2026-08-31",
+   4.78
+  ],
+  [
+   "2026-09-07",
+   4.77
+  ],
+  [
+   "2026-09-14",
+   4.5
+  ],
+  [
+   "2026-09-21",
+   4.74
+  ],
+  [
+   "2026-09-28",
+   4.67
+  ],
+  [
+   "2026-10-05",
+   4.7
+  ],
+  [
+   "2026-10-12",
+   4.77
+  ],
+  [
+   "2026-10-19",
+   4.75
+  ],
+  [
+   "2026-10-26",
+   4.76
+  ],
+  [
+   "2026-11-02",
+   4.9
+  ],
+  [
+   "2026-11-09",
+   4.76
+  ],
+  [
+   "2026-11-16",
+   4.66
+  ],
+  [
+   "2026-11-23",
+   4.77
+  ],
+  [
+   "2026-11-30",
+   4.72
+  ],
+  [
+   "2026-12-07",
+   4.69
+  ],
+  [
+   "2026-12-14",
+   4.86
+  ],
+  [
+   "2026-12-21",
+   4.78
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 7.32,
+  "suma_12m": 0.35
+ },
  "serie": "13",
  "sitio": "https://www.fibrainn.mx/site/es/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": -5.3
 }

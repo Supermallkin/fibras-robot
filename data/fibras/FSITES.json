@@ -4,7 +4,10 @@
  "capitalizacion": 88055986148,
  "cbfis": 3386768698,
  "clave": "FSITES",
+ "desc_nav": null,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "ingresos": "Ps. 2,259.0 millones",
@@ -13,7 +16,13 @@
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205448,
+  "en_corto": "FSITES reporta 16,435 sitios, ingresos por Ps. 2,259.0 millones, EBITDA de Ps. 2,135.2 millones y margen de 94.5%.",
   "fecha": "2026-10-26T17:00",
+  "num": {
+   "ingresos_mm": 2259.0,
+   "moneda": "MXN",
+   "propiedades": 16435.0
+  },
   "otros": [
    {
     "nombre": "EBITDA",
@@ -28,39 +37,361 @@
     "valor": "Ps. 1,679.8 millones (74.4%)"
    },
    {
+    "nombre": "Distribución aprobada",
+    "valor": "Ps. 642.3 millones"
+   },
+   {
     "nombre": "Participación de mercado",
-    "valor": "37%"
+    "valor": "37% aproximadamente"
    },
    {
-    "nombre": "Localidades con cobertura",
-    "valor": "aproximadamente 2,000 localidades en 32 entidades federativas"
+    "nombre": "Localidades con sitios",
+    "valor": "aproximadamente 2,000"
    },
    {
-    "nombre": "Empleados del Administrador",
-    "valor": "255 colaboradores (103 sindicalizados)"
+    "nombre": "Entidades federativas",
+    "valor": "32"
+   },
+   {
+    "nombre": "Colaboradores del Administrador",
+    "valor": "255"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Distribución aprobada por 642.3 millones de pesos para el 3T26.",
-   "Ingresos totales de 2,259.0 millones de pesos en el trimestre.",
-   "Ingresos por Torre representaron 74.4% del total (1,679.8 millones de pesos).",
-   "EBITDA de 2,135.2 millones de pesos con margen de 94.5%.",
+   "Ingresos del 3T26 de Ps. 2,259.0 millones, con 74.4% proveniente de Ingresos por Torre.",
+   "EBITDA de Ps. 2,135.2 millones y margen de 94.5%.",
+   "Distribución aprobada de Ps. 642.3 millones por el resultado fiscal del trimestre.",
    "Portafolio de 16,435 sitios generando ingresos al 30 de septiembre de 2026.",
-   "Participación de mercado estimada de 37% con base en número de torres."
+   "Participación de mercado estimada de 37% con base en número de torres.",
+   "El principal cliente es Telcel, considerado parte relacionada."
   ],
-  "resumen": "En el tercer trimestre de 2026, Fibra Sites reportó ingresos de 2,259.0 millones de pesos, con un EBITDA de 2,135.2 millones de pesos y un margen de 94.5%. El portafolio alcanzó 16,435 sitios generando ingresos al cierre del trimestre. El Comité Técnico aprobó una distribución de 642.3 millones de pesos correspondiente al resultado fiscal del trimestre. La mayoría de los ingresos provino de Ingresos por Torre (74.4%).",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_3_121485-261026-00f7254d_1793055619555.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el tercer trimestre de 2026, FSITES reportó ingresos de Ps. 2,259.0 millones, de los cuales Ps. 1,679.8 millones (74.4%) provinieron de Ingresos por Torre. El EBITDA del trimestre fue de Ps. 2,135.2 millones, con un margen de 94.5%. El Comité Técnico aprobó una distribución de Ps. 642.3 millones correspondiente al resultado fiscal del trimestre. Al cierre del periodo, el portafolio sumaba 16,435 sitios generando ingresos.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_3_121485-261026-00f7254d_1793055619555.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202079,
+   "num": {
+    "ingresos_mm": 2170.6,
+    "moneda": "MXN",
+    "propiedades": 16190.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2025_4_111314-260211-daad6812_1770846340760.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202895,
+   "num": {
+    "ingresos_mm": 2272.4,
+    "moneda": "MXN",
+    "propiedades": 16288.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_1_112770-260424-84496144_1777075756676.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204297,
+   "num": {
+    "ingresos_mm": 2261.6,
+    "moneda": "MXN",
+    "propiedades": 16354.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_2_119688-260724-feb27f21_1784931504868.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205448,
+   "num": {
+    "ingresos_mm": 2259.0,
+    "moneda": "MXN",
+    "propiedades": 16435.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FSITES_2026_3_121485-261026-00f7254d_1793055619555.pdf"
+  }
+ ],
  "nombre": "Fibra Sites",
+ "pagos": [
+  {
+   "fecha": "2025-04-28",
+   "monto": 0.26574
+  },
+  {
+   "fecha": "2025-08-01",
+   "monto": 0.378765
+  },
+  {
+   "fecha": "2025-11-03",
+   "monto": 0.168068
+  },
+  {
+   "fecha": "2025-12-01",
+   "monto": 0.147633
+  },
+  {
+   "fecha": "2026-02-06",
+   "monto": 0.118025
+  },
+  {
+   "fecha": "2026-04-24",
+   "monto": 0.171067
+  },
+  {
+   "fecha": "2026-05-25",
+   "monto": 0.472427
+  },
+  {
+   "fecha": "2026-07-31",
+   "monto": 0.179491
+  },
+  {
+   "fecha": "2026-10-30",
+   "monto": 0.189649
+  },
+  {
+   "fecha": "2026-12-18",
+   "monto": 0.649587
+  }
+ ],
  "precio": {
   "fecha": "2026-08-20T10:09",
   "moneda": "MXN",
   "simbolo": "FSITES20.MX",
   "valor": 26.0
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-29",
+   26.0
+  ],
+  [
+   "2026-01-05",
+   26.0
+  ],
+  [
+   "2026-01-12",
+   26.0
+  ],
+  [
+   "2026-01-19",
+   26.0
+  ],
+  [
+   "2026-01-26",
+   26.0
+  ],
+  [
+   "2026-02-02",
+   26.0
+  ],
+  [
+   "2026-02-09",
+   26.0
+  ],
+  [
+   "2026-02-16",
+   26.0
+  ],
+  [
+   "2026-02-23",
+   26.0
+  ],
+  [
+   "2026-03-02",
+   26.0
+  ],
+  [
+   "2026-03-09",
+   26.0
+  ],
+  [
+   "2026-03-16",
+   26.0
+  ],
+  [
+   "2026-03-23",
+   26.0
+  ],
+  [
+   "2026-03-30",
+   26.0
+  ],
+  [
+   "2026-04-06",
+   26.0
+  ],
+  [
+   "2026-04-13",
+   26.0
+  ],
+  [
+   "2026-04-20",
+   26.0
+  ],
+  [
+   "2026-04-27",
+   26.0
+  ],
+  [
+   "2026-05-04",
+   26.0
+  ],
+  [
+   "2026-05-11",
+   26.0
+  ],
+  [
+   "2026-05-18",
+   26.0
+  ],
+  [
+   "2026-05-25",
+   26.0
+  ],
+  [
+   "2026-06-01",
+   26.0
+  ],
+  [
+   "2026-06-08",
+   26.0
+  ],
+  [
+   "2026-06-15",
+   26.0
+  ],
+  [
+   "2026-06-22",
+   26.0
+  ],
+  [
+   "2026-06-29",
+   26.0
+  ],
+  [
+   "2026-07-06",
+   26.0
+  ],
+  [
+   "2026-07-13",
+   26.0
+  ],
+  [
+   "2026-07-20",
+   26.0
+  ],
+  [
+   "2026-07-27",
+   26.0
+  ],
+  [
+   "2026-08-03",
+   26.0
+  ],
+  [
+   "2026-08-10",
+   26.0
+  ],
+  [
+   "2026-08-17",
+   26.0
+  ],
+  [
+   "2026-08-24",
+   26.0
+  ],
+  [
+   "2026-08-31",
+   26.0
+  ],
+  [
+   "2026-09-07",
+   26.0
+  ],
+  [
+   "2026-09-14",
+   26.0
+  ],
+  [
+   "2026-09-21",
+   26.0
+  ],
+  [
+   "2026-09-28",
+   26.0
+  ],
+  [
+   "2026-10-05",
+   26.0
+  ],
+  [
+   "2026-10-12",
+   26.0
+  ],
+  [
+   "2026-10-19",
+   26.0
+  ],
+  [
+   "2026-10-26",
+   26.0
+  ],
+  [
+   "2026-11-02",
+   26.0
+  ],
+  [
+   "2026-11-09",
+   26.0
+  ],
+  [
+   "2026-11-16",
+   26.0
+  ],
+  [
+   "2026-11-23",
+   26.0
+  ],
+  [
+   "2026-11-30",
+   26.0
+  ],
+  [
+   "2026-12-07",
+   26.0
+  ],
+  [
+   "2026-12-14",
+   26.0
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 6,
+  "pct": 6.85,
+  "suma_12m": 1.7802
+ },
  "serie": "20",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ingresos_mm": -0.1
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 0.0
 }

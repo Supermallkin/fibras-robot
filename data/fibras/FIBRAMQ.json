@@ -3,6 +3,7 @@
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-04T17:41",
    "id": 205877,
    "importante": true,
@@ -15,12 +16,15 @@
     "Crédito sindicado sin garantía hasta por US$500 millones (el detalle de términos indica hasta US$725 millones), plazo de 1 año con dos opciones de prórroga de un año, tasa SOFR más margen aplicable, también para refinanciamiento de deuda y "
    ],
    "resumen": "Fibra Macquarie (FIBRAMQ12) convoca a asamblea extraordinaria y ordinaria de tenedores para el 21 de diciembre de 2026, donde se propondrá el desliste de sus CBFIs del RNV y de la BMV, así como la emisión internacional de notas senior y un crédito sindicado para refinanciamiento. Fibra Mty es titular del 98.12% de los CBFIs en circulación al 30 de octubre de 2026, y el fideicomiso de desliste se constituiría para adquirir o intercambiar los CBFIs remanentes que no sean propiedad de Fibra Mty.",
+   "rutina": false,
+   "titular": "Asamblea de tenedores el 21 de diciembre propondrá desliste de CBFIs",
    "titulo": "ASUNTOS A TRATAR EN LA ASAMBLEA EXTRAORDINARIA Y ORDINARIA DE TENEDORES DE LOS CBFIS DE FECHA 21 DIC",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122216_FIBRAMQ_2026_122216-261204-423fd91f_1796427665612.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-06T13:58",
    "id": 205699,
    "importante": false,
@@ -33,12 +37,15 @@
     "Como contexto, se indica que al 30 de octubre de 2026 Fibra Mty (BMV: FMTY14) había adquirido el 98.12% de los CBFIs en circulación de FIBRAMQ12."
    ],
    "resumen": "Fibra Macquarie (FIBRAMQ12) informó a la BMV que desconoce las causas de la fluctuación extraordinaria de precio registrada el 6 de noviembre de 2026 y que esta obedece a condiciones propias del mercado. El aviso se presenta como evento relevante sin cambios en la operación del fideicomiso.",
+   "rutina": false,
+   "titular": "Desconoce causas de fluctuación extraordinaria del precio de FIBRAMQ12",
    "titulo": "FLUCTUACIÓN EXTRAORDINARIA DEL PRECIO DE LOS VALORES REPRESENTATIVOS DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS DE FIBRAMQ12",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121892_FIBRAMQ_2026_121892-261106-2e7fd862_1793995107320.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-04T15:04",
    "id": 205684,
    "importante": true,
@@ -51,12 +58,15 @@
     "Cambios directivos: Jorge Ávalos Carpinteyro es Director General, Jaime Martínez Trigueros Director de Finanzas y Eduardo Elizondo Santos Director Jurídico; salen Simon Anthony Hanna y Andrew Robert McDonald-Hughes. Nuevos miembros independ"
    ],
    "resumen": "Fibra MTY liquidó su segunda oferta pública de adquisición y suscripción recíproca por los CBFIs de FIBRA Macquarie que aún no poseía, con lo que alcanzó el 98.12% de los CBFIs en circulación. En la misma fecha se cerró la operación de internalización: Macquarie Asset Management México dejó de ser administrador y lo sustituyó Administrador Fibra MTY, S.C., con cambios en el Comité Técnico y en la dirección de FIBRA Macquarie.",
+   "rutina": false,
+   "titular": "Fibra MTY alcanza 98.12% y cierra internalización de Fibra Macquarie",
    "titulo": "FIBRA Macquarie México Informa Sobre El Evento Relevante Publicado Por FIBRA MTY Así Como Del Cierre De La Operación De Internalización",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121870_FIBRAMQ_2026_121870-261104-2663a65b_1793826249643.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-03T17:12",
    "id": 205674,
    "importante": true,
@@ -69,12 +79,15 @@
     "Al 30 de septiembre de 2026 el portafolio de FIBRA Macquarie constaba de 246 propiedades industriales y 17 comerciales en 20 ciudades y 16 estados; nueve comerciales son parte de una coinversión al 50%."
    ],
    "resumen": "FIBRA Macquarie informó que FIBRA MTY consumó exitosamente su segunda oferta pública de adquisición y suscripción recíproca por hasta el 100% de los CBFIs de FIBRAMQ que no eran de su propiedad. Con las aceptaciones recibidas, FIBRA MTY elevó su participación en FIBRA Macquarie a 98.12% de los CBFIs en circulación.",
+   "rutina": false,
+   "titular": "Fibra MTY eleva participación a 98.12% tras oferta pública",
    "titulo": "Aviso Sobre Los Resultados De La Oferta Pública De Adquisición Y Suscripción Recíproca De Certificados Identificados Con La Clave De Pizarra FIBRAMQ",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121854_FIBRAMQ_2026_121854-261103-f238d859_1793747578360.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-27T23:10",
    "id": 205497,
    "importante": false,
@@ -87,12 +100,15 @@
     "El 27 de octubre de 2026 no llevó a cabo operaciones de recompra de certificados dentro de su programa de recompra para cancelación; al 30 de septiembre de 2026 el portafolio constaba de 246 propiedades industriales y 17 comerciales en 20 c"
    ],
    "resumen": "Fibra Macquarie respondió a un requerimiento de la BMV por el aumento en el volumen de negociación y la variación del precio de sus CBFIs el 27 de octubre de 2026, señalando que no tiene conocimiento de ningún evento relevante que lo explique. Tampoco identificó participación de miembros de su comité técnico o directivos relevantes ni realizó recompras ese día.",
+   "rutina": false,
+   "titular": "Sin evento relevante que explique volumen y precio inusuales",
    "titulo": "FIBRA Macquarie México Atiende Requerimiento De La Bolsa Mexicana De Valores Respecto Al Volumen Operado Hoy",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121566_FIBRAMQ_2026_121566-261027-410b5609_1793164220372.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-27T23:10",
    "id": 205496,
    "importante": false,
@@ -105,12 +121,21 @@
     "Portafolio al 30 de septiembre de 2026: 246 propiedades industriales y 17 comerciales en 20 ciudades de 16 estados; nueve de las comerciales están en un joint venture 50/50."
    ],
    "resumen": "Fibra Macquarie aclaró, a solicitud de la Bolsa Mexicana de Valores, que no conoce ningún evento relevante que explique el volumen y la variación de precio inusuales de sus CBFIs el 27 de octubre de 2026. Tampoco tiene conocimiento de que miembros de su comité técnico o directivos relevantes hayan participado en esos movimientos, y no recompró CBFIs ese día dentro de su programa de recompra para cancelación.",
+   "rutina": false,
+   "titular": "Sin evento relevante que explique volumen y precio inusuales",
    "titulo": "FIBRA Macquarie México Addresses Request From The Mexican Stock Exchange Relating To Today's Trading Volume",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121567_FIBRAMQ_2026_121567-261027-2d9bac90_1793164214955.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": null,
+    "monto": "Ps. 0.6125 por certificado",
+    "monto_num": 0.6125,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-22T17:21",
    "id": 205397,
    "importante": true,
@@ -123,12 +148,15 @@
     "Portafolio de 263 propiedades (246 industriales y 17 comerciales) con ocupación de 92.6%; tasa de renta industrial de US$6.92/m2/mes (+1.7% T/T; +5.6% A/A) y NAV por certificado de Ps. 48.8."
    ],
    "resumen": "Fibra Macquarie presentó su información suplementaria del tercer trimestre de 2026, con resultados operativos y financieros del periodo concluido al 30 de septiembre de 2026. El AFFO por certificado fue de Ps. 0.6211 y la distribución por certificado de Ps. 0.6125, mientras que el NOI por certificado (sin rentas lineales) fue de Ps. 1.3496. El índice de endeudamiento se ubicó en 35.7% y la ocupación del portafolio en 92.6%.",
+   "rutina": false,
+   "titular": "Distribución 3T26 de Ps. 0.6125 por certificado; AFFO Ps. 0.6211",
    "titulo": "FIBRA Macquarie México Tercer Trimestre 2026 Información Suplementaria",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121402_FIBRAMQ_2026_121402-261022-6125d690_1792711272104.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-22T17:15",
    "id": 205395,
    "importante": true,
@@ -141,90 +169,472 @@
     "Deuda de US$1,316.5 millones, 88.6% a tasa fija, plazo promedio de 3.3 años, e índice de endeudamiento regulatorio de 33.8%; ocupación total de 92.6% (+/-211 pb A/A)"
    ],
    "resumen": "FIBRA Macquarie reportó resultados del 3T26 con ingresos consolidados récord de US$75.5 millones (+6.9% A/A) y NOI consolidado récord de US$62.4 millones (+5.2% A/A), reafirmando su guía de distribución de efectivo 2026 de Ps. 2.45 por certificado. Destaca el proceso de internalización y la oferta pública de adquisición y suscripción recíproca lanzada por FIBRA MTY por hasta el 100% de los CBFIs de FIBRAMQ que aún no posee.",
+   "rutina": false,
+   "titular": "Ingresos récord de US$75.5 millones; guía de distribución Ps. 2.45",
    "titulo": "FIBRA Macquarie México Reporta Resultados del Tercer Trimestre 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121400_FIBRAMQ_2026_121400-261022-53d13544_1792710959792.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 35081701468,
+ "capitalizacion": 34595341516,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-22",
+  "aviso_id": 205397,
+  "fecha_ex": null,
+  "fecha_pago": null,
+  "monto": "Ps. 0.6125 por certificado",
+  "monto_num": 0.6125,
+  "periodo": "3T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121402_FIBRAMQ_2026_121402-261022-6125d690_1792711272104.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "affo": "Ps. 495.2 millones",
-   "area_rentable": "3,420 mil m2",
+   "affo": "US$28.7 millones",
+   "area_rentable": "3,420 miles de m2",
    "deuda_total": "US$1,316.5 millones",
-   "distribucion_por_cbfi": "Ps. 2.45 por certificado (guía 2026)",
-   "ffo": "Ps. 641.5 millones",
+   "ffo": "US$37.2 millones",
    "ingresos": "US$75.5 millones",
    "ltv": "33.8%",
    "margen_noi": "82.6%",
    "noi": "US$62.4 millones",
    "ocupacion": "92.6%",
-   "plazo_contratos": "2.8 años (industrial); 4.0 años (comercial)",
-   "propiedades": "246 propiedades industriales y 17 comerciales",
-   "renta_promedio": "US$6.92 por m2 mensual (industrial)"
+   "plazo_contratos": "2.8 años industrial; 4.0 años comercial",
+   "propiedades": "263 propiedades (246 industriales y 17 comerciales)",
+   "renta_promedio": "US$6.92 por m2 industrial; Ps. 200.49 por m2 comercial"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205410,
+  "en_corto": "FIBRAMQ reporta ingresos y NOI récord, reafirma guía de distribución y avanza en internalización con FIBRA MTY.",
   "fecha": "2026-10-23T13:58",
+  "num": {
+   "affo_mm": 28.7,
+   "area_m2": 3420000.0,
+   "ffo_mm": 37.2,
+   "ingresos_mm": 75.5,
+   "ltv_pct": 33.8,
+   "moneda": "USD",
+   "noi_mm": 62.4,
+   "ocupacion_pct": 92.6,
+   "propiedades": 263.0
+  },
   "otros": [
    {
-    "nombre": "EBITDA",
-    "valor": "US$55.8 millones (+3.0% A/A)"
-   },
-   {
-    "nombre": "FFO por certificado",
-    "valor": "Ps. 0.8046"
-   },
-   {
-    "nombre": "AFFO por certificado",
-    "valor": "Ps. 0.6211"
+    "nombre": "EBITDA trimestral",
+    "valor": "US$55.8 millones"
    },
    {
     "nombre": "Margen AFFO",
     "valor": "38.1%"
    },
    {
-    "nombre": "Ocupación industrial",
-    "valor": "92.6%"
+    "nombre": "FFO por certificado",
+    "valor": "US$0.0466"
    },
    {
-    "nombre": "Ocupación comercial",
-    "valor": "92.5%"
+    "nombre": "AFFO por certificado",
+    "valor": "US$0.0360"
    },
    {
-    "nombre": "Volumen de arrendamiento industrial",
-    "valor": "aproximadamente 1.6 millones de pies cuadrados"
+    "nombre": "Certificados en circulación",
+    "valor": "797,311,397"
    },
    {
-    "nombre": "Retención de clientes UDM industrial",
-    "valor": "72.0%"
+    "nombre": "Deuda a tasa fija",
+    "valor": "88.6%"
+   },
+   {
+    "nombre": "Plazo promedio de deuda",
+    "valor": "3.3 años"
+   },
+   {
+    "nombre": "Cobertura de servicio de deuda",
+    "valor": "5.5x"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos consolidados trimestrales récord de US$75.5 millones, +6.9% A/A",
-   "NOI consolidado récord de US$62.4 millones (excl. rentas lineales), +5.2% A/A",
-   "NOI industrial récord de US$53.4 millones, +4.8% A/A; margen industrial de 86.1%",
-   "Ocupación consolidada de 92.6% al cierre, vs 94.7% en 3T25 (-211 pb)",
-   "FFO de Ps. 641.5 millones (-9.0% A/A) y AFFO de Ps. 495.2 millones (-10.6% A/A)",
-   "Reafirma guía de distribución 2026 de Ps. 2.45 por certificado; 797,311,397 certificados en circulación"
+   "Ingresos consolidados trimestrales récord de US$75.5 millones, +6.9% A/A.",
+   "NOI consolidado trimestral récord de US$62.4 millones, +5.2% A/A.",
+   "NOI industrial trimestral récord de US$53.4 millones, +4.8% A/A.",
+   "Ocupación del portafolio total de 92.6%, una baja de 211 pb A/A.",
+   "Reafirma guía de distribución de efectivo 2026 de Ps. 2.45 por certificado.",
+   "Avance en internalización con FIBRA MTY: oferta recíproca lanzada el 30 de septiembre de 2026."
   ],
-  "resumen": "FIBRA Macquarie reportó un trimestre con ingresos consolidados récord de US$75.5 millones (+6.9% A/A) y NOI consolidado récord de US$62.4 millones (+5.2% A/A), impulsado por el portafolio industrial. Sin embargo, en pesos el NOI y el EBITDA disminuyeron frente al 3T25, y el FFO y AFFO cayeron 9.0% y 10.6% respectivamente. La ocupación consolidada bajó a 92.6% desde 94.7%, con una menor retención de clientes industriales (72.0%). En el plano corporativo, avanzó la transacción con FIBRA MTY: los tenedores aprobaron el cambio de administrador y FIBRA MTY lanzó una oferta por el 100% de los CBFIs restantes. La fibra reafirmó su guía de distribución de Ps. 2.45 por certificado para 2026.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_3_121426-261023-4b14790c_1792785494173.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26, FIBRAMQ logró ingresos consolidados récord de US$75.5 millones (+6.9% A/A) y NOI consolidado récord de US$62.4 millones (+5.2% A/A). El NOI industrial alcanzó US$53.4 millones (+4.8% A/A) y el EBITDA US$55.8 millones (+3.0% A/A). La ocupación del portafolio bajó a 92.6% desde 94.7% el año anterior, mientras que las tasas de renta industrial subieron 5.6% A/A. La compañía reafirmó su guía de distribución de Ps. 2.45 por certificado para 2026 y continúa el proceso de internalización con FIBRA MTY.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_3_121426-261023-4b14790c_1792785494173.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202730,
+   "num": {
+    "affo_mm": 524.5,
+    "area_m2": 3398000.0,
+    "distribucion_por_cbfi": 0.6125,
+    "ffo_mm": 654.9,
+    "ltv_pct": 32.3,
+    "moneda": "MXN",
+    "noi_mm": 1091.6,
+    "ocupacion_pct": 95.4,
+    "propiedades": 262.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2025_4D_112431-260415-b0cd9bfc_1776298548188.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202872,
+   "num": {
+    "affo_mm": 520.5,
+    "area_m2": 3403000.0,
+    "distribucion_por_cbfi": 0.6125,
+    "ffo_mm": 675.7,
+    "moneda": "MXN",
+    "nav_por_cbfi": 49.71,
+    "noi_mm": 1065.4,
+    "ocupacion_pct": 94.4,
+    "propiedades": 262.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_1_112737-260424-9d95aca5_1777060897396.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204281,
+   "num": {
+    "affo_mm": 516.5,
+    "area_m2": 3427000.0,
+    "distribucion_por_cbfi": 0.6125,
+    "ffo_mm": 647.8,
+    "moneda": "MXN",
+    "noi_mm": 1069.5,
+    "ocupacion_pct": 92.5,
+    "propiedades": 263.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_2_119649-260724-edd762e8_1784912501473.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205410,
+   "num": {
+    "affo_mm": 28.7,
+    "area_m2": 3420000.0,
+    "ffo_mm": 37.2,
+    "ingresos_mm": 75.5,
+    "ltv_pct": 33.8,
+    "moneda": "USD",
+    "noi_mm": 62.4,
+    "ocupacion_pct": 92.6,
+    "propiedades": 263.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIBRAMQ_2026_3_121426-261023-4b14790c_1792785494173.pdf"
+  }
+ ],
  "nombre": "Fibra Macquarie",
+ "pagos": [
+  {
+   "fecha": "2025-01-29",
+   "monto": 0.525
+  },
+  {
+   "fecha": "2025-03-12",
+   "monto": 0.525
+  },
+  {
+   "fecha": "2025-06-26",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2025-09-25",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2026-01-29",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2026-03-11",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2026-06-17",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2026-07-29",
+   "monto": 0.6125
+  },
+  {
+   "fecha": "2026-08-06",
+   "monto": 0.2042
+  },
+  {
+   "fecha": "2026-08-27",
+   "monto": 0.2042
+  },
+  {
+   "fecha": "2026-09-17",
+   "monto": 0.2042
+  },
+  {
+   "fecha": "2026-10-15",
+   "monto": 0.2042
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:48",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 44.0
+  "valor": 43.39
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   34.01
+  ],
+  [
+   "2025-12-22",
+   33.6
+  ],
+  [
+   "2025-12-29",
+   33.72
+  ],
+  [
+   "2026-01-05",
+   34.02
+  ],
+  [
+   "2026-01-12",
+   34.87
+  ],
+  [
+   "2026-01-19",
+   35.42
+  ],
+  [
+   "2026-01-26",
+   36.2
+  ],
+  [
+   "2026-02-02",
+   37.16
+  ],
+  [
+   "2026-02-09",
+   36.9
+  ],
+  [
+   "2026-02-16",
+   39.16
+  ],
+  [
+   "2026-02-23",
+   42.88
+  ],
+  [
+   "2026-03-02",
+   40.43
+  ],
+  [
+   "2026-03-09",
+   39.64
+  ],
+  [
+   "2026-03-16",
+   40.2
+  ],
+  [
+   "2026-03-23",
+   39.95
+  ],
+  [
+   "2026-03-30",
+   41.5
+  ],
+  [
+   "2026-04-06",
+   42.12
+  ],
+  [
+   "2026-04-13",
+   43.29
+  ],
+  [
+   "2026-04-20",
+   44.12
+  ],
+  [
+   "2026-04-27",
+   43.3
+  ],
+  [
+   "2026-05-04",
+   43.05
+  ],
+  [
+   "2026-05-11",
+   43.29
+  ],
+  [
+   "2026-05-18",
+   44.05
+  ],
+  [
+   "2026-05-25",
+   43.5
+  ],
+  [
+   "2026-06-01",
+   42.66
+  ],
+  [
+   "2026-06-08",
+   43.95
+  ],
+  [
+   "2026-06-15",
+   44.3
+  ],
+  [
+   "2026-06-22",
+   43.8
+  ],
+  [
+   "2026-06-29",
+   44.89
+  ],
+  [
+   "2026-07-06",
+   45.62
+  ],
+  [
+   "2026-07-13",
+   45.62
+  ],
+  [
+   "2026-07-20",
+   45.12
+  ],
+  [
+   "2026-07-27",
+   44.88
+  ],
+  [
+   "2026-08-03",
+   43.86
+  ],
+  [
+   "2026-08-10",
+   43.56
+  ],
+  [
+   "2026-08-17",
+   43.22
+  ],
+  [
+   "2026-08-24",
+   43.9
+  ],
+  [
+   "2026-08-31",
+   43.6
+  ],
+  [
+   "2026-09-07",
+   43.37
+  ],
+  [
+   "2026-09-14",
+   43.6
+  ],
+  [
+   "2026-09-21",
+   44.19
+  ],
+  [
+   "2026-09-28",
+   44.72
+  ],
+  [
+   "2026-10-05",
+   44.34
+  ],
+  [
+   "2026-10-12",
+   45.24
+  ],
+  [
+   "2026-10-19",
+   44.54
+  ],
+  [
+   "2026-10-26",
+   43.25
+  ],
+  [
+   "2026-11-02",
+   44.0
+  ],
+  [
+   "2026-11-09",
+   44.01
+  ],
+  [
+   "2026-11-16",
+   43.83
+  ],
+  [
+   "2026-11-23",
+   44.01
+  ],
+  [
+   "2026-11-30",
+   44.02
+  ],
+  [
+   "2026-12-07",
+   43.3
+  ],
+  [
+   "2026-12-14",
+   44.0
+  ],
+  [
+   "2026-12-21",
+   43.39
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 8,
+  "pct": 7.53,
+  "suma_12m": 3.2668
+ },
  "serie": "12",
  "sitio": "https://www.fibramacquarie.com/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ocupacion_pct": 0.1
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 27.6
 }

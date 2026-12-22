@@ -3,6 +3,13 @@
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-11",
+    "fecha_pago": "2026-11-12",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-23T12:31",
    "id": 205408,
    "importante": true,
@@ -15,12 +22,21 @@
     "Fecha ex-derecho y de registro: 11 de noviembre de 2026; fecha de pago: 12 de noviembre de 2026."
    ],
    "resumen": "Fibra Danhos decretó una distribución en efectivo del tercer trimestre de 2026 por un total de $730,623,160.80 M.N., equivalente a $0.45 M.N. por CBFI con derechos económicos. La distribución se pagará el 12 de noviembre de 2026 y se compone de resultado fiscal y reembolso de capital.",
+   "rutina": false,
+   "titular": "Danhos decreta distribución 3T26 de $0.45 por CBFI",
    "titulo": "DECLARACIÓN DISTRIBUCIÓN 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121421_DANHOS_2026_121421-261023-c24bb4eb_1792780292751.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-11",
+    "fecha_pago": "2026-11-12",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-22T16:11",
    "id": 205389,
    "importante": true,
@@ -33,12 +49,21 @@
     "Fecha de declaración: 22 de octubre de 2026; fecha ex-derecho y registro: 11 de noviembre de 2026; fecha de pago: 12 de noviembre de 2026."
    ],
    "resumen": "Fibra Danhos publicó información operativa y financiera suplementaria del tercer trimestre de 2026. Los ingresos totales y el NOI crecieron 8.6% y 7.1% anual, respectivamente, y el Comité Técnico aprobó mantener una distribución de Ps. 0.45 por CBFI.",
+   "rutina": false,
+   "titular": "Ingresos 3T26 crecen 8.6% y distribución $0.45 por CBFI",
    "titulo": "FIBRA DANHOS INFORMACIÓN OPERATIVA Y FINANCIERA SUPLEMENTARIA TERCER TRIMESTRE 2026 INGLES",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121394_DANHOS_2026_121394-261022-834f0a5a_1792707064812.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-11",
+    "fecha_pago": "2026-11-12",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-22T16:10",
    "id": 205388,
    "importante": true,
@@ -51,12 +76,21 @@
     "Deuda total de $11,750 millones y nivel de endeudamiento de 14.1% al 30 de septiembre de 2026."
    ],
    "resumen": "Fibra Danhos reportó resultados del tercer trimestre de 2026 con ingresos totales de $2,062.9 millones y AFFO de $1,177.7 millones, ambos con crecimiento de 7.1% o más frente al mismo periodo de 2025. El Comité Técnico aprobó mantener una distribución de $0.45 por CBFI con derechos económicos, pagadera el 12 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Ingresos 3T26 crecen 8.6%; distribución $0.45 por CBFI",
    "titulo": "FIBRA DANHOS INFORMACIÓN OPERATIVA Y FINANCIERA SUPLEMENTARIA TERCER TRIMESTRE 2026 ESPAÑOL",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121395_DANHOS_2026_121395-261022-e151eb07_1792707058474.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-12",
+    "fecha_pago": "2026-08-13",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-21T17:31",
    "id": 204191,
    "importante": true,
@@ -69,12 +103,21 @@
     "Reembolso de aportaciones: $286,387,872.06 M.N., equivalente a $0.1769141698107590 M.N. por CBFI; fecha ex-derecho y registro: 12 de agosto de 2026; pago: 13 de agosto de 2026."
    ],
    "resumen": "Fibra Danhos decretó una distribución en efectivo del segundo trimestre de 2026 por $728,458,000.65 M.N., equivalente a $0.45 M.N. por CBFI. El pago se realizará el 13 de agosto de 2026 y la fecha ex-derecho y de registro será el 12 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Danhos decreta distribución 2T26 de $0.45 por CBFI",
    "titulo": "DECLARACIÓN DISTRIBUCIÓN 2T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119520_DANHOS_2026_119520-260721-d660a3de_1784676678752.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-12",
+    "fecha_pago": "2026-08-13",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-21T16:00",
    "id": 204185,
    "importante": true,
@@ -87,12 +130,21 @@
     "El 8 de junio de 2026 emitió dos bonos vinculados a sostenibilidad por Ps. 2.1 mil millones para refinanciar el bono DANHOS16."
    ],
    "resumen": "Fibra Danhos reportó resultados del segundo trimestre de 2026 con ingresos totales de Ps. 2,050.5 millones y NOI de Ps. 1,600.1 millones, ambos con crecimiento anual. El Comité Técnico aprobó una distribución de Ps. 0.45 por CBFI con derechos económicos, pagadera el 13 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Ingresos 2T26 crecen 9.4%; distribución $0.45 por CBFI",
    "titulo": "Fibra Danhos Información Operativa y financiera suplementaria Segundo Trimestre 2026 ingles",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119504_DANHOS_2026_119504-260721-b2931356_1784671255716.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-12",
+    "fecha_pago": "2026-08-13",
+    "monto": "$0.45 M.N. por CBFI",
+    "monto_num": 0.45,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-21T15:55",
    "id": 204182,
    "importante": true,
@@ -105,12 +157,15 @@
     "Fecha ex-derecho y de registro: 12 de agosto de 2026; fecha de pago: 13 de agosto de 2026."
    ],
    "resumen": "Fibra Danhos publicó su información operativa y financiera suplementaria del segundo trimestre de 2026, con crecimiento en ingresos, NOI y AFFO. El Comité Técnico aprobó una distribución de $0.45 por CBFI con derechos económicos, pagadera el 13 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Ingresos 2T26 crecen 9.4%; distribución $0.45 por CBFI",
    "titulo": "Fibra Danhos Información Operativa y financiera suplementaria Segundo Trimestre 2026 español",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119503_DANHOS_2026_119503-260721-f652b351_1784670931449.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-21T10:54",
    "id": 204174,
    "importante": false,
@@ -123,12 +178,15 @@
     "Fideicomitente: Concentradora Fibra Danhos, S.A. de C.V.; marco de divulgación IFRS S1-S2 (sostenibilidad y clima)"
    ],
    "resumen": "Fibra Danhos publicó su Informe de Sostenibilidad y Clima correspondiente al año de reporte 2025, elaborado bajo las Divulgaciones de Sostenibilidad IFRS S1-S2. El documento identifica al fideicomiso 17416-3 con Banamex (División Fiduciaria) como fiduciario y a Concentradora Fibra Danhos, S.A. de C.V. como fideicomitente, y los CBFIs como tipo de instrumento. No se incluyen en el aviso montos, fechas de pago ni datos financieros de distribución.",
+   "rutina": false,
+   "titular": "Danhos publica Informe de Sostenibilidad y Clima 2025",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/_DANHOS_2025_119476-260721-88590af6.html"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-11T10:09",
    "id": 203923,
    "importante": false,
@@ -141,15 +199,29 @@
     "Fecha del aviso: 11 de junio de 2026"
    ],
    "resumen": "Fibra Danhos liquidó de forma anticipada la emisión DANHOS 16 por $3,000 millones de pesos, cuya fecha de vencimiento original era el 29 de junio de 2026. El pago se realizó con recursos de las emisiones DANHOS 26L y DANHOS 26-2L, colocadas el 4 de junio de 2026, y otros recursos disponibles, con lo que la fibra dice fortalecer su perfil de vencimientos y su estructura de capital.",
+   "rutina": false,
+   "titular": "Danhos liquida anticipadamente emisión DANHOS 16 por $3,000 millones",
    "titulo": "Fibra Danhos liquida de forma anticipada la emisión DANHOS 16 por $3,000 millones de pesos",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_118905_DANHOS_2026_118905-260611-2396e101_1781194178227.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 46077967341,
+ "capitalizacion": 46516341238,
  "cbfis": 1623607024,
  "clave": "DANHOS",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-23",
+  "aviso_id": 205408,
+  "fecha_ex": "2026-11-11",
+  "fecha_pago": "2026-11-12",
+  "monto": "$0.45 M.N. por CBFI",
+  "monto_num": 0.45,
+  "periodo": "3T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121421_DANHOS_2026_121421-261023-c24bb4eb_1792780292751.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "affo": "Ps. 1,178 millones",
@@ -163,62 +235,415 @@
   "distribucion_frecuencia": null,
   "distribucion_num": 0.45,
   "doc_id": 205391,
+  "en_corto": "Ingresos crecen 8.6% a Ps. 2,063 millones y AFFO 7.1% a Ps. 1,178 millones; distribución de Ps. 0.45 por CBFI.",
   "fecha": "2026-10-22T16:51",
+  "num": {
+   "affo_mm": 1178.0,
+   "area_m2": 1321900.0,
+   "distribucion_por_cbfi": 0.45,
+   "ingresos_mm": 2063.0,
+   "moneda": "MXN",
+   "noi_mm": 1599.0,
+   "ocupacion_pct": 90.2,
+   "propiedades": 18.0
+  },
   "otros": [
    {
-    "nombre": "ARB total portafolio operación y desarrollo",
+    "nombre": "AFFO por CBFI con derechos económicos",
+    "valor": "Ps. 0.73"
+   },
+   {
+    "nombre": "ARB portafolio total (operación y desarrollo)",
     "valor": "1,533,501 m2"
    },
    {
-    "nombre": "Ocupación portafolio total operación y desarrollo",
+    "nombre": "Ocupación portafolio total",
     "valor": "88.9%"
    },
    {
-    "nombre": "ARB portafolio en desarrollo",
-    "valor": "211,581 m2"
+    "nombre": "Ocupación centros comerciales",
+    "valor": "94.8%"
+   },
+   {
+    "nombre": "Ocupación oficinas",
+    "valor": "82.2%"
+   },
+   {
+    "nombre": "Ocupación industrial",
+    "valor": "88.0%"
    },
    {
     "nombre": "Ocupación portafolio en desarrollo",
     "valor": "80.4%"
    },
    {
-    "nombre": "Cajones de estacionamiento portafolio en operación",
+    "nombre": "Cajones de estacionamiento",
     "valor": "36,195"
-   },
-   {
-    "nombre": "Variación AFFO vs. 3T25",
-    "valor": "7.1%"
-   },
-   {
-    "nombre": "Variación ingresos totales vs. 3T25",
-    "valor": "8.6%"
-   },
-   {
-    "nombre": "Variación NOI vs. 3T25",
-    "valor": "7.1%"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos totales de Ps. 2,063 millones en el 3T26, +8.6% vs. 3T25.",
-   "NOI de Ps. 1,599 millones, +7.1% vs. 3T25.",
-   "AFFO de Ps. 1,178 millones, +7.1% vs. 3T25, equivalente a Ps. 0.73 por CBFI con derechos económicos.",
+   "Ingresos totales del 3T26: Ps. 2,063 millones (+8.6% vs 3T25).",
+   "NOI del trimestre: Ps. 1,599 millones (+7.1% anual).",
+   "AFFO: Ps. 1,178 millones (+7.1%), equivalente a Ps. 0.73 por CBFI con derechos económicos.",
    "Distribución aprobada de Ps. 0.45 por CBFI.",
-   "Portafolio en operación: 18 propiedades, 1,321,900 m² de ARB, ocupación de 90.2%.",
-   "Portafolio total operación y desarrollo: 1,533,501 m² de ARB, ocupación de 88.9%."
+   "Portafolio en operación: 18 propiedades, ARB de 1,321,900 m² y ocupación de 90.2%.",
+   "Portafolio total (operación y desarrollo): ARB de 1,533,501 m² y ocupación de 88.9%."
   ],
-  "resumen": "Fibra Danhos reportó ingresos totales de Ps. 2,063 millones y NOI de Ps. 1,599 millones en el 3T26, con crecimientos de 8.6% y 7.1% respectivamente frente al 3T25. El AFFO alcanzó Ps. 1,178 millones, un alza de 7.1%, equivalente a Ps. 0.73 por CBFI con derechos económicos. El Comité Técnico aprobó mantener una distribución de Ps. 0.45 por CBFI. El portafolio en operación cerró con 18 propiedades, 1,321,900 m² de ARB y una ocupación de 90.2%. La compañía continúa avanzando en desarrollos industriales, el hotel The Ritz-Carlton en Cancún y el centro comercial Parque Oaxaca.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_3_121397-261022-bfd23fd3_1792709484198.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26 Fibra Danhos reportó ingresos totales de Ps. 2,063 millones, un incremento de 8.6% anual, y un NOI de Ps. 1,599 millones (+7.1%). El AFFO alcanzó Ps. 1,178 millones (+7.1%), equivalente a Ps. 0.73 por CBFI con derechos económicos. El Comité Técnico aprobó mantener una distribución de Ps. 0.45 por CBFI. La ocupación del portafolio en operación se ubicó en 90.2% con un ARB de 1,321,900 m² en 18 propiedades.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_3_121397-261022-bfd23fd3_1792709484198.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202621,
+   "num": {
+    "affo_mm": 1285.0,
+    "area_m2": 1201429.0,
+    "distribucion_por_cbfi": 0.45,
+    "ingresos_mm": 2047.0,
+    "moneda": "MXN",
+    "noi_mm": 1597.0,
+    "ocupacion_pct": 91.5,
+    "propiedades": 18.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2025_4D_112282-260331-bb341028_1774985199062.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202845,
+   "num": {
+    "affo_mm": 1228.6,
+    "area_m2": 1201426.0,
+    "distribucion_por_cbfi": 0.45,
+    "ingresos_mm": 1921.7,
+    "ltv_pct": 13.6,
+    "moneda": "MXN",
+    "noi_mm": 1522.6,
+    "ocupacion_pct": 91.9,
+    "propiedades": 18.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_1_112700-260423-f35b4e22_1776986901734.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204186,
+   "num": {
+    "affo_mm": 1211.8,
+    "area_m2": 1266881.0,
+    "distribucion_por_cbfi": 0.45,
+    "ingresos_mm": 2050.5,
+    "moneda": "MXN",
+    "noi_mm": 1600.1,
+    "ocupacion_pct": 89.2,
+    "propiedades": 18.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_2_119507-260721-546f6649_1784672170753.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205391,
+   "num": {
+    "affo_mm": 1178.0,
+    "area_m2": 1321900.0,
+    "distribucion_por_cbfi": 0.45,
+    "ingresos_mm": 2063.0,
+    "moneda": "MXN",
+    "noi_mm": 1599.0,
+    "ocupacion_pct": 90.2,
+    "propiedades": 18.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_DANHOS_2026_3_121397-261022-bfd23fd3_1792709484198.pdf"
+  }
+ ],
  "nombre": "Fibra Danhos",
+ "pagos": [
+  {
+   "fecha": "2025-03-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2025-05-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2025-08-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2025-11-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2026-03-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2026-05-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2026-08-12",
+   "monto": 0.45
+  },
+  {
+   "fecha": "2026-11-11",
+   "monto": 0.45
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 28.38
+  "valor": 28.65
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   28.0
+  ],
+  [
+   "2025-12-22",
+   28.16
+  ],
+  [
+   "2025-12-29",
+   28.0
+  ],
+  [
+   "2026-01-05",
+   27.86
+  ],
+  [
+   "2026-01-12",
+   27.89
+  ],
+  [
+   "2026-01-19",
+   28.05
+  ],
+  [
+   "2026-01-26",
+   27.13
+  ],
+  [
+   "2026-02-02",
+   26.65
+  ],
+  [
+   "2026-02-09",
+   27.32
+  ],
+  [
+   "2026-02-16",
+   27.84
+  ],
+  [
+   "2026-02-23",
+   27.48
+  ],
+  [
+   "2026-03-02",
+   26.3
+  ],
+  [
+   "2026-03-09",
+   25.11
+  ],
+  [
+   "2026-03-16",
+   26.29
+  ],
+  [
+   "2026-03-23",
+   27.83
+  ],
+  [
+   "2026-03-30",
+   28.26
+  ],
+  [
+   "2026-04-06",
+   28.48
+  ],
+  [
+   "2026-04-13",
+   28.99
+  ],
+  [
+   "2026-04-20",
+   28.18
+  ],
+  [
+   "2026-04-27",
+   27.58
+  ],
+  [
+   "2026-05-04",
+   28.1
+  ],
+  [
+   "2026-05-11",
+   27.7
+  ],
+  [
+   "2026-05-18",
+   27.05
+  ],
+  [
+   "2026-05-25",
+   27.83
+  ],
+  [
+   "2026-06-01",
+   27.0
+  ],
+  [
+   "2026-06-08",
+   27.2
+  ],
+  [
+   "2026-06-15",
+   28.65
+  ],
+  [
+   "2026-06-22",
+   28.28
+  ],
+  [
+   "2026-06-29",
+   28.75
+  ],
+  [
+   "2026-07-06",
+   27.99
+  ],
+  [
+   "2026-07-13",
+   28.26
+  ],
+  [
+   "2026-07-20",
+   28.59
+  ],
+  [
+   "2026-07-27",
+   29.17
+  ],
+  [
+   "2026-08-03",
+   28.91
+  ],
+  [
+   "2026-08-10",
+   28.31
+  ],
+  [
+   "2026-08-17",
+   28.69
+  ],
+  [
+   "2026-08-24",
+   28.65
+  ],
+  [
+   "2026-08-31",
+   29.87
+  ],
+  [
+   "2026-09-07",
+   29.52
+  ],
+  [
+   "2026-09-14",
+   29.34
+  ],
+  [
+   "2026-09-21",
+   28.99
+  ],
+  [
+   "2026-09-28",
+   28.69
+  ],
+  [
+   "2026-10-05",
+   28.88
+  ],
+  [
+   "2026-10-12",
+   28.8
+  ],
+  [
+   "2026-10-19",
+   28.85
+  ],
+  [
+   "2026-10-26",
+   28.65
+  ],
+  [
+   "2026-11-02",
+   29.76
+  ],
+  [
+   "2026-11-09",
+   29.64
+  ],
+  [
+   "2026-11-16",
+   29.07
+  ],
+  [
+   "2026-11-23",
+   29.63
+  ],
+  [
+   "2026-11-30",
+   29.15
+  ],
+  [
+   "2026-12-07",
+   28.87
+  ],
+  [
+   "2026-12-14",
+   28.38
+  ],
+  [
+   "2026-12-21",
+   28.65
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 6.28,
+  "suma_12m": 1.8
+ },
  "serie": "13",
  "sitio": "http://www.fibradanhos.com.mx/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.0,
+  "ingresos_mm": 0.6,
+  "noi_mm": -0.1,
+  "ocupacion_pct": 1.0
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 2.3
 }

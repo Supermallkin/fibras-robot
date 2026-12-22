@@ -1,6 +1,74 @@
 {
  "avisos": [
   {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-12-29",
+    "fecha_pago": "2026-12-30",
+    "monto": "$27.4831875894170",
+    "monto_num": 27.483187589417,
+    "periodo": "Resultado Fiscal, vigésima cua"
+   },
+   "fecha": "2026-12-21T19:31",
+   "id": 252578,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797903101000,
+   "puntos": [
+    "Monto total de la distribución: $160,000,000.00 MXN",
+    "Monto bruto por CBFE FORION 20: $27.4831875894170",
+    "Fecha ex-derecho y de registro: 29 de diciembre de 2026",
+    "Fecha de pago: 30 de diciembre de 2026; certificados en circulación: 5,821,741"
+   ],
+   "resumen": "Fibra Orión anunció una distribución bajo el concepto de Resultado Fiscal por un monto total de $160 millones de pesos, equivalente a $27.4831875894170 por CBFE FORION 20. El pago se realizará el 30 de diciembre de 2026, con fecha ex-derecho y de registro el 29 de diciembre de 2026.",
+   "rutina": false,
+   "titular": "Pagará $27.48 por CBFE FORION 20 el 30 de diciembre",
+   "titulo": "FIBRA ORIÓN ANUNCIA DISTRIBUCIÓN A LOS TENEDORES FORION 20, POR UN MONTO TOTAL DE $160,000,000.00 (CIENTO SESENTA MILLONES DE PESOS 00/100 M.N.), BAJO EL CONCEPTO DE RESULTADO FISCAL.",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108557_1797903101660.pdf"
+  },
+  {
+   "categoria": "otro",
+   "con_ia": false,
+   "fecha": "2026-12-21T19:22",
+   "id": 252577,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797902561000,
+   "puntos": [],
+   "resumen": "",
+   "rutina": true,
+   "titulo": "Avisos corporativos serie 20",
+   "url": "https://www.biva.mx/storage/information-send/ACORPORATIV/FACTIN/CARTDERE_FORION_Aviso_Indeval_Distribucion_1797902551464.pdf"
+  },
+  {
+   "categoria": "distribucion",
+   "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-12-29",
+    "fecha_pago": "2026-12-30",
+    "monto": "$27.4831875894170",
+    "monto_num": 27.483187589417,
+    "periodo": "Resultado fiscal"
+   },
+   "fecha": "2026-12-21T18:08",
+   "id": 252568,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797898139000,
+   "puntos": [
+    "Monto total de la distribución: $160,000,000.00 pesos",
+    "Monto por certificado: $27.4831875894170",
+    "Número de certificados: 5,821,741",
+    "Fecha exderecho y de registro: 29 de diciembre de 2026; fecha de pago: 30 de diciembre de 2026"
+   ],
+   "resumen": "Banco Actinver, fiduciario de la emisión FORION 20, distribuirá $160 millones entre los tenedores de certificados bursátiles fiduciarios de inversión en energía e infraestructura. El pago corresponde a resultado fiscal y se realizará el 30 de diciembre de 2026.",
+   "rutina": false,
+   "titular": "Pagará $27.48 por certificado FORION 20 el 30 de diciembre",
+   "titulo": "Distribución en efectivo serie 20 30/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/FACTIN/Distribucion_en_efectivo_-_FIBRAs_108548_1797898139661.pdf"
+  },
+  {
    "categoria": "recompra",
    "con_ia": false,
    "fecha": "2026-12-16T18:09",
@@ -10,12 +78,14 @@
    "ms": 1797466183000,
    "puntos": [],
    "resumen": "",
+   "rutina": true,
    "titulo": "Recompra",
    "url": "https://www.biva.mx/storage/information-send/RECOMPRA/FACTIN/Recompra_108308_1797466183729.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-16T17:54",
    "id": 252318,
    "importante": true,
@@ -28,12 +98,15 @@
     "Deriva del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026 emitido el 17 de noviembre"
    ],
    "resumen": "Fibra Orión informó que Autopistas de Guerrero (AGSA) y el Gobierno del Estado de Guerrero firmaron el nuevo Título de Concesión del Viaducto La Venta – Punta Diamante, derivado del fallo favorable de la Licitación Pública Nacional No. LPN-SGG-001-2026. La concesión tiene una vigencia de 20 años a partir del 16 de diciembre de 2026 y abarca 21.5 kilómetros en Acapulco de Juárez, Guerrero.",
+   "rutina": false,
+   "titular": "AGSA firma nuevo Título de Concesión del Viaducto La Venta–Punta Diamante",
    "titulo": "FORION ANUNCIA EVENTO RELEVANTE REFERENTE A AUTOPISTAS DE GUERRERO, S.A. DE C.V. (\"AGSA\")",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108296_1797465253676.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-11T07:56",
    "id": 252088,
    "importante": false,
@@ -46,12 +119,15 @@
     "Fideicomiso Irrevocable No. 4235 del 10 de octubre de 2019, con Banco Actinver, S.A. como fiduciario; contacto de relación con inversionistas: Rodolfo Campos Villegas."
    ],
    "resumen": "Fibra Orión (FORION 20) aclara, a solicitud de la CNBV, que no tiene conocimiento de que los movimientos inusitados observados el 10 de diciembre de 2026 en la negociación de sus Certificados involucraran a miembros de sus órganos de gobierno, directivos relevantes o su fondo de recompra, ni de hechos o circunstancias que los expliquen.",
+   "rutina": false,
+   "titular": "FORION 20 aclara movimientos inusitados del 10 de diciembre",
    "titulo": "ACLARACIÓN SOBRE MOVIMIENTOS INUSITADOS DE FORION 20",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108064_1796997408436.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-01T17:13",
    "id": 251466,
    "importante": false,
@@ -64,6 +140,8 @@
     "El aviso fue emitido por Banco Actinver, S.A., Institución de Banca Múltiple, Grupo Financiero Actinver, como fiduciario del Contrato de Fideicomiso Irrevocable número 4235, clave de pizarra FORION 20."
    ],
    "resumen": "Fibra Orión (FORION) informó la incorporación del ingeniero Julio Alberto Valle Pereña al Equipo de Administración del fideicomiso, con funciones equivalentes a Director de Sostenibilidad y Relación con Inversionistas, a partir del 1° de diciembre de 2026. El anuncio fue hecho por Banco Actinver como fiduciario del fideicomiso 4235.",
+   "rutina": false,
+   "titular": "Julio Alberto Valle Pereña se integra al equipo de administración",
    "titulo": "INCORPORACIÓN AL EQUIPO DE ADMINISTRACIÓN DEL FIDEICOMISO ORIÓN.",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_107440_1796166837942.pdf"
   },
@@ -77,12 +155,14 @@
    "ms": 1795719007000,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "Acta de asamblea Tenedores de títulos Serie 20 19/11/2026",
    "url": "https://www.biva.mx/storage/information-send/AASAMBLEA/BMULTI/FORION_20_Acta_Asamblea_19_Nov_2026_sl_1795718608240.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-20T18:05",
    "id": 251092,
    "importante": true,
@@ -95,12 +175,15 @@
     "Se aprobaron estrategias para Fuerza Eólica de San Matías y Autopistas de Guerrero, y el fondo de recompra de CBFEs para el ejercicio fiscal 2027."
    ],
    "resumen": "La asamblea de tenedores de Fibra Orión (FORION) celebró sesión el 19/11/2026 con 84.97% de asistencia y aprobó, entre otros temas, la contratación de deuda, el tránsito a una oferta pública no restringida y un programa de colocación dual de CBFs y CBFEs. También aprobó estrategias para dos sociedades promovidas y un fondo de recompra para 2027.",
+   "rutina": false,
+   "titular": "Asamblea aprueba deuda, oferta no restringida y programa dual",
    "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 20 19/11/2026",
    "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/BMULTI/Acuerdos_de_asamblea_107058_1795219516157.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-19T09:55",
    "id": 250981,
    "importante": false,
@@ -113,12 +196,15 @@
     "La clave de pizarra de la emisión es FORION 20, correspondiente a certificados bursátiles fiduciarios de inversión en energía e infraestructura (FIBRA E)"
    ],
    "resumen": "El fiduciario del Fideicomiso Orión (FORION 20) informó que, en sesión del Comité Técnico del 17 de noviembre de 2026, se aprobó una oportunidad de inversión denominada \"el Proyecto 2\", propuesta por Orión IEP, S.C. como Administrador. Asimismo, se difiere la presentación del Folleto de Reestructura Societaria de dicha inversión para mantener su carácter confidencial, y se presentará cuando la emisora cuente con la información necesaria.",
+   "rutina": false,
+   "titular": "Comité aprueba Proyecto 2 y difiere folleto de reestructura",
    "titulo": "DIFERIMIENTO DE FOLLETO DE REESTRUCTURA SOCIETARIA APROBADA POR EL COMITÉ TÉCNICO DEL FIDEICOMISO IRREVOCABLE IDENTIFICADO CON EL NÚMERO 4235",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106948_1795103704809.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-19T09:55",
    "id": 250982,
    "importante": false,
@@ -131,12 +217,15 @@
     "Aplica al Fideicomiso Irrevocable número 4235, constituido el 10 de octubre de 2019, con clave de pizarra FORION 20."
    ],
    "resumen": "El Comité Técnico del Fideicomiso Orión (FORION 20) aprobó en sesión del 17 de noviembre de 2026 una oportunidad de inversión denominada \"el Proyecto 1\", propuesta por Orión IEP, S.C. como Administrador. Sin embargo, el fiduciario Banco Actinver informó que difiere la presentación del Folleto de Reestructura Societaria de esa inversión por mantener carácter confidencial.",
+   "rutina": false,
+   "titular": "Comité aprueba Proyecto 1 y difiere folleto de reestructura",
    "titulo": "DIFERIMIENTO DE FOLLETO DE REESTRUCTURA SOCIETARIA APROBADA POR EL COMITÉ TÉCNICO DEL FIDEICOMISO IRREVOCABLE IDENTIFICADO CON EL NÚMERO 4235",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106947_1795103704809.pdf"
   },
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-09T12:33",
    "id": 250645,
    "importante": true,
@@ -149,12 +238,21 @@
     "Se someterá la aprobación de los estados financieros del Fideicomiso de 2025 y el monto máximo de recursos para recompra de CBFEs en 2027."
    ],
    "resumen": "Fibra Orión (FORION) convocó a los tenedores de títulos Serie 20 a una asamblea para el 19 de noviembre de 2026 a las 10:00 horas. Entre los asuntos a tratar están la aprobación de estados financieros 2025, contratación de deuda, transición a oferta pública no restringida con programa dual de CBFs y CBFEs, estrategias para dos sociedades promovidas y el monto máximo de recompra de CBFEs para 2027.",
+   "rutina": false,
+   "titular": "Convocan asamblea de tenedores Serie 20 para el 19 de noviembre",
    "titulo": "Convocatoria de asamblea Tenedores de títulos Serie 20 19/11/2026",
    "url": "https://www.biva.mx/storage/information-send/CASAMBLEA/BMULTI/Convocatoria_de_asamblea_106607_1794249225650.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-09-24",
+    "fecha_pago": "2026-09-25",
+    "monto": "$8.5886436487581 MXN por CBFE",
+    "monto_num": 8.5886436487581,
+    "periodo": ""
+   },
    "fecha": "2026-09-17T17:56",
    "id": 248265,
    "importante": true,
@@ -167,6 +265,8 @@
     "Número total de certificados en circulación: 5,821,641."
    ],
    "resumen": "Fibra Orión (FORION 20) anunció una distribución a tenedores por un monto total de $50,000,000.00 bajo el concepto de Resultado Fiscal. La distribución se pagará el 25 de septiembre de 2026 y equivale a $8.5886436487581 por CBFE.",
+   "rutina": false,
+   "titular": "Distribución de $8.5886436487581 por CBFE el 25 de septiembre",
    "titulo": "FIBRA ORIÓN ANUNCIA DISTRIBUCIÓN A LOS TENEDORES FORION 20, POR UN MONTO TOTAL DE $50,000,000.00 (CINCUENTA MILLONES DE PESOS 00/100 M.N.), BAJO EL CONCEPTO DE RESULTADO FISCAL.",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_104209_1789689394218.pdf"
   }
@@ -175,71 +275,374 @@
  "capitalizacion": 7289602500,
  "cbfis": 5831682,
  "clave": "FORION",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-12-21",
+  "aviso_id": 252578,
+  "fecha_ex": "2026-12-29",
+  "fecha_pago": "2026-12-30",
+  "monto": "$27.4831875894170",
+  "monto_num": 27.483187589417,
+  "periodo": "Resultado Fiscal, vigésima cua",
+  "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108557_1797903101660.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "distribucion_por_cbfi": "Ps. 8.5886436487581",
-   "ingresos": "Ps. 269,000,000 por dividendos y Ps. 2,498,356,205 por cambios en el valor razon"
+   "distribucion_por_cbfi": "Ps. 8.5886436487581"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": 8.5886436487581,
   "doc_id": 250337,
+  "en_corto": "Fibra Orión mantuvo operación estable y distribuyó Ps. 50 millones; avanza litigio de AGSA por peaje no percibido.",
   "fecha": "2026-10-30T14:47",
+  "num": {
+   "distribucion_por_cbfi": 8.5886,
+   "moneda": "MXN"
+  },
   "otros": [
    {
-    "nombre": "Gastos del Fideicomiso (acumulado al 30 de septiembre de 202",
-    "valor": "Ps. 96,226,631"
+    "nombre": "CBFEs en circulación",
+    "valor": "5,831,682 CBFEs"
    },
    {
-    "nombre": "Resultado integral de financiamiento",
-    "valor": "Ps. (117,758,027)"
+    "nombre": "CBFEs en tesorería",
+    "valor": "44,168,318 CBFEs"
    },
    {
-    "nombre": "Resultado neto del periodo",
-    "valor": "Ps. 2,553,371,547"
-   },
-   {
-    "nombre": "Distribuciones recibidas desde Sociedades Elegibles (total h",
-    "valor": "Ps. 3,191,966,943.08"
-   },
-   {
-    "nombre": "Distribuciones a Tenedores (total histórico)",
-    "valor": "Ps. 2,364,500,000.00"
-   },
-   {
-    "nombre": "Peaje no percibido por AGSA durante la toma (estimado por pe",
-    "valor": "más de 400 millones de pesos"
-   },
-   {
-    "nombre": "Monto total emitido (CBFEs iniciales y adicionales)",
+    "nombre": "Monto total emitido",
     "valor": "Ps. 50,000,000,000.00"
    },
    {
-    "nombre": "Límite máximo de apalancamiento",
-    "valor": "50% del valor contable de los activos del Patrimonio del Fideicomiso"
+    "nombre": "Crédito actual",
+    "valor": "hasta Ps. 2,500,000,000.00"
+   },
+   {
+    "nombre": "Peaje no percibido AGSA (estimado por perito)",
+    "valor": "más de 400 millones de pesos"
+   },
+   {
+    "nombre": "Longitud Libramiento Hermosillo",
+    "valor": "35.2 km en camino abierto y 6.0 km en estructuras y entronques"
+   },
+   {
+    "nombre": "Distribuciones recibidas de Sociedades Elegibles (acumulado)",
+    "valor": "Ps. 3,191,966,943.08"
+   },
+   {
+    "nombre": "Distribuciones a tenedores (acumulado)",
+    "valor": "Ps. 2,364,500,000.00"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Cuarto ejercicio de derechos: 1,457,848 CBFEs suscritos y pagados por Ps. 1,401,356,390 el 28 de abril de 2026.",
-   "Adquisición del 99.9999% de Concesionaria Autopista Libramiento Hermosillo, con 35.2 km en camino abierto y 6.0 km en estructuras y entronques.",
-   "Nuevo contrato de crédito con Banco Multiva por hasta Ps. 2,500,000,000, suscrito el 29 de abril de 2026.",
-   "Distribución a tenedores el 25 de septiembre de 2026 por Ps. 50,000,000, equivalente a Ps. 8.5886436487581 por CBFE.",
-   "Incidente de inejecución 9/2026 resuelto el 22 de julio de 2026: se ordena devolver el dinero indebidamente percibido durante el rescate carretero de AGSA.",
-   "CBFEs en circulación: 5,831,682; CBFEs en tesorería: 44,168,318."
+   "Distribución a tenedores de Ps. 50,000,000 el 25 de septiembre de 2026, Ps. 8.5886436487581 por CBFE.",
+   "El 22 de julio de 2026 se resolvió el incidente de inejecución 9/2026: autoridades deberán devolver el peaje no percibido durante el rescate de AGSA.",
+   "Peaje no percibido por AGSA estimado por perito en más de 400 millones de pesos, aún no devuelto.",
+   "CBFEs en circulación: 5,831,682; en tesorería: 44,168,318.",
+   "Cuarto ejercicio de derechos en abril de 2026: 1,457,848 CBFEs por Ps. 1,401,356,390.",
+   "Crédito actual con Banco Multiva por hasta Ps. 2,500,000,000 suscrito el 29 de abril de 2026."
   ],
-  "resumen": "Fibra Orión reportó un desempeño operativo estable en el tercer trimestre de 2026, con sus activos carreteros y el parque eólico operando conforme a los parámetros técnicos y contractuales previstos. En el trimestre se concretó el cuarto ejercicio de derechos por 1,457,848 CBFEs, con recursos por Ps. 1,401,356,390, y se adquirió el 99.9999% de Concesionaria Autopista Libramiento Hermosillo, además de prepagar el crédito de 2023. Se firmó un nuevo contrato de crédito por hasta Ps. 2,500 millones. Persiste la controversia de AGSA: el 22 de julio de 2026 se resolvió el incidente de inejecución 9/2026 ordenando la devolución de recursos, pero el peaje no percibido, estimado en más de 400 millones de pesos, aún no se ha restituido. El 25 de septiembre de 2026 se distribuyeron Ps. 50,000,000 a tenedores, equivalentes a Ps. 8.5886436487581 por CBFE.",
-  "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_3T_2026-09-30_FORION_4235_1793393295859.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26 Fibra Orión reportó operación estable en sus activos carreteros y eólicos, con mantenimiento y supervisión reforzados. El fideicomiso distribuyó Ps. 50 millones a tenedores el 25 de septiembre de 2026, equivalentes a Ps. 8.5886 por CBFE. En el trimestre se resolvió el incidente de inejecución 9/2026 ordenando devolver el peaje no percibido de AGSA, estimado en más de 400 millones de pesos. La emisora mantiene 5,831,682 CBFEs en circulación y 44,168,318 en tesorería.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_3T_2026-09-30_FORION_4235_1793393295859.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242326,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_4DT_2025-12-31_FORION_4235_1777915893451.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 242125,
+   "num": {
+    "ingresos_mm": 74.0,
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_1T_2026-03-31_FORION_4235_1777576933200.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 246410,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_2T_2026-06-30_FORION_4235_1785524867480.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 250337,
+   "num": {
+    "distribucion_por_cbfi": 8.5886,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/FACTIN/ReporteTrimestral_3T_2026-09-30_FORION_4235_1793393295859.pdf"
+  }
+ ],
  "nombre": "Fibra Orión",
+ "pagos": [
+  {
+   "fecha": "2025-11-06",
+   "monto": 13.959171
+  },
+  {
+   "fecha": "2026-02-06",
+   "monto": 16.004265
+  },
+  {
+   "fecha": "2026-09-24",
+   "monto": 8.588644
+  }
+ ],
  "precio": {
   "fecha": "2026-12-15T13:58",
   "moneda": "MXN",
   "simbolo": "FORION20.MX",
   "valor": 1250.0
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   919.0
+  ],
+  [
+   "2025-12-22",
+   919.0
+  ],
+  [
+   "2025-12-29",
+   964.0
+  ],
+  [
+   "2026-01-05",
+   964.0
+  ],
+  [
+   "2026-01-12",
+   964.0
+  ],
+  [
+   "2026-01-19",
+   964.0
+  ],
+  [
+   "2026-01-26",
+   964.0
+  ],
+  [
+   "2026-02-02",
+   964.0
+  ],
+  [
+   "2026-02-09",
+   964.0
+  ],
+  [
+   "2026-02-16",
+   964.0
+  ],
+  [
+   "2026-02-23",
+   964.0
+  ],
+  [
+   "2026-03-02",
+   960.0
+  ],
+  [
+   "2026-03-09",
+   960.0
+  ],
+  [
+   "2026-03-16",
+   960.0
+  ],
+  [
+   "2026-03-23",
+   960.0
+  ],
+  [
+   "2026-03-30",
+   960.0
+  ],
+  [
+   "2026-04-06",
+   960.0
+  ],
+  [
+   "2026-04-13",
+   960.0
+  ],
+  [
+   "2026-04-20",
+   959.0
+  ],
+  [
+   "2026-04-27",
+   961.25
+  ],
+  [
+   "2026-05-04",
+   961.25
+  ],
+  [
+   "2026-05-11",
+   961.25
+  ],
+  [
+   "2026-05-18",
+   961.25
+  ],
+  [
+   "2026-05-25",
+   961.25
+  ],
+  [
+   "2026-06-01",
+   961.25
+  ],
+  [
+   "2026-06-08",
+   961.25
+  ],
+  [
+   "2026-06-15",
+   961.25
+  ],
+  [
+   "2026-06-22",
+   961.25
+  ],
+  [
+   "2026-06-29",
+   961.25
+  ],
+  [
+   "2026-07-06",
+   961.25
+  ],
+  [
+   "2026-07-13",
+   961.25
+  ],
+  [
+   "2026-07-20",
+   961.25
+  ],
+  [
+   "2026-07-27",
+   961.25
+  ],
+  [
+   "2026-08-03",
+   961.25
+  ],
+  [
+   "2026-08-10",
+   961.25
+  ],
+  [
+   "2026-08-17",
+   961.25
+  ],
+  [
+   "2026-08-24",
+   961.25
+  ],
+  [
+   "2026-08-31",
+   959.0
+  ],
+  [
+   "2026-09-07",
+   959.0
+  ],
+  [
+   "2026-09-14",
+   959.0
+  ],
+  [
+   "2026-09-21",
+   959.0
+  ],
+  [
+   "2026-09-28",
+   959.0
+  ],
+  [
+   "2026-10-05",
+   959.0
+  ],
+  [
+   "2026-10-12",
+   959.0
+  ],
+  [
+   "2026-10-19",
+   959.0
+  ],
+  [
+   "2026-10-26",
+   959.0
+  ],
+  [
+   "2026-11-02",
+   959.0
+  ],
+  [
+   "2026-11-09",
+   959.0
+  ],
+  [
+   "2026-11-16",
+   959.0
+  ],
+  [
+   "2026-11-23",
+   1095.0
+  ],
+  [
+   "2026-11-30",
+   1095.0
+  ],
+  [
+   "2026-12-07",
+   1095.0
+  ],
+  [
+   "2026-12-14",
+   1250.0
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 2,
+  "pct": 1.97,
+  "suma_12m": 24.5929
+ },
  "serie": "20",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": 36.0
 }

@@ -3,6 +3,7 @@
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-03T11:45",
    "id": 205860,
    "importante": false,
@@ -15,12 +16,15 @@
     "Se propondrá modificar el Contrato de Fideicomiso, entre otros, para precisar términos de liberación de tesorería de los Certificados por Desempeño y la aprobación y presentación de estados financieros anuales auditados."
    ],
    "resumen": "Fiemex convoca a los tenedores de los certificados bursátiles fiduciarios de inversión en energía e infraestructura \"FIEMEX 25D\" y \"FIEMEX 25-2D\" a una asamblea el 17 de diciembre de 2026 a las 16:30 horas en las oficinas del Representante Común. La agenda incluye el informe del Administrador al tercer trimestre de 2026, los estados financieros auditados de 2025, la designación de un miembro independiente del Comité Técnico y posibles modificaciones al Contrato de Fideicomiso.",
+   "rutina": false,
+   "titular": "Convocan asamblea de tenedores el 17 de diciembre de 2026",
    "titulo": "CONVOCATORIA ASAMBLEA DE TENEDORES DE LOS CERTIFICADOS BURSÁTILES FIDUCIARIOS DE INVERSIÓN EN ENERGÍA E INFRAESTRUCTURA IDENTIFICADOS CON LAS CLAVES DE PIZARRA \"FIEMEX 25D\" Y \"FIEMEX 25-2D\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122198_FIEMEX_2026_122198-261203-f2112a04_1796319905035.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-31T06:29",
    "id": 204780,
    "importante": false,
@@ -33,6 +37,8 @@
     "No se mencionan distribuciones, ofertas de CBFIs, adquisiciones ni resultados trimestrales"
    ],
    "resumen": "FIEMEX (Fibra E de energía) publicó su Informe de Sostenibilidad 2025, difundido el 31 de julio de 2026. El aviso no contiene cifras financieras ni operativas legibles en el texto, solo la referencia al reporte de sostenibilidad.",
+   "rutina": false,
+   "titular": "Publican Informe de Sostenibilidad 2025 sin cifras financieras",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/_FIEMEX_2025_120222-260731-49cedc98.html"
   }
@@ -41,65 +47,123 @@
  "capitalizacion": null,
  "cbfis": 43608448,
  "clave": "FIEMEX",
+ "desc_nav": null,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
-  "datos": {
-   "propiedades": "12 centrales de ciclo combinado y 1 central eólica"
-  },
+  "datos": {},
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205565,
+  "en_corto": "Fibra FIEMEX reporta pérdida integral de USD$135,001 y distribuciones de reembolso de capital en marzo de 2026.",
   "fecha": "2026-10-29T10:18",
+  "num": {
+   "moneda": "USD"
+  },
   "otros": [
    {
-    "nombre": "Pérdida integral al 30 de septiembre de 2026",
+    "nombre": "Pérdida integral",
     "valor": "USD$135,001"
    },
    {
-    "nombre": "Deuda adicional contratada (Financiamiento CAPEX)",
+    "nombre": "Financiamiento CAPEX",
     "valor": "USD$300,000"
    },
    {
-    "nombre": "Línea de crédito contingente (Financiamiento Capex LC)",
-    "valor": "hasta USD$100,000"
+    "nombre": "Línea de crédito contingente",
+    "valor": "USD$100,000"
    },
    {
-    "nombre": "Distribución FIEMEX 25-2D (reembolso de capital)",
-    "valor": "USD$64,099"
-   },
-   {
-    "nombre": "Distribución FIEMEX 25D (reembolso de capital)",
-    "valor": "USD$68,856"
-   },
-   {
-    "nombre": "Pago de Iberdrola al fideicomiso por defectos físicos",
+    "nombre": "Pago de Iberdrola por reclamaciones",
     "valor": "USD$111,000"
    },
    {
     "nombre": "Pago de Enertek a Iberdrola por controversias PPAs",
-    "valor": "USD$8,006,582.64 más IVA"
+    "valor": "USD$8,006,582.64"
    },
    {
     "nombre": "Pago de MDN a Iberdrola por controversias PPAs",
-    "valor": "USD$27,993,417.36 más IVA"
+    "valor": "USD$27,993,417.36"
+   },
+   {
+    "nombre": "Multa MDN pagada",
+    "valor": "MXN$17,376,000"
+   },
+   {
+    "nombre": "Participación de mercado en generación eléctrica",
+    "valor": "15%"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "El 30 de enero de 2026 el fideicomiso incurrió en deuda adicional por USD$300,000 para CAPEX y capital de trabajo.",
-   "El 15 de junio de 2026 se celebró una línea de crédito contingente por hasta USD$100,000 para cartas de crédito stand-by, sin disposiciones al 30 de septiembre de 2026.",
-   "El 13 de marzo de 2026 se pagó una distribución por reembolso de capital: USD$64,099 (FIEMEX 25-2D) y USD$68,856 (FIEMEX 25D).",
-   "Iberdrola pagó USD$111,000 al fideicomiso por reclamaciones de defectos físicos de activos adquiridos.",
-   "Enertek y MDN pagaron a Iberdrola USD$8,006,582.64 y USD$27,993,417.36, respectivamente, más IVA, por controversias de PPAs.",
-   "La multa de MDN se resolvió con una nueva resolución de la CNE por MXN$17,376,000, pagada en junio de 2026, concluyendo el asunto."
+   "Distribución de reembolso de capital el 13 de marzo de 2026: USD$64,099 para FIEMEX 25-2D y USD$68,856 para FIEMEX 25D.",
+   "Acuerdos con Iberdrola: pago de USD$111,000 al fideicomiso por defectos físicos de activos; Enertek y MDN pagaron USD$8,006,582.64 y USD$27,993,417.36 por controversias de PPAs.",
+   "Financiamiento CAPEX por USD$300,000 contratado el 30 de enero de 2026.",
+   "Línea de crédito contingente por hasta USD$100,000 firmada el 15 de junio de 2026, sin disposiciones al 30 de septiembre.",
+   "Pérdida integral de USD$135,001 al 30 de septiembre de 2026.",
+   "Multa MDN reducida a MXN$17,376,000 y pagada en junio de 2026, asunto concluido."
   ],
-  "resumen": "Fibra FIEMEX, Fibra E de energía, reporta el periodo enero-septiembre de 2026 con una pérdida integral de USD$135,001. En el trimestre destacan la contratación de deuda adicional por USD$300,000 para CAPEX y capital de trabajo, y una línea de crédito contingente por hasta USD$100,000 para cartas de crédito stand-by, sin disposiciones al cierre. Se realizó una distribución de efectivo por reembolso de capital el 13 de marzo de 2026: USD$64,099 para FIEMEX 25-2D y USD$68,856 para FIEMEX 25D. Se firmaron acuerdos con Iberdrola que incluyeron un pago de USD$111,000 al fideicomiso y pagos de Enertek y MDN a Iberdrola por controversias de PPAs. La multa de MDN quedó concluida tras pagarse MXN$17,376,000 en junio de 2026.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_3_121670-261029-a2dc7ec2_1793290704519.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el trimestre, Fibra FIEMEX no reporta ingresos ni indicadores operativos. Se realizó una distribución de reembolso de capital el 13 de marzo de 2026 por USD$64,099 (serie 25-2D) y USD$68,856 (serie 25D). Se firmaron acuerdos con Iberdrola: pago de USD$111,000 por reclamaciones y pagos de Enertek y MDN por controversias de PPAs. Se contrató deuda adicional por USD$300,000 y una línea de crédito contingente por USD$100,000. Al 30 de septiembre de 2026 se generó una pérdida integral de USD$135,001.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_3_121670-261029-a2dc7ec2_1793290704519.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203375,
+   "num": {
+    "moneda": "USD"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2025_4D_117454-260506-7bb77805_1778092112834.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203907,
+   "num": {
+    "moneda": "USD"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_1_117727-260609-1505eaf0_1781027563565.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204730,
+   "num": {
+    "moneda": "USD"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_2_120127-260731-e4dc9695_1785519543991.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205565,
+   "num": {
+    "moneda": "USD"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIEMEX-5561_2026_3_121670-261029-a2dc7ec2_1793290704519.pdf"
+  }
+ ],
  "nombre": "Fiemex",
+ "pagos": [],
  "precio": null,
+ "precios": [],
  "rendimiento": null,
  "serie": "25-2D",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Fibra E (energía)"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Fibra E (energía)",
+ "v_avisos": 2,
+ "var_1a": null
 }

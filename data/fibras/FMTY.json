@@ -3,6 +3,7 @@
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-08T18:05",
    "id": 205900,
    "importante": false,
@@ -15,12 +16,15 @@
     "CBFIs con clave de pizarra FMTY 14; Fibra Mty es administrada internamente por Administrador Fibra Mty, S.C."
    ],
    "resumen": "Fibra Mty informó que extendió su contrato de formación de mercado con BTG Pactual Casa de Bolsa, S.A. de C.V., el cual estará vigente hasta el 9 de diciembre de 2027. La medida busca mejorar la bursatilidad y liquidez de sus CBFIs (clave FMTY 14).",
+   "rutina": false,
+   "titular": "Extiende contrato de formador de mercado hasta diciembre de 2027",
    "titulo": "FIBRA MTY ANUNCIA EXTENSIÓN DEL CONTRATO DE FORMADOR DE MERCADO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122247_FMTY_2026_122247-261208-51b912ac_1796774716503.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-07T15:01",
    "id": 205879,
    "importante": false,
@@ -33,12 +37,15 @@
     "El pago se realizará a través de las oficinas del Indeval en Paseo de la Reforma No. 255, piso 3, Ciudad de México, mediante su sistema electrónico de transferencia."
    ],
    "resumen": "Fibra Mty informó que tiene la intención de realizar la amortización anticipada total voluntaria de sus certificados bursátiles fiduciarios de largo plazo con clave de pizarra \"FMTY 20D\", cuyo saldo principal es de 215 millones de dólares, el próximo 15 de diciembre de 2026. La amortización se hará a valor nominal más los intereses ordinarios devengados a esa fecha, conforme a lo previsto en el Título de la Emisión.",
+   "rutina": false,
+   "titular": "Amortizará anticipadamente CEBURES FMTY 20D por 215 millones de dólares",
    "titulo": "FIBRA MTY ANUNCIA LA AMORTIZACIÓN ANTICIPADA TOTAL VOLUNTARIA DE SUS CEBURES CON CLAVE DE PIZARRA \"FMTY 20D\" POR UN MONTO DE 215 MILLONES DE DÓLARES",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122221_FMTY_2026_122221-261207-626ed829_1796677299181.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-27T15:26",
    "id": 205829,
    "importante": true,
@@ -51,12 +58,15 @@
     "La venta da seguimiento a los eventos relevantes publicados el 20 de agosto de 2025 y el 23 de diciembre de 2025."
    ],
    "resumen": "Fibra Mty concluyó la venta de dos inmuebles de oficinas en Monterrey y un portafolio comercial de cinco propiedades en Chihuahua, por un precio total de 911.4 millones de pesos más IVA. La operación está en línea con el valor razonable de mercado al 3T26 y forma parte de las acciones para optimizar el portafolio.",
+   "rutina": false,
+   "titular": "Concluye venta de siete inmuebles por 911.4 millones de pesos",
    "titulo": "FIBRA MTY CONCLUYE EXITOSAMENTE LA VENTA DE DOS INMUEBLES DE OFICINAS Y UN PORTAFOLIO COMERCIAL POR APROXIMADAMENTE 910 MILLONES DE PESOS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122153_FMTY_2026_122153-261127-47c53ef0_1795814779052.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-18T17:53",
    "id": 205776,
    "importante": false,
@@ -69,12 +79,15 @@
     "Fibra Mty señala que ambas operaciones cumplen con sus Lineamientos de Apalancamiento aplicables."
    ],
    "resumen": "Fibra Mty concretó dos financiamientos quirografarios por un monto principal conjunto de US$825 millones para extender el perfil de vencimientos de su deuda y reducir su costo financiero. Las operaciones implican disposiciones por US$535 millones para sustituir deuda existente en mejores condiciones, lo que busca mayor generación de flujo para los inversionistas.",
+   "rutina": false,
+   "titular": "Celebra dos créditos por 825 millones de dólares",
    "titulo": "\"FIBRA MTY ANUNCIA MEJORA EN LAS CONDICIONES DE SU DEUDA MEDIANTE LA CELEBRACIÓN DE DOS CRÉDITOS POR UN MONTO TOTAL DE US$ 825 MILLONES DE DÓLARES\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121997_FMTY_2026_121997-261118-5e24f264_1795046011471.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-13T15:26",
    "id": 205754,
    "importante": true,
@@ -87,12 +100,15 @@
     "Términos y condiciones informados previamente el 19 de octubre de 2026"
    ],
    "resumen": "Fibra Mty concluyó exitosamente la adquisición de un portafolio industrial en Santa Catarina, Nuevo León, por un monto aproximado de 22 millones de dólares. La operación fue liquidada con recursos de la caja y se realizó en los términos informados el 19 de octubre de 2026.",
+   "rutina": false,
+   "titular": "Concluye adquisición de portafolio industrial por 22 millones de dólares",
    "titulo": "FIBRA MTY ANUNCIA QUE HA CONCLUIDO EXITOSAMENTE LA ADQUISICIÓN DE UN PORTAFOLIO INDUSTRIAL EN NUEVO LEÓN, POR UN MONTO APROXIMADO DE 22 MILLONES DE DÓLARES",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121972_FMTY_2026_121972-261113-f902bc28_1794605216260.pdf"
   },
   {
    "categoria": "calificacion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-11T15:18",
    "id": 205724,
    "importante": false,
@@ -105,12 +121,15 @@
     "El aviso fue publicado el 11 de noviembre de 2026 a través de Banco Invex como fiduciario del fideicomiso F/2157 (clave FMTY 14)."
    ],
    "resumen": "Fitch Ratings subió la calificación crediticia corporativa en escala global de Fibra Mty de BBB- a BBB con perspectiva estable. La mejora se atribuye al fortalecimiento del perfil crediticio tras concluir la segunda oferta pública de CBFIs de Fibra Macquarie, con una participación de 98.12%, y concretar la internalización de su administración.",
+   "rutina": false,
+   "titular": "Fitch sube calificación crediticia de BBB- a BBB",
    "titulo": "FITCH INCREMENTA CALIFICACIÓN CREDITICIA CORPORATIVA EN ESCALA GLOBAL DE FIBRA MTY DE BBB- A BBB",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121930_FMTY_2026_121930-261111-a3c135da_1794431929535.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-04T14:39",
    "id": 205683,
    "importante": true,
@@ -123,12 +142,15 @@
     "Se firmó un contrato de prestación de servicios de transición e integración con MAM para apoyo durante el período de transición."
    ],
    "resumen": "Fibra Mty informó que el 4 de noviembre de 2026 cerró la operación del Contrato de Internalización con Macquarie Asset Management México (MAM) y Macquarie Infrastructure and Real Assets Holdings Pty Limited, al haberse cumplido todas las condiciones suspensivas. Con ello, Fibra Mty asume plenamente la administración de Fibra Macquarie México (BMV: FIBRAMQ) y MAM renunció como administrador de ésta.",
+   "rutina": false,
+   "titular": "Cierra acuerdo de internalización de administración de Fibra Macquarie",
    "titulo": "FIBRA MTY INFORMA SOBRE EL CIERRE DEL ACUERDO PARA LA INTERNALIZACIÓN DE LA ADMINISTRACIÓN DE FIBRA MACQUARIE",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121869_FMTY_2026_121869-261104-535a3d93_1793824744183.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-03T14:10",
    "id": 205666,
    "importante": true,
@@ -141,15 +163,20 @@
     "El anuncio de la consumación se publicó el 3 de noviembre de 2026; el documento no menciona precio ni monto de la operación."
    ],
    "resumen": "Fibra Mty informó que se consumó exitosamente la Segunda OPA de adquisición y suscripción recíproca sobre los CBFIs de Fibra Macquarie México que aún no poseía, tras cumplirse todas las condiciones. Con las cartas de aceptación recibidas, Fibra Mty elevó su participación en Fibra Macquarie a 98.12% de los CBFIs en circulación.",
+   "rutina": false,
+   "titular": "Consuma segunda OPA y eleva participación a 98.12% en Fibra Macquarie",
    "titulo": "FIBRA MTY ANUNCIA LA CONSUMACIÓN EXITOSA DE LA SEGUNDA OFERTA PÚBLICA DE ADQUISICIÓN POR LOS CBFls DE FIBRA MACQUARIE MÉXICO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121848_FMTY_2026_121848-261103-8999a0e6_1793736619125.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 84301870137,
+ "capitalizacion": 84861170844,
  "cbfis": 5084551878,
  "clave": "FMTY",
+ "desc_nav": 23.0,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "affo": "Ps. 1,026.2 millones",
@@ -165,25 +192,47 @@
    "ocupacion": "93.9%",
    "plazo_contratos": "3.9 años",
    "propiedades": "382",
-   "renta_promedio": "US$6.7 en naves industriales",
+   "renta_promedio": "US$6.7 por m2 en naves industriales",
    "valor_propiedades": "Ps. 102,361.4 millones"
   },
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.2124,
   "doc_id": 205648,
+  "en_corto": "Fibra Mty consolida Fibra Macquarie: ingresos crecen 124.1% y lanza segunda OPA para internalizar administración.",
   "fecha": "2026-10-30T15:04",
+  "num": {
+   "affo_mm": 1026.2,
+   "area_m2": 5577288.0,
+   "distribucion_por_cbfi": 0.2124,
+   "ffo_mm": 1175.6,
+   "ingresos_mm": 1881.3,
+   "ltv_pct": 33.4,
+   "moneda": "MXN",
+   "nav_por_cbfi": 13.57,
+   "noi_mm": 1618.7,
+   "ocupacion_pct": 93.9,
+   "propiedades": 382.0
+  },
   "otros": [
    {
-    "nombre": "CBFIs en circulación",
-    "valor": "4,804,828.304 miles"
+    "nombre": "UAFIDA ajustada",
+    "valor": "Ps. 1,461.9 millones"
+   },
+   {
+    "nombre": "Margen UAFIDA ajustada",
+    "valor": "77.7%"
+   },
+   {
+    "nombre": "Tasa de interés promedio ponderada de la deuda",
+    "valor": "5.2%"
+   },
+   {
+    "nombre": "Plazo promedio de la deuda",
+    "valor": "3.2 años"
    },
    {
     "nombre": "Actividad de arrendamiento industrial",
     "valor": "237,354 m2"
-   },
-   {
-    "nombre": "Plazo promedio de arrendamiento industrial",
-    "valor": "3.5 años"
    },
    {
     "nombre": "Lease spreads en renovaciones industriales",
@@ -194,43 +243,447 @@
     "valor": "1,210,765 m2"
    },
    {
-    "nombre": "Reserva territorial potencial Fibra Macquarie",
-    "valor": "aproximadamente 765,200 m2"
-   },
-   {
-    "nombre": "Tasa de retención de ingresos",
-    "valor": "84.1%"
-   },
-   {
-    "nombre": "CAPEX en propiedades de inversión (9M26)",
-    "valor": "Ps. 410.2 millones"
+    "nombre": "CBFIs en circulación",
+    "valor": "4,804,828.304 miles"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Adquisición del 80.69% de Fibra Macquarie el 29 de mayo de 2026, consolidando 246 propiedades industriales y 8 comerciales.",
-   "Lanzamiento de la segunda OPA por hasta el 100% de los CBFIs restantes de Fibra Macquarie, ofreciendo 3.20 CBFIs de Fibra Mty o Ps. 44.00 en efectivo por CBFI.",
-   "Ingresos totales de Ps. 1,881.3 millones, un incremento de 124.1% respecto al 3T25.",
-   "Margen de ION de 86.0% y margen de UAFIDA ajustada de 77.7%, afectados por la consolidación de Fibra Macquarie; excluyendo este efecto, los márgenes serían 90.5% y 82.4%.",
-   "Distribución total de Ps. 1,020.7 millones, equivalente a Ps. 0.2124 por CBFI, incluyendo el 100% del AFFO de Fibra Mty y el 98.6% del AFFO de Fibra Macquarie.",
-   "Nivel de endeudamiento de 33.4%, dentro del rango objetivo de 25%-35%, con una tasa de interés promedio ponderada de 5.2% y plazo promedio de 3.2 años."
+   "Adquisición del 80.69% de Fibra Macquarie concluida el 29 de mayo de 2026; participación total al 81.38% al cierre del trimestre.",
+   "Lanzamiento de la segunda OPA por el 100% de los CBFIs restantes de Fibra Macquarie, ofreciendo 3.20 CBFIs de Fibra Mty o Ps. 44.00 en efectivo por CBFI.",
+   "Ingresos totales de Ps. 1,881.3 millones, 124.1% superiores al 3T25; ION de Ps. 1,618.7 millones (+110.2%).",
+   "FFO de Ps. 1,175.6 millones (+84.2%) y AFFO de Ps. 1,026.2 millones (+66.8%).",
+   "Distribución del trimestre de Ps. 1,020.7 millones, equivalente a Ps. 0.2124 por CBFI.",
+   "Portafolio de 382 propiedades con ABR de 5,577,288 m2 y ocupación de 93.9%; nivel de endeudamiento de 33.4%."
   ],
-  "resumen": "Fibra Mty cerró el 3T26 con un crecimiento significativo tras la adquisición del control de Fibra Macquarie, consolidando su portafolio a 382 propiedades y un ABR de 5,577,288 m2. Los ingresos totales alcanzaron Ps. 1,881.3 millones, un aumento de 124.1% anual, mientras que el ION y la UAFIDA ajustada crecieron 110.2% y 106.1%, respectivamente. La ocupación se ubicó en 93.9%, y se lanzó una segunda OPA por el resto de Fibra Macquarie para avanzar en la internalización de su administración. El nivel de endeudamiento subió a 33.4% y se distribuyeron Ps. 1,020.7 millones, equivalentes a Ps. 0.2124 por CBFI.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_3_121817-261030-d9d85f65_1793394273429.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "El 3T26 incorpora por primera vez los resultados de Fibra Macquarie tras adquirir el 80.69% en mayo de 2026, lo que impulsó los ingresos totales a Ps. 1,881.3 millones (+124.1% anual). El ION y la UAFIDA ajustada crecieron 110.2% y 106.1%, respectivamente, aunque los márgenes se diluyeron por la consolidación. El FFO y AFFO aumentaron 84.2% y 66.8%, y se distribuirán Ps. 1,020.7 millones (Ps. 0.2124 por CBFI). La ocupación del portafolio integrado se ubicó en 93.9% y el nivel de endeudamiento en 33.4%.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_3_121817-261030-d9d85f65_1793394273429.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 202126,
+   "num": {
+    "affo_mm": 597.2,
+    "area_m2": 2050396.0,
+    "distribucion_por_cbfi": 0.245,
+    "ffo_mm": 627.0,
+    "ingresos_mm": 831.3,
+    "ltv_pct": 26.4,
+    "moneda": "MXN",
+    "nav_por_cbfi": 12.6,
+    "noi_mm": 768.6,
+    "ocupacion_pct": 96.6,
+    "propiedades": 118.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2025_4D_111390-260218-6b55f3a5_1771449378341.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203159,
+   "num": {
+    "affo_mm": 613.0,
+    "area_m2": 2138593.0,
+    "distribucion_por_cbfi": 0.232,
+    "ffo_mm": 619.4,
+    "ingresos_mm": 812.3,
+    "ltv_pct": 22.7,
+    "moneda": "MXN",
+    "nav_por_cbfi": 12.6,
+    "noi_mm": 748.8,
+    "ocupacion_pct": 96.6,
+    "propiedades": 120.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_1_113185-260430-197ecba7_1777556825838.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204745,
+   "num": {
+    "affo_mm": 834.471,
+    "area_m2": 5576600.0,
+    "distribucion_por_cbfi": 0.2278,
+    "ffo_mm": 891.909,
+    "ingresos_mm": 1197.569,
+    "ltv_pct": 32.8,
+    "moneda": "MXN",
+    "nav_por_cbfi": 13.27,
+    "noi_mm": 1060.023,
+    "ocupacion_pct": 93.9,
+    "propiedades": 383.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_2_120164-260731-a1472b3b_1785529824821.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205648,
+   "num": {
+    "affo_mm": 1026.2,
+    "area_m2": 5577288.0,
+    "distribucion_por_cbfi": 0.2124,
+    "ffo_mm": 1175.6,
+    "ingresos_mm": 1881.3,
+    "ltv_pct": 33.4,
+    "moneda": "MXN",
+    "nav_por_cbfi": 13.57,
+    "noi_mm": 1618.7,
+    "ocupacion_pct": 93.9,
+    "propiedades": 382.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FMTY_2026_3_121817-261030-d9d85f65_1793394273429.pdf"
+  }
+ ],
  "nombre": "Fibra Mty",
+ "pagos": [
+  {
+   "fecha": "2024-12-26",
+   "monto": 0.08296
+  },
+  {
+   "fecha": "2025-01-30",
+   "monto": 0.085773
+  },
+  {
+   "fecha": "2025-02-27",
+   "monto": 0.085719
+  },
+  {
+   "fecha": "2025-03-11",
+   "monto": 0.085719
+  },
+  {
+   "fecha": "2025-04-29",
+   "monto": 0.089173
+  },
+  {
+   "fecha": "2025-05-29",
+   "monto": 0.089078
+  },
+  {
+   "fecha": "2025-07-03",
+   "monto": 0.088751
+  },
+  {
+   "fecha": "2025-07-30",
+   "monto": 0.086303
+  },
+  {
+   "fecha": "2025-08-28",
+   "monto": 0.086303
+  },
+  {
+   "fecha": "2025-09-25",
+   "monto": 0.086112
+  },
+  {
+   "fecha": "2025-10-30",
+   "monto": 0.084112
+  },
+  {
+   "fecha": "2025-11-27",
+   "monto": 0.084112
+  },
+  {
+   "fecha": "2025-12-24",
+   "monto": 0.084078
+  },
+  {
+   "fecha": "2026-01-29",
+   "monto": 0.08163
+  },
+  {
+   "fecha": "2026-02-26",
+   "monto": 0.081398
+  },
+  {
+   "fecha": "2026-03-05",
+   "monto": 0.2098
+  },
+  {
+   "fecha": "2026-06-17",
+   "monto": 0.127402
+  },
+  {
+   "fecha": "2026-07-30",
+   "monto": 0.075922
+  },
+  {
+   "fecha": "2026-08-27",
+   "monto": 0.075922
+  },
+  {
+   "fecha": "2026-09-24",
+   "monto": 0.075922
+  },
+  {
+   "fecha": "2026-10-29",
+   "monto": 0.070812
+  },
+  {
+   "fecha": "2026-11-27",
+   "monto": 0.066917
+  },
+  {
+   "fecha": "2026-12-17",
+   "monto": 0.066917
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.58
+  "valor": 16.69
  },
+ "precios": [
+  [
+   "2025-12-15",
+   14.86
+  ],
+  [
+   "2025-12-22",
+   15.35
+  ],
+  [
+   "2025-12-29",
+   15.6
+  ],
+  [
+   "2026-01-05",
+   15.72
+  ],
+  [
+   "2026-01-12",
+   15.25
+  ],
+  [
+   "2026-01-19",
+   15.04
+  ],
+  [
+   "2026-01-26",
+   14.88
+  ],
+  [
+   "2026-02-02",
+   14.0
+  ],
+  [
+   "2026-02-09",
+   14.86
+  ],
+  [
+   "2026-02-16",
+   15.3
+  ],
+  [
+   "2026-02-23",
+   14.72
+  ],
+  [
+   "2026-03-02",
+   14.46
+  ],
+  [
+   "2026-03-09",
+   14.38
+  ],
+  [
+   "2026-03-16",
+   13.92
+  ],
+  [
+   "2026-03-23",
+   14.74
+  ],
+  [
+   "2026-03-30",
+   15.16
+  ],
+  [
+   "2026-04-06",
+   15.55
+  ],
+  [
+   "2026-04-13",
+   15.8
+  ],
+  [
+   "2026-04-20",
+   15.79
+  ],
+  [
+   "2026-04-27",
+   15.1
+  ],
+  [
+   "2026-05-04",
+   14.86
+  ],
+  [
+   "2026-05-11",
+   14.44
+  ],
+  [
+   "2026-05-18",
+   14.73
+  ],
+  [
+   "2026-05-25",
+   14.11
+  ],
+  [
+   "2026-06-01",
+   14.42
+  ],
+  [
+   "2026-06-08",
+   14.22
+  ],
+  [
+   "2026-06-15",
+   14.05
+  ],
+  [
+   "2026-06-22",
+   14.36
+  ],
+  [
+   "2026-06-29",
+   14.69
+  ],
+  [
+   "2026-07-06",
+   14.85
+  ],
+  [
+   "2026-07-13",
+   14.89
+  ],
+  [
+   "2026-07-20",
+   14.85
+  ],
+  [
+   "2026-07-27",
+   14.97
+  ],
+  [
+   "2026-08-03",
+   14.29
+  ],
+  [
+   "2026-08-10",
+   14.12
+  ],
+  [
+   "2026-08-17",
+   14.57
+  ],
+  [
+   "2026-08-24",
+   14.32
+  ],
+  [
+   "2026-08-31",
+   14.16
+  ],
+  [
+   "2026-09-07",
+   14.3
+  ],
+  [
+   "2026-09-14",
+   14.11
+  ],
+  [
+   "2026-09-21",
+   14.21
+  ],
+  [
+   "2026-09-28",
+   14.26
+  ],
+  [
+   "2026-10-05",
+   14.2
+  ],
+  [
+   "2026-10-12",
+   14.3
+  ],
+  [
+   "2026-10-19",
+   14.69
+  ],
+  [
+   "2026-10-26",
+   15.33
+  ],
+  [
+   "2026-11-02",
+   16.15
+  ],
+  [
+   "2026-11-09",
+   16.09
+  ],
+  [
+   "2026-11-16",
+   16.75
+  ],
+  [
+   "2026-11-23",
+   16.88
+  ],
+  [
+   "2026-11-30",
+   16.7
+  ],
+  [
+   "2026-12-07",
+   16.56
+  ],
+  [
+   "2026-12-14",
+   16.58
+  ],
+  [
+   "2026-12-21",
+   16.69
+  ]
+ ],
  "rendimiento": {
-  "anualizado": 0.8496,
-  "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 5.12
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 11,
+  "pct": 6.09,
+  "suma_12m": 1.0167
  },
  "serie": "14",
  "sitio": "http://www.fibramty.com/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": -6.8,
+  "ffo_mm": 31.8,
+  "ingresos_mm": 57.1,
+  "ltv_pct": 0.6,
+  "nav_por_cbfi": 2.3,
+  "noi_mm": 52.7,
+  "ocupacion_pct": 0.0
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 12.3
 }

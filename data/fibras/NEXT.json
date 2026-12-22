@@ -3,6 +3,7 @@
   {
    "categoria": "asamblea",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-30T19:15",
    "id": 205661,
    "importante": false,
@@ -15,6 +16,8 @@
     "La reestructura depende de negociaciones con propietarios de inmuebles en proceso de adquisición competitivo y confidencial en el Estado de México, Ciudad de México, Nuevo León, Chihuahua, Querétaro, Guanajuato, Saltillo, Tijuana y Jalisco,"
    ],
    "resumen": "Fibra Next informó que el material para votar en su asamblea del 9 de noviembre de 2026 ya está disponible en su página de internet. También avisó que difiere la publicación de la declaración de información sobre una posible reestructura societaria, porque aún no cuenta con la información operativa, contable y financiera necesaria.",
+   "rutina": false,
+   "titular": "Material de asamblea disponible; difiere declaración de reestructura",
    "titulo": "FIBRA NEXT INFORMA RESPECTO AL MATERIAL DISPONIBLE PARA SU PRÓXIMA ASAMBLEA",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121838_NEXT_2026_121838-261030-96a61903_1793409315014.pdf"
   },
@@ -28,12 +31,14 @@
    "ms": 1793107498522,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121499_NEXT_2026_121499-261027-92395850_1793107498522.pdf"
   },
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-26T07:27",
    "id": 205423,
    "importante": false,
@@ -46,12 +51,15 @@
     "Calificaciones Baa3 por Moody's y BBB- por Fitch; el plazo promedio de los bonos en dólares pasa de 12 a 15 años y el de la deuda total de 8 a 10 años (proforma 2T26)."
    ],
    "resumen": "Fibra NEXT concluyó el intercambio de US$1.1 mil millones de notas senior existentes por dos nuevas series de Notas Senior Vinculadas a la Sustentabilidad con vencimiento en 2036 y 2056. La operación no implicó recursos nuevos ni mayor endeudamiento; al contrario, la deuda total se reduce en aproximadamente US$20 millones y el plazo promedio de la deuda se extiende.",
+   "rutina": false,
+   "titular": "Concluye intercambio de US$1.1 mil millones en notas senior",
    "titulo": "INTERCAMBIO DE BONOS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121447_NEXT_2026_121447-261026-454d8a9f_1793021246016.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-02T07:35",
    "id": 205203,
    "importante": true,
@@ -64,12 +72,15 @@
     "Se estima un ingreso neto operativo anual de aproximadamente $1,035 millones de pesos una vez estabilizados los activos en 12 a 18 meses, equivalente a un rendimiento aproximado de 9.0% sobre la inversión total."
    ],
    "resumen": "Fibra Next anunció la adquisición de 2 inmuebles industriales Clase A en el Estado de México denominados \"Saturno\", con una inversión total estimada de $11,550 millones de pesos. La operación se pagará con una mezcla de CBFIs (~35%), asunción de deuda por aproximadamente $3,720 millones y efectivo, y los activos se consolidarán a partir del cuarto trimestre de 2026.",
+   "rutina": false,
+   "titular": "Adquiere Saturno por $11,550 millones en Estado de México",
    "titulo": "FIBRA NEXT ADQUIERE LAS PROPIEDADES DENOMINADAS SATURNO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121050_NEXT_2026_121050-261002-c24ce4d2_1790948142226.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-19T12:57",
    "id": 204903,
    "importante": false,
@@ -82,12 +93,15 @@
     "Sus funciones incluirán colocaciones de capital y emisiones de deuda, gestión de la estructura de capital y del perfil de vencimientos, y la comunicación con el mercado; es Ingeniero Industrial por la Universidad Iberoamericana."
    ],
    "resumen": "Fibra NEXT informó el nombramiento de Alexander Oechler como Director de Mercado de Capitales y Relación con Inversionistas, con efectos a partir del 17 de agosto de 2026 y reportando directamente al Director General. Oechler apoyará la estrategia de mercado de capitales, colocaciones de capital, emisiones de deuda y la relación con inversionistas.",
+   "rutina": false,
+   "titular": "Nombra director de Mercado de Capitales y Relación con Inversionistas",
    "titulo": "FIBRA NEXT INFORMA SOBRE INCORPORACIÓN DE DIRECTOR DE MERCADOS DE CAPITALES Y RELACIÓN CON INVERSIONISTAS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120417_NEXT_2026_120417-260819-81befa63_1787165842079.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-13T17:54",
    "id": 204874,
    "importante": false,
@@ -100,12 +114,21 @@
     "Su experiencia incluye fideicomisos, joint ventures, CKDs y autorizaciones ante la CNBV y la CNA, entre otras."
    ],
    "resumen": "Fibra NEXT informó la incorporación de Jhovany Alfan Galvan como Director Jurídico (CLO) a partir del 1 de agosto. El directivo cuenta con más de 15 años de experiencia en el sector inmobiliario, con énfasis en fusiones y adquisiciones, financiamientos y derecho bursátil.",
+   "rutina": false,
+   "titular": "Incorpora a Jhovany Alfan Galvan como Director Jurídico",
    "titulo": "FIBRA NEXT INFORMA SOBRE INCORPORACION DE DIRECTOR JURIDICO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120368_NEXT_2026_120368-260813-700ef34b_1786665242239.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": null,
+    "monto": "Ps. $1.5455 por CBFI",
+    "monto_num": 1.5455,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-27T15:12",
    "id": 204511,
    "importante": true,
@@ -118,12 +141,15 @@
     "Ocupación del portafolio operativo de 97.8%, caja de aproximadamente Ps. $5,440 millones y LTV de 33.1% al cierre del trimestre."
    ],
    "resumen": "Fibra NEXT reportó resultados del segundo trimestre de 2026 con crecimiento en ingresos, NOI, EBITDA y AFFO, y anunció una distribución trimestral equivalente al 100% del AFFO. También informó el cierre de adquisiciones y la aprobación de una nueva compra, con lo que comprometió el 100% de los recursos de su oferta pública inicial y subsecuente.",
+   "rutina": false,
+   "titular": "Resultados 2T26 y distribución de $1.5455 por CBFI",
    "titulo": "FIBRA NEXT SUPLEMENTO INFORMATIVO 2T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119728_NEXT_2026_119728-260727-4a8899e5_1785186765911.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-30T14:17",
    "id": 204038,
    "importante": true,
@@ -136,80 +162,427 @@
     "Con esta adquisición y las anunciadas previamente, NEXT habrá invertido la totalidad de los recursos obtenidos en su oferta pública inicial y en su oferta pública subsecuente."
    ],
    "resumen": "El Comité Técnico de Fibra NEXT aprobó, con opinión favorable del Comité de Prácticas, la adquisición del Portafolio Saturno, integrado por dos propiedades industriales en el Área Metropolitana de la Ciudad de México. El pago podrá realizarse en efectivo, CBFIs o una combinación de ambos.",
+   "rutina": false,
+   "titular": "Aprueba adquisición del Portafolio Saturno",
    "titulo": "FIBRA NEXT INFORMA SOBRE LA APROBACIÓN DE SUS ÓRGANOS DE GOBIERNO PARA LA ADQUISICIÓN DEL PORTAFOLIO SATURNO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119168_NEXT_2026_119168-260630-057327ce_1782850643671.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 41196941228,
+ "capitalizacion": 41982094347,
  "cbfis": 429045420,
  "clave": "NEXT",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-07-27",
+  "aviso_id": 204511,
+  "fecha_ex": null,
+  "fecha_pago": null,
+  "monto": "Ps. $1.5455 por CBFI",
+  "monto_num": 1.5455,
+  "periodo": "2T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119728_NEXT_2026_119728-260727-4a8899e5_1785186765911.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "area_rentable": "8.2 millones de m²",
+   "distribucion_por_cbfi": "Ps. 1.5455",
    "ocupacion": "97.8%",
    "propiedades": "222 propiedades (446 edificios)"
   },
   "distribucion_frecuencia": "trimestral",
-  "distribucion_num": null,
+  "distribucion_num": 1.5455,
   "doc_id": 205440,
+  "en_corto": "Fibra NEXT reporta distribución de Ps. 1.5455 por CBFI, ocupación de 97.8% y consolidación de adquisiciones Atlas y Triple Home Run.",
   "fecha": "2026-10-26T15:10",
+  "num": {
+   "area_m2": 8200000.0,
+   "distribucion_por_cbfi": 1.5455,
+   "moneda": "MXN",
+   "ocupacion_pct": 97.8,
+   "propiedades": 222.0
+  },
   "otros": [
    {
-    "nombre": "Cap rate estabilizado portafolio Saturno",
-    "valor": "9.0%"
-   },
-   {
-    "nombre": "Cap rate estabilizado en desarrollo portafolio Saturno",
-    "valor": "7.25%"
-   },
-   {
-    "nombre": "Yield on cost en desarrollo portafolio Saturno",
-    "valor": "10%"
-   },
-   {
-    "nombre": "Valor de la operación portafolio Saturno",
-    "valor": "Ps. $9,445 millones"
-   },
-   {
-    "nombre": "Composición del pago portafolio Saturno",
-    "valor": "17% en efectivo, 44% con CBFIs y 39% de deuda asumida"
-   },
-   {
-    "nombre": "Incremento de deuda total vs. 2T26",
+    "nombre": "Aumento de deuda total vs 2T26",
     "valor": "Ps. $6,804.2 millones"
    },
    {
-    "nombre": "Intercambio de bonos internacionales",
-    "valor": "~US$ 1.1 mil millones"
+    "nombre": "Valor de adquisición portafolio Saturno",
+    "valor": "Ps. $9,445 mm"
    },
    {
-    "nombre": "Nuevos bonos internacionales",
-    "valor": "2036 (US$ 573 mm) y 2056 (US$ 544 mm)"
+    "nombre": "Cap rate estabilizado Saturno",
+    "valor": "9.0%"
+   },
+   {
+    "nombre": "Intercambio de bonos internacionales",
+    "valor": "~US$1.1 mil millones"
+   },
+   {
+    "nombre": "Nuevos bonos 2036 y 2056",
+    "valor": "US$573 mm y US$544 mm"
+   },
+   {
+    "nombre": "Extensión vencimiento promedio de deuda",
+    "valor": "~2 años"
+   },
+   {
+    "nombre": "Participación de Fibra Uno en NEXT Properties",
+    "valor": "60.78%"
+   },
+   {
+    "nombre": "Participación de Fibra NEXT en NEXT Properties",
+    "valor": "39.22%"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Adquisición del portafolio Saturno (Tulte Park II y Tulti Park V) finalizada el 30 de septiembre de 2026 por Ps. $9,445 millones; ingresos se consolidan en 4T26.",
-   "Consolidación en 3T26 de los ingresos de las adquisiciones Atlas (cap rate 8.94%) y Triple Home Run (cap rate estabilizado 9.32%).",
-   "Incremento en la distribución de 6.8% vs. 2T26; pago el 09 de noviembre de 2026.",
-   "Crecimiento en AFFO Controlado de 12.3% vs. 2T26 por consolidación de THR y Atlas.",
+   "Distribución por CBFI de Ps. 1.5455, pago el 10 de agosto de 2026 (correspondiente al 2T26) y la del 3T26 se pagará el 09 de noviembre de 2026.",
+   "Crecimiento en AFFO Controlado de 12.3% vs. 2T26 por consolidación de portafolios THR y Atlas.",
+   "Adquisición del portafolio Saturno finalizada el 30 de septiembre de 2026 por Ps. $9,445 mm; ingresos se consolidarán en 4T26.",
    "Deuda total aumentó Ps. $6,804.2 millones vs. 2T26.",
-   "Intercambio de bonos internacionales 2032, 2034, 2044 y 2056 por ~US$ 1.1 mil millones en dos nuevos bonos: 2036 (US$ 573 mm) y 2056 (US$ 544 mm)."
+   "Intercambio de bonos internacionales por ~US$1.1 mil millones en dos nuevos bonos (2036 y 2056).",
+   "Ocupación del portafolio estabilizado de 97.8% con 222 propiedades y 8.2 millones de m² de ABR."
   ],
-  "resumen": "Fibra NEXT consolidó en el 3T26 los ingresos de las adquisiciones Atlas y Triple Home Run, y finalizó la adquisición del portafolio Saturno, cuyos ingresos se consolidarán en el 4T26. La distribución aumentó 6.8% vs. 2T26 y el AFFO Controlado creció 12.3% vs. 2T26. La deuda total aumentó Ps. $6,804.2 millones vs. 2T26, principalmente por la asunción de deuda de Saturno, el fondeo de desarrollos y el financiamiento de IVA. En octubre de 2026 se realizó el intercambio de bonos internacionales por ~US$ 1.1 mil millones, extendiendo el vencimiento promedio de la deuda en aproximadamente 2 años.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_3_121471-261026-24e1584b_1793049022351.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26, Fibra NEXT consolidó los ingresos de las adquisiciones Atlas y Triple Home Run, lo que impulsó un crecimiento en AFFO Controlado de 12.3% vs. 2T26. La distribución por CBFI aumentó 6.8% vs. 2T26, derivada de la distribución del 100% de la utilidad fiscal. La deuda total aumentó Ps. 6,804.2 millones, principalmente por la asunción de deuda de Saturno y financiamiento de desarrollos. En octubre de 2026 se realizó un intercambio de bonos internacionales por ~US$1.1 mil millones, extendiendo el vencimiento promedio en aproximadamente 2 años.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_3_121471-261026-24e1584b_1793049022351.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203695,
+   "num": {
+    "affo_mm": 513.6,
+    "area_m2": 7648630.0,
+    "distribucion_por_cbfi": 1.3128,
+    "ffo_mm": 523.4,
+    "ingresos_mm": 1218.1,
+    "moneda": "MXN",
+    "noi_mm": 1092.6,
+    "ocupacion_pct": 97.7,
+    "propiedades": 200.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2025_4D_118431-260518-bc0bfdbd_1779168782894.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202914,
+   "num": {
+    "affo_mm": 1511.4,
+    "distribucion_por_cbfi": 1.4183,
+    "ffo_mm": 1613.6,
+    "ingresos_mm": 2790.4,
+    "moneda": "MXN",
+    "noi_mm": 2501.2,
+    "ocupacion_pct": 97.8,
+    "propiedades": 201.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_1_112804-260427-4fbd1e54_1777323705308.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204513,
+   "num": {
+    "affo_mm": 1592.6,
+    "distribucion_por_cbfi": 1.5455,
+    "ffo_mm": 1674.6,
+    "ingresos_mm": 2878.9,
+    "moneda": "MXN",
+    "noi_mm": 2571.6,
+    "ocupacion_pct": 97.8
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_2_119726-260727-2f9082f9_1785186797781.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205440,
+   "num": {
+    "area_m2": 8200000.0,
+    "distribucion_por_cbfi": 1.5455,
+    "moneda": "MXN",
+    "ocupacion_pct": 97.8,
+    "propiedades": 222.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_NEXT_2026_3_121471-261026-24e1584b_1793049022351.pdf"
+  }
+ ],
  "nombre": "Fibra Next",
+ "pagos": [
+  {
+   "fecha": "2025-11-07",
+   "monto": 0.95
+  },
+  {
+   "fecha": "2026-02-06",
+   "monto": 1.312766
+  },
+  {
+   "fecha": "2026-05-08",
+   "monto": 1.418334
+  },
+  {
+   "fecha": "2026-08-10",
+   "monto": 1.545458
+  },
+  {
+   "fecha": "2026-11-06",
+   "monto": 1.65
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 96.02
+  "valor": 97.85
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   95.99
+  ],
+  [
+   "2025-12-22",
+   97.95
+  ],
+  [
+   "2025-12-29",
+   98.12
+  ],
+  [
+   "2026-01-05",
+   99.89
+  ],
+  [
+   "2026-01-12",
+   98.5
+  ],
+  [
+   "2026-01-19",
+   99.69
+  ],
+  [
+   "2026-01-26",
+   98.84
+  ],
+  [
+   "2026-02-02",
+   98.66
+  ],
+  [
+   "2026-02-09",
+   98.5
+  ],
+  [
+   "2026-02-16",
+   98.87
+  ],
+  [
+   "2026-02-23",
+   98.0
+  ],
+  [
+   "2026-03-02",
+   95.0
+  ],
+  [
+   "2026-03-09",
+   93.67
+  ],
+  [
+   "2026-03-16",
+   95.21
+  ],
+  [
+   "2026-03-23",
+   94.66
+  ],
+  [
+   "2026-03-30",
+   94.77
+  ],
+  [
+   "2026-04-06",
+   94.42
+  ],
+  [
+   "2026-04-13",
+   94.06
+  ],
+  [
+   "2026-04-20",
+   94.46
+  ],
+  [
+   "2026-04-27",
+   94.7
+  ],
+  [
+   "2026-05-04",
+   98.81
+  ],
+  [
+   "2026-05-11",
+   96.36
+  ],
+  [
+   "2026-05-18",
+   96.92
+  ],
+  [
+   "2026-05-25",
+   95.79
+  ],
+  [
+   "2026-06-01",
+   93.7
+  ],
+  [
+   "2026-06-08",
+   93.57
+  ],
+  [
+   "2026-06-15",
+   94.85
+  ],
+  [
+   "2026-06-22",
+   93.52
+  ],
+  [
+   "2026-06-29",
+   94.98
+  ],
+  [
+   "2026-07-06",
+   92.44
+  ],
+  [
+   "2026-07-13",
+   95.0
+  ],
+  [
+   "2026-07-20",
+   90.35
+  ],
+  [
+   "2026-07-27",
+   93.0
+  ],
+  [
+   "2026-08-03",
+   91.95
+  ],
+  [
+   "2026-08-10",
+   93.55
+  ],
+  [
+   "2026-08-17",
+   91.6
+  ],
+  [
+   "2026-08-24",
+   91.11
+  ],
+  [
+   "2026-08-31",
+   95.99
+  ],
+  [
+   "2026-09-07",
+   97.5
+  ],
+  [
+   "2026-09-14",
+   94.01
+  ],
+  [
+   "2026-09-21",
+   95.97
+  ],
+  [
+   "2026-09-28",
+   96.43
+  ],
+  [
+   "2026-10-05",
+   96.91
+  ],
+  [
+   "2026-10-12",
+   97.85
+  ],
+  [
+   "2026-10-19",
+   96.79
+  ],
+  [
+   "2026-10-26",
+   96.37
+  ],
+  [
+   "2026-11-02",
+   97.41
+  ],
+  [
+   "2026-11-09",
+   99.44
+  ],
+  [
+   "2026-11-16",
+   99.3
+  ],
+  [
+   "2026-11-23",
+   98.57
+  ],
+  [
+   "2026-11-30",
+   98.54
+  ],
+  [
+   "2026-12-07",
+   98.14
+  ],
+  [
+   "2026-12-14",
+   97.43
+  ],
+  [
+   "2026-12-21",
+   97.85
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 6.06,
+  "suma_12m": 5.9266
+ },
  "serie": "25",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.0,
+  "ocupacion_pct": 0.0
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 1.9
 }

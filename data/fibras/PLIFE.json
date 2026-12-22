@@ -3,6 +3,7 @@
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-09T17:00",
    "id": 205912,
    "importante": true,
@@ -15,12 +16,15 @@
     "La incorporación de los otros dos inmuebles del Portafolio Objetivo se prevé para una etapa posterior, sujeta al cumplimiento de condiciones."
    ],
    "resumen": "Fibra Park Life concluyó la incorporación de dos propiedades residenciales en la Ciudad de México mediante una Aportación Parcial de su Portafolio Objetivo, aprobada por la Asamblea de Tenedores del 5 de noviembre de 2026. La contraprestación fue de $367,279,880.00 M.N. más IVA, pagada con CBFIs que estaban en tesorería, sin emitir nuevos CBFIs.",
+   "rutina": false,
+   "titular": "Concluye aportación parcial del Portafolio Objetivo con dos propiedades",
    "titulo": "Fibra Park Life concluye la Aportación Parcial del Portafolio Objetivo",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122262_PLIFE_2026_122262-261209-c6e506f2_1796857238340.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-29T11:03",
    "id": 205577,
    "importante": true,
@@ -33,6 +37,8 @@
     "Actualmente hay 25,000,000 de CBFIs: 6,600,224 en circulación y 18,399,776 en tesorería; el Activo Querétaro (198 unidades, ~15,855 m2 ABR) surtió efectos el 1 de octubre de 2026"
    ],
    "resumen": "Fibra Park Life publicó un folleto informativo de reestructuración societaria para someter a la Asamblea de Tenedores la adquisición de un portafolio de 4 inmuebles residenciales en Ciudad de México y Guadalajara, propiedad indirecta de una parte relacionada. El precio podría llegar hasta $1,535,849,920 y se pagaría con hasta 6,981,136 CBFIs ya emitidos que están en tesorería, valuados a $220 por CBFI. La operación representa aproximadamente el 233% del promedio de los activos totales consolidados de los últimos 12 meses.",
+   "rutina": false,
+   "titular": "Publica folleto de reestructuración por adquisición de 4 inmuebles",
    "titulo": "Folleto Informativo de Reestructuración Societaria",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121682_PLIFE_2026_121682-261029-eed91db8_1793293410470.pdf"
   },
@@ -46,12 +52,14 @@
    "ms": 1792768546004,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "REPORTE DE RESULTADOS 3T 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121415_PLIFE_2026_121415-261023-00a1bf72_1792768546004.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-05T09:16",
    "id": 205210,
    "importante": true,
@@ -64,12 +72,21 @@
     "El portafolio queda con 4 propiedades, 287 unidades residenciales y aproximadamente 20,279 m² de ABR, ampliando su presencia a Querétaro."
    ],
    "resumen": "Fibra Park Life concluyó la adquisición e incorporación de Park Life Querétaro (antes High Park Querétaro), un activo residencial en Centro Sur, Querétaro, tras la autorización de concentración de la Comisión Nacional Antimonopolio el 27 de agosto de 2026. La contraprestación se pagó con 3,534,318 CBFIs de tesorería a un valor de referencia de $220.00 por CBFI, sin emitir nuevos certificados.",
+   "rutina": false,
+   "titular": "Concluye adquisición de Park Life Querétaro con 198 unidades",
    "titulo": "Fibra Park Life concluye la adquisición de Park Life Querétaro",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121067_PLIFE_2026_121067-261005-039534ce_1791213376852.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-07-21",
+    "monto": "$2.20 MXN por CBFI",
+    "monto_num": 2.2,
+    "periodo": "2T26"
+   },
    "fecha": "2026-07-24T17:37",
    "id": 204306,
    "importante": true,
@@ -82,12 +99,21 @@
     "NOI por CBFI de MXN$2.41 y FFO por CBFI de MXN$2.83; LTV de 0% y 3,065,906 CBFIs en circulación."
    ],
    "resumen": "Fibra Park Life (PLIFE26) reportó sus resultados no auditados del 2T26, su primer trimestre como emisora listada en la BMV desde el 1 de abril de 2026. El fideicomiso generó ingresos por MXN$10,625 miles, un NOI de MXN$7,398 miles con margen de 69.6% y una utilidad neta de MXN$8,688 miles, y realizó su primera distribución de MXN$2.20 por CBFI el 21 de julio de 2026.",
+   "rutina": false,
+   "titular": "Reporta resultados 2T26 con utilidad neta de MXN$8,688 miles",
    "titulo": "PLIFE26 REPORTE DE RESULTADOS SEGUNDO TRIMESTRE",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119699_PLIFE_2026_119699-260724-4b6bf130_1784936276533.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-07-17",
+    "fecha_pago": "2026-07-21",
+    "monto": "$2.20 MXN por CBFI",
+    "monto_num": 2.2,
+    "periodo": ""
+   },
    "fecha": "2026-07-21T18:26",
    "id": 204197,
    "importante": true,
@@ -100,6 +126,8 @@
     "Fecha de pago: 21 de julio de 2026."
    ],
    "resumen": "Fibra Park Life (PLIFE 26) realizó el pago de su primera distribución en efectivo a tenedores de CBFIs, por $2.20 M.N. por CBFI, en su totalidad como reembolso de capital. La fecha ex-derecho fue el 17 de julio de 2026, el registro el 20 de julio de 2026 y el pago el 21 de julio de 2026.",
+   "rutina": false,
+   "titular": "Realiza primera distribución en efectivo de $2.20 por CBFI",
    "titulo": "Fibra Park Life realiza su primera distribución en efectivo a los tenedores de CBFIs \"PLIFE 26\"",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119527_PLIFE_2026_119527-260721-13b80a41_1784680015663.pdf"
   }
@@ -108,77 +136,152 @@
  "capitalizacion": 1498250848,
  "cbfis": 6600224,
  "clave": "PLIFE",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-07-24",
+  "aviso_id": 204306,
+  "fecha_ex": null,
+  "fecha_pago": "2026-07-21",
+  "monto": "$2.20 MXN por CBFI",
+  "monto_num": 2.2,
+  "periodo": "2T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119699_PLIFE_2026_119699-260724-4b6bf130_1784936276533.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "deuda_total": "Sin deuda financiera",
-   "ffo": "MXN$7,097 miles",
+   "affo": "MXN$2.27 por CBFI",
+   "deuda_total": "MXN$0",
+   "ffo": "MXN$2.31 por CBFI",
    "ingresos": "MXN$10,703 miles",
    "ltv": "0.0%",
    "noi": "MXN$6,988 miles",
    "ocupacion": "81.9%",
-   "propiedades": "4 inmuebles (tras la aportación efectiva del 1 de octubre de 2026)",
    "valor_propiedades": "MXN$408,425 miles"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205404,
+  "en_corto": "Fibra Park Life reporta ocupación de 81.9%, ingresos por MXN$10,703 y NOI de MXN$6,988; sin deuda y con autorización para aportar High Park Querétaro.",
   "fecha": "2026-10-23T09:10",
+  "num": {
+   "ingresos_mm": 10.703,
+   "ltv_pct": 0.0,
+   "moneda": "MXN",
+   "noi_mm": 6.988,
+   "ocupacion_pct": 81.9
+  },
   "otros": [
    {
-    "nombre": "Efectivo y equivalentes de efectivo al 30 de septiembre de 2",
-    "valor": "MXN$128,474 miles (vs. MXN$192,165 miles al 30 de junio de 2026)"
+    "nombre": "Utilidad neta del trimestre",
+    "valor": "MXN$7,097 miles"
    },
    {
-    "nombre": "Pago de primera distribución",
-    "valor": "MXN$6,745 miles"
+    "nombre": "FFO por CBFI",
+    "valor": "MXN$2.31"
    },
    {
-    "nombre": "Depósitos de seriedad reembolsables por operaciones de inver",
-    "valor": "MXN$53,550 miles"
+    "nombre": "AFFO por CBFI",
+    "valor": "MXN$2.27"
+   },
+   {
+    "nombre": "NOI por CBFI",
+    "valor": "MXN$2.28"
+   },
+   {
+    "nombre": "Efectivo y equivalentes al cierre",
+    "valor": "MXN$128,474 miles"
+   },
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "3,065,906"
    },
    {
     "nombre": "IVA acreditable",
     "valor": "MXN$58,645 miles"
    },
    {
-    "nombre": "CBFIs en circulación",
-    "valor": "3,065,906 CBFIs"
-   },
-   {
-    "nombre": "Utilidad por acción del trimestre",
-    "valor": "MXN$2.31"
-   },
-   {
-    "nombre": "Utilidad de operación del trimestre",
-    "valor": "MXN$4,592 miles"
-   },
-   {
-    "nombre": "Portafolio tras la aportación de High Park Querétaro",
-    "valor": "287 unidades y 20,279 m2 de ABR en Ciudad de México y Querétaro"
+    "nombre": "Unidades y ABR tras aportación de High Park Querétaro",
+    "valor": "287 unidades y 20,279 m2"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ocupación del portafolio de 81.9% durante el 3T26.",
-   "Ingresos totales por MXN$10,703 miles y NOI de MXN$6,988 miles en el trimestre.",
-   "Utilidad neta de MXN$7,097 miles, igual al FFO al no haber ajustes bajo metodología AMEFIBRA.",
-   "Resultados por CBFI: NOI MXN$2.28, FFO MXN$2.31 y AFFO MXN$2.27.",
-   "Sin deuda financiera y LTV de 0.0% al cierre del trimestre.",
-   "La CNA autorizó el 27 de agosto la concentración para la aportación de High Park Querétaro, efectiva el 1 de octubre de 2026."
+   "Ocupación del portafolio de 81.9% en el 3T26.",
+   "Ingresos totales por MXN$10,703 en el trimestre.",
+   "NOI de MXN$6,988 y utilidad neta de MXN$7,097.",
+   "FFO igual a la utilidad neta, sin ajustes AMEFIBRA.",
+   "Sin deuda financiera, LTV de 0.0%.",
+   "Autorización de la CNA para aportar High Park Querétaro, efectiva el 1 de octubre de 2026."
   ],
-  "resumen": "Fibra Park Life cerró el 3T26 con una ocupación de portafolio de 81.9% e ingresos totales por MXN$10,703 miles, un NOI de MXN$6,988 miles y una utilidad neta de MXN$7,097 miles que, al no registrar ajustes bajo la metodología AMEFIBRA, equivalió también al FFO. El 27 de agosto recibió la autorización de la CNA para la aportación de High Park Querétaro, última propiedad del portafolio inicial, la cual surtió efectos el 1 de octubre de 2026. La fibra no mantiene deuda financiera, con un LTV de 0.0%, y su efectivo y equivalentes bajaron a MXN$128,474 miles desde MXN$192,165 miles al 30 de junio de 2026, principalmente por depósitos de seriedad reembolsables por MXN$53,550 miles y el pago de la primera distribución por MXN$6,745 miles. Los resultados por CBFI fueron NOI de MXN$2.28, FFO de MXN$2.31 y AFFO de MXN$2.27.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_3_121414-261023-941531cb_1792768240246.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26, Fibra Park Life generó ingresos totales por MXN$10,703 y un NOI de MXN$6,988, con una utilidad neta de MXN$7,097. La ocupación del portafolio se ubicó en 81.9%. La fibra no mantiene deuda financiera, con un LTV de 0.0%. Se recibió autorización de la CNA para la aportación de High Park Querétaro, efectiva el 1 de octubre de 2026.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_3_121414-261023-941531cb_1792768240246.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2026,
+   "doc_id": 204289,
+   "num": {
+    "distribucion_por_cbfi": 2.2,
+    "ffo_mm": 8.688,
+    "ingresos_mm": 10.625,
+    "moneda": "MXN",
+    "noi_mm": 7.398,
+    "ocupacion_pct": 75.4,
+    "propiedades": 3.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_2_119658-260724-c46c552f_1784920957831.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205404,
+   "num": {
+    "ingresos_mm": 10.703,
+    "ltv_pct": 0.0,
+    "moneda": "MXN",
+    "noi_mm": 6.988,
+    "ocupacion_pct": 81.9
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_PLIFE_2026_3_121414-261023-941531cb_1792768240246.pdf"
+  }
+ ],
  "nombre": "Fibra Park Life",
+ "pagos": [],
  "precio": {
-  "fecha": "2026-12-18T14:57",
+  "fecha": "2026-12-21T14:29",
   "moneda": "MXN",
   "simbolo": "PLIFE26.MX",
   "valor": 227.0
  },
+ "precios": [
+  [
+   "2026-12-14",
+   227.0
+  ],
+  [
+   "2026-12-21",
+   227.0
+  ]
+ ],
  "rendimiento": null,
  "serie": "26",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ingresos_mm": 0.7,
+  "noi_mm": -5.5,
+  "ocupacion_pct": 6.5
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": null
 }

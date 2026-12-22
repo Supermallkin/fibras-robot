@@ -1,8 +1,36 @@
 {
  "avisos": [
   {
+   "categoria": "trimestral",
+   "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-12-31",
+    "monto": "$0.5857",
+    "monto_num": 0.5857,
+    "periodo": "4T26"
+   },
+   "fecha": "2026-12-21T14:04",
+   "id": 206026,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797883451817,
+   "puntos": [
+    "Distribución total del 4T26 de $675.9 millones de pesos, que comprende flujos de septiembre, octubre y noviembre de 2026.",
+    "El 19 de noviembre de 2026 se pagaron $490.6 millones a la Serie A, cubriendo la DTM contractual de $0.5750 por certificado.",
+    "Los $185.3 millones restantes se pagarán el 31 de diciembre de 2026 a la Serie B, correspondientes a la DTM de $0.5750 por certificado.",
+    "La distribución total del trimestre fue de $0.5857 por certificado; la acumulada en 2026 llegó a $2.6868 por certificado, 17% arriba de la DTM anual de $2.30."
+   ],
+   "resumen": "CFE Fibra E anuncia una distribución total de $675.9 millones del cuarto trimestre de 2026, equivalente a $0.5857 por certificado. Una parte ya se pagó el 19 de noviembre a la Serie A y los $185.3 millones restantes se pagarán el 31 de diciembre a la Serie B.",
+   "rutina": false,
+   "titular": "Pagará $0.5857 por certificado del 4T26 el 31 de diciembre",
+   "titulo": "CFECAPITAL ANUNCIA EL PAGO DE LA DISTRIBUCIÓN TRIMESTRAL DE LA CFE FIBRA E, CORRESPONDIENTE AL CUARTO TRIMESTRE DE 2026",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122462_FCFE_2026_122462-261221-78ef3bdb_1797883451817.pdf"
+  },
+  {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-20T18:06",
    "id": 205801,
    "importante": true,
@@ -15,6 +43,8 @@
     "Ejercicio conjunto total: 223,506,568 CBFEs adicionales por $4,805,391,212.00, con liquidación el 20 de noviembre de 2026."
    ],
    "resumen": "CFE Fibra E informó que los intermediarios colocadores ejercieron en su totalidad las opciones de sobreasignación de su oferta global de CBFEs Serie A realizada el 18 de noviembre de 2026. La liquidación se realizó el 20 de noviembre de 2026 y el ejercicio conjunto sumó 223,506,568 CBFEs adicionales por un monto agregado de $4,805,391,212.00.",
+   "rutina": false,
+   "titular": "Ejercen en total opciones de sobreasignación por 223.5 millones de CBFEs",
    "titulo": "CFE FIBRA E ANUNCIA EL EJERCICIO TOTAL DE LAS OPCIONES DE SOBREASIGNACIÓN DE SU OFERTA GLOBAL DE CBFEs",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122062_FCFE_2026_122062-261120-ea4cf606_1795219572655.pdf"
   },
@@ -28,12 +58,14 @@
    "ms": 1795130811836,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "Aviso con fines informativos - Oferta subsecuente",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122018_FCFE_2026_122018-261119-09770986_1795130811836.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-18T19:48",
    "id": 205780,
    "importante": true,
@@ -46,12 +78,21 @@
     "Coordinadores Globales: BoFA Securities, Citi y Santander; Agentes Colocadores Conjuntos en México: Actinver y BBVA; en la oferta internacional: BNP Paribas y Goldman Sachs."
    ],
    "resumen": "CFE Fibra E concluyó el 18 de noviembre de 2026 la colocación de su oferta pública subsecuente de CBFEs en México y el extranjero, con una demanda de 3.2 veces el monto ofertado y la participación de la Corporación Financiera Internacional (IFC) como inversionista ancla. Los recursos se destinarán a adquirir derechos fideicomisarios adicionales en el Fideicomiso Promovido y a incrementar su participación económica en los flujos de efectivo de la Red Nacional de Transmisión (RNT).",
+   "rutina": false,
+   "titular": "Coloca 675 millones de CBFEs por 776 millones de dólares",
    "titulo": "CFE Fibra E informa sobre la colocación de su oferta pública subsecuente en México y en el extranjero",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122002_FCFE_2026_122002-261118-cad7710f_1795052935902.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-11-19",
+    "monto": "MXN 490.6 millones en total",
+    "monto_num": null,
+    "periodo": ""
+   },
    "fecha": "2026-11-12T22:00",
    "id": 205746,
    "importante": true,
@@ -64,85 +105,424 @@
     "La medida se vincula con la posible oferta subsecuente anunciada el 9 de noviembre de 2026."
    ],
    "resumen": "CFE Fibra E anunció una distribución anticipada a tenedores de CBFEs Serie A por un monto equivalente a la Distribución Mínima Trimestral (MQD), en relación con la posible oferta subsecuente anunciada el 9 de noviembre. El pago se espera para el 19 de noviembre de 2026 y la distribución ordinaria por la segunda mitad de noviembre está programada para el 31 de diciembre de 2026.",
+   "rutina": false,
+   "titular": "Anuncia distribución anticipada de 490.6 millones de pesos el 19 de noviembre",
    "titulo": "Advance Distribution to Holders",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121958_FCFE_2026_121958-261112-aca06106_1794542425063.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 48455091946,
+ "capitalizacion": 48230951487,
  "cbfis": 2037640536,
  "clave": "FCFE",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-12-21",
+  "aviso_id": 206026,
+  "fecha_ex": null,
+  "fecha_pago": "2026-12-31",
+  "monto": "$0.5857",
+  "monto_num": 0.5857,
+  "periodo": "4T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122462_FCFE_2026_122462-261221-78ef3bdb_1797883451817.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "deuda_total": "USD 725 millones",
-   "distribucion_por_cbfi": "Ps. 0.9477 por certificado (Serie A)",
-   "ingresos": "Ps. 26,974.8 millones de pesos",
-   "valor_propiedades": "Ps. 498,243.1 millones (Patrimonio del Fideicomiso Promovido)"
+   "deuda_total": "Ps. 12,201.9 millones (USD 725 millones)",
+   "distribucion_por_cbfi": "Ps. 0.9477 por certificado Serie A",
+   "ingresos": "Ps. 26,974.8 millones",
+   "valor_propiedades": "Ps. 47,370.5 millones (Derechos Fideicomisarios)"
   },
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.9477,
   "doc_id": 205760,
+  "en_corto": "CFE Fibra E distribuyó Ps. 1,078.1 millones y reportó rendimiento por dividendos de 11.3%.",
   "fecha": "2026-11-17T15:48",
+  "num": {
+   "distribucion_por_cbfi": 0.9477,
+   "ingresos_mm": 26974.8,
+   "moneda": "MXN"
+  },
   "otros": [
    {
-    "nombre": "Energía transportada en la RNT",
-    "valor": "5.6% de crecimiento vs. 3T25"
-   },
-   {
-    "nombre": "Índice de Disponibilidad del Sistema de Transmisión (IDT)",
+    "nombre": "IDT",
     "valor": "99.476%"
    },
    {
-    "nombre": "Capacidad de transformación de la RNT",
-    "valor": "178,220 MVAs (+7,473 MVAs vs. 3T25)"
+    "nombre": "Energía transportada RNT",
+    "valor": "+5.6% anual"
    },
    {
-    "nombre": "Número de subestaciones",
-    "valor": "2,357 (24 nuevas vs. año previo)"
+    "nombre": "Capacidad de transformación",
+    "valor": "178,220 MVAs"
    },
    {
-    "nombre": "Longitud de líneas de transmisión",
-    "valor": "111,959 km (69 kV a 400 kV)"
+    "nombre": "Subestaciones",
+    "valor": "2,357"
    },
    {
-    "nombre": "Participación en Derechos Fideicomisarios del Fideicomiso Pr",
+    "nombre": "Líneas de transmisión",
+    "valor": "111,959 km"
+   },
+   {
+    "nombre": "Participación en Fideicomiso Promovido",
     "valor": "9.5075%"
    },
    {
-    "nombre": "Saldo del bono internacional al 3T26",
-    "valor": "Ps. 12,201,944,731.84 (tasa 5.875% anual)"
+    "nombre": "Patrimonio Fideicomiso Promovido",
+    "valor": "Ps. 498,243.1 millones"
    },
    {
-    "nombre": "Emisión Adicional aprobada por Asamblea de Tenedores",
-    "valor": "Hasta 1,500 millones de dólares"
+    "nombre": "Deuda internacional",
+    "valor": "USD 725 millones, tasa 5.875%, vencimiento 2040"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos por Derechos de Cobro de 26,974.8 mdp, +2.9% frente a 3T25 y +4.5% frente a 2024.",
-   "Distribución del trimestre por 1,078.1 mdp; Serie A recibió $0.9477 por certificado, tercera más alta en su historia.",
-   "DTM de $0.5750 por certificado más distribución prorrata de $0.3727, sin montos pendientes de DTM.",
-   "Rendimiento por dividendos de 11.3%, 490 pb superior al índice de FIBRAs en México (6.4%).",
-   "El 23 de septiembre de 2026 la Asamblea de Tenedores aprobó una Emisión Adicional de CBFEs hasta por 1,500 millones de dólares.",
-   "Energía transportada en la RNT creció 5.6% anual y el IDT se ubicó en 99.476%."
+   "Ingresos por Derechos de Cobro de Ps. 26,974.8 millones, +2.9% anual.",
+   "Distribución trimestral de Ps. 1,078.1 millones; Ps. 0.9477 por CBFI Serie A.",
+   "Rendimiento por dividendos de 11.3%, superior en 490 pb al índice de FIBRAs (6.4%).",
+   "Energía transportada por la RNT creció 5.6% anual.",
+   "IDT de 99.476%, por encima del mínimo requerido.",
+   "Asamblea de Tenedores aprobó emisión adicional de CBFEs por hasta USD 1,500 millones."
   ],
-  "resumen": "CFE Fibra E cerró el tercer trimestre de 2026 con ingresos por Derechos de Cobro de 26,974.8 millones de pesos, un crecimiento de 2.9% respecto al mismo periodo de 2025, en un entorno de mayor demanda eléctrica en el país. El vehículo realizó una distribución a los tenedores de CBFEs por 1,078.1 millones de pesos, con 0.9477 pesos por certificado Serie A, la tercera distribución más alta de su historia y 8.9% superior a la de 2025. El rendimiento por dividendos se mantuvo en 11.3%, 490 puntos base por encima del índice de FIBRAs en México. La operación del trimestre se distinguió por el avance del proceso de emisión subsecuente hasta por 1,500 millones de dólares, aprobada en Asamblea de Tenedores del 23 de septiembre, y por la contratación de un valuador independiente para la adquisición de derechos fideicomisarios adicionales.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_3_121983-261117-ffc881dc_1794952135157.pdf"
+  "rendimiento_reportado": 11.3,
+  "resumen": "En el 3T26 los ingresos por Derechos de Cobro alcanzaron Ps. 26,974.8 millones, un crecimiento de 2.9% anual. La distribución a tenedores fue de Ps. 1,078.1 millones, con Ps. 0.9477 por CBFI Serie A. El rendimiento por dividendos se ubicó en 11.3%, 490 puntos base por encima del índice de FIBRAs en México. La energía transportada por la RNT creció 5.6% anual y el IDT fue de 99.476%.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_3_121983-261117-ffc881dc_1794952135157.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 205763,
+   "num": {
+    "ingresos_mm": 24618.0,
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2025_4D_121980-261117-eff4d6bd_1794952190702.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205762,
+   "num": {
+    "ingresos_mm": 18919.3,
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_1_121981-261117-7400e910_1794952171622.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205761,
+   "num": {
+    "ingresos_mm": 22962.9,
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_2_121982-261117-dbce0ffd_1794952155288.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205760,
+   "num": {
+    "distribucion_por_cbfi": 0.9477,
+    "ingresos_mm": 26974.8,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FCFE-CIB2919_2026_3_121983-261117-ffc881dc_1794952135157.pdf"
+  }
+ ],
  "nombre": "CFE Fibra E",
+ "pagos": [
+  {
+   "fecha": "2024-12-30",
+   "monto": 0.800596
+  },
+  {
+   "fecha": "2025-03-28",
+   "monto": 0.415032
+  },
+  {
+   "fecha": "2025-06-27",
+   "monto": 0.734966
+  },
+  {
+   "fecha": "2025-09-29",
+   "monto": 0.869882
+  },
+  {
+   "fecha": "2025-12-30",
+   "monto": 0.416324
+  },
+  {
+   "fecha": "2026-03-12",
+   "monto": 0.012049
+  },
+  {
+   "fecha": "2026-03-30",
+   "monto": 0.534545
+  },
+  {
+   "fecha": "2026-06-29",
+   "monto": 0.618828
+  },
+  {
+   "fecha": "2026-09-29",
+   "monto": 0.947717
+  },
+  {
+   "fecha": "2026-11-18",
+   "monto": 0.574999
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:59",
+  "fecha": "2026-12-21T14:59",
   "moneda": "MXN",
   "simbolo": "FCFE18.MX",
-  "valor": 23.78
+  "valor": 23.67
  },
+ "precios": [
+  [
+   "2025-12-15",
+   23.42
+  ],
+  [
+   "2025-12-22",
+   23.98
+  ],
+  [
+   "2025-12-29",
+   23.22
+  ],
+  [
+   "2026-01-05",
+   23.67
+  ],
+  [
+   "2026-01-12",
+   23.67
+  ],
+  [
+   "2026-01-19",
+   23.58
+  ],
+  [
+   "2026-01-26",
+   23.3
+  ],
+  [
+   "2026-02-02",
+   23.0
+  ],
+  [
+   "2026-02-09",
+   23.31
+  ],
+  [
+   "2026-02-16",
+   23.95
+  ],
+  [
+   "2026-02-23",
+   23.98
+  ],
+  [
+   "2026-03-02",
+   23.9
+  ],
+  [
+   "2026-03-09",
+   24.0
+  ],
+  [
+   "2026-03-16",
+   24.0
+  ],
+  [
+   "2026-03-23",
+   24.0
+  ],
+  [
+   "2026-03-30",
+   23.8
+  ],
+  [
+   "2026-04-06",
+   23.9
+  ],
+  [
+   "2026-04-13",
+   23.9
+  ],
+  [
+   "2026-04-20",
+   23.8
+  ],
+  [
+   "2026-04-27",
+   23.85
+  ],
+  [
+   "2026-05-04",
+   23.87
+  ],
+  [
+   "2026-05-11",
+   23.99
+  ],
+  [
+   "2026-05-18",
+   24.07
+  ],
+  [
+   "2026-05-25",
+   24.37
+  ],
+  [
+   "2026-06-01",
+   24.26
+  ],
+  [
+   "2026-06-08",
+   24.69
+  ],
+  [
+   "2026-06-15",
+   24.87
+  ],
+  [
+   "2026-06-22",
+   25.0
+  ],
+  [
+   "2026-06-29",
+   24.78
+  ],
+  [
+   "2026-07-06",
+   24.79
+  ],
+  [
+   "2026-07-13",
+   24.8
+  ],
+  [
+   "2026-07-20",
+   24.77
+  ],
+  [
+   "2026-07-27",
+   24.88
+  ],
+  [
+   "2026-08-03",
+   24.8
+  ],
+  [
+   "2026-08-10",
+   24.79
+  ],
+  [
+   "2026-08-17",
+   24.8
+  ],
+  [
+   "2026-08-24",
+   24.95
+  ],
+  [
+   "2026-08-31",
+   24.95
+  ],
+  [
+   "2026-09-07",
+   24.91
+  ],
+  [
+   "2026-09-14",
+   24.92
+  ],
+  [
+   "2026-09-21",
+   25.0
+  ],
+  [
+   "2026-09-28",
+   24.28
+  ],
+  [
+   "2026-10-05",
+   24.09
+  ],
+  [
+   "2026-10-12",
+   23.95
+  ],
+  [
+   "2026-10-19",
+   23.95
+  ],
+  [
+   "2026-10-26",
+   23.95
+  ],
+  [
+   "2026-11-02",
+   23.89
+  ],
+  [
+   "2026-11-09",
+   23.86
+  ],
+  [
+   "2026-11-16",
+   23.68
+  ],
+  [
+   "2026-11-23",
+   24.37
+  ],
+  [
+   "2026-11-30",
+   24.35
+  ],
+  [
+   "2026-12-07",
+   24.17
+  ],
+  [
+   "2026-12-14",
+   23.7
+  ],
+  [
+   "2026-12-21",
+   23.67
+  ]
+ ],
  "rendimiento": {
-  "anualizado": 3.7908,
-  "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 15.94
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 6,
+  "pct": 13.12,
+  "suma_12m": 3.1045
  },
  "serie": "18",
  "sitio": "http://www.cfecapital.com.mx/",
- "tipo": "Fibra E (energía)"
+ "tendencia": {
+  "contra": "2T26",
+  "ingresos_mm": 17.5
+ },
+ "tipo": "Fibra E (energía)",
+ "v_avisos": 2,
+ "var_1a": 1.1
 }

@@ -3,6 +3,7 @@
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-28T15:15",
    "id": 204954,
    "importante": false,
@@ -15,6 +16,8 @@
     "Comunicación realizada a solicitud de la CNBV con fundamento en el artículo 106 de la Ley del Mercado de Valores; clave de pizarra FIDEAL, serie 20, fideicomiso 3935"
    ],
    "resumen": "Banco Invex, fiduciario del fideicomiso F/3935 (CBEFs FIDEAL 20), informó a los inversionistas que el 27 de agosto de 2026 se registraron movimientos inusitados por una variación de -20.45% en el precio operado. Tras el procedimiento de indagación del artículo 53, no se tiene conocimiento de las causas ni de que miembros del comité técnico hayan operado los valores o usado el fondo de recompra.",
+   "rutina": false,
+   "titular": "CBEFs FIDEAL 20 caen 20.45% en precio operado el 27 de agosto",
    "titulo": "MOVIMIENTOS INUSITADOS OPERADOS EL 27 DE AGOSTO DE 2026 POR LOS CBEFS EMITIDOS POR FIDEAL 20",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120576_FIDEAL_2026_120576-260828-b0f36fcc_1787951709882.pdf"
   }
@@ -23,68 +26,133 @@
  "capitalizacion": 26168549310,
  "cbfis": 380080600,
  "clave": "FIDEAL",
+ "desc_nav": null,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {},
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205611,
+  "en_corto": "FIDEAL reporta ingresos de peaje al alza en sus cuatro autopistas y utilidad del periodo de Ps. 1,357 millones al 3T26.",
   "fecha": "2026-10-29T17:51",
+  "num": {
+   "moneda": "MXN"
+  },
   "otros": [
    {
-    "nombre": "Aforo Chamapa-La Venta (acumulado 3T26)",
-    "valor": "44,211"
+    "nombre": "Aforo Chamapa-La Venta 3T26",
+    "valor": "42,491 vehículos"
    },
    {
-    "nombre": "Aforo Libramiento de Toluca (acumulado 3T26)",
-    "valor": "29,830"
+    "nombre": "Aforo Libramiento de Toluca 3T26",
+    "valor": "30,834 vehículos"
    },
    {
-    "nombre": "Aforo Arco Norte (acumulado 3T26)",
-    "valor": "28,406"
+    "nombre": "Aforo Arco Norte 3T26",
+    "valor": "28,943 vehículos"
    },
    {
-    "nombre": "Aforo Tijuana-Mexicali (acumulado 3T26)",
-    "valor": "17,480"
+    "nombre": "Aforo Tijuana-Mexicali 3T26",
+    "valor": "18,114 vehículos"
    },
    {
-    "nombre": "Utilidad de operación del fideicomiso (acumulado 3T26)",
-    "valor": "Ps. 2,348,930 miles"
+    "nombre": "Ingresos de peaje 3T26 Chamapa-La Venta",
+    "valor": "Ps. 364.1 millones"
    },
    {
-    "nombre": "Intereses devengados a cargo (acumulado 3T26)",
-    "valor": "Ps. 986,253 miles"
+    "nombre": "Ingresos de peaje 3T26 Libramiento de Toluca",
+    "valor": "Ps. 270.8 millones"
    },
    {
-    "nombre": "Longitud total Arco Norte",
-    "valor": "223 kilómetros"
+    "nombre": "Ingresos de peaje 3T26 Arco Norte",
+    "valor": "Ps. 1,727.5 millones"
    },
    {
-    "nombre": "Longitud total Chamapa-La Venta",
-    "valor": "10.8 kilómetros"
+    "nombre": "Ingresos de peaje 3T26 Tijuana-Mexicali",
+    "valor": "Ps. 241.4 millones"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos de peaje acumulados al 3T26: Chamapa-La Venta Ps. 1,110,634 miles (+12.44%), Libramiento de Toluca Ps. 770,221 miles (+11.27%), Arco Norte Ps. 4,898,453 miles (+5.01%) y Tijuana-Mexicali Ps. 685,957 miles (+6.67%).",
-   "En el 3T26 (julio-septiembre) los ingresos de peaje crecieron en las cuatro autopistas: Chamapa-La Venta +6.45%, Libramiento de Toluca +15.86%, Arco Norte +11.03% y Tijuana-Mexicali +6.54%.",
-   "Utilidad del periodo del fideicomiso al 3T26: Ps. 1,357,192 miles, frente a Ps. 973,384 miles en 2025.",
-   "Participación en resultados de inversiones permanentes: Ps. 2,354,389 miles al 3T26 vs. Ps. 2,179,457 miles en 2025.",
-   "Anticipos de resultado fiscal de Sociedades Elegibles acumulados a septiembre 2026: Ps. 1,935,450 miles.",
-   "Participación del fideicomiso en el capital: Concesionaria de Vías Troncales 56.55%, CFC Concesiones 44.06%, Arco Norte 39.92% y Tijuana-Mexicali 9.33%."
+   "Ingresos de peaje acumulados al 3T26: Chamapa-La Venta Ps. 1,110.6 millones (+12.44%), Libramiento de Toluca Ps. 770.2 millones (+11.27%), Arco Norte Ps. 4,898.5 millones (+5.01%) y Tijuana-Mexicali Ps. 686.0 millones (+6.67%).",
+   "En el trimestre (jul-sep 2026), Arco Norte generó Ps. 1,727.5 millones de ingresos de peaje (+11.03%) y Libramiento de Toluca Ps. 270.8 millones (+15.86%).",
+   "Utilidad del periodo del Fideicomiso al 3T26: Ps. 1,357.2 millones, vs. Ps. 973.4 millones en 2025.",
+   "Participación en resultados de inversiones permanentes: Ps. 2,354.4 millones al 3T26.",
+   "Anticipo de Resultado Fiscal 2026 depositado al Fideicomiso acumulado a septiembre: Ps. 1,935.5 millones.",
+   "Participaciones del Fideicomiso: 56.55% en Concesionaria de Vías Troncales, 44.06% en CFC Concesiones, 39.92% en Arco Norte y 9.33% en Tijuana-Mexicali."
   ],
-  "resumen": "Fibra E IDEAL reportó resultados acumulados al 3T26 con ingresos de peaje al alza en sus cuatro autopistas, destacando Chamapa-La Venta (+12.44%) y Libramiento de Toluca (+11.27%). La participación en resultados de inversiones permanentes creció a Ps. 2,354,389 miles y la utilidad del periodo subió a Ps. 1,357,192 miles. El fideicomiso recibió anticipos de resultado fiscal de las Sociedades Elegibles por Ps. 1,935,450 miles acumulados a septiembre 2026. El aforo de Arco Norte mostró una ligera baja acumulada (-0.33%), aunque sus ingresos crecieron 5.01%.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_3_121741-261029-020fda9b_1793317886283.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "Al tercer trimestre de 2026, las cuatro autopistas concesionadas mostraron crecimiento en ingresos de peaje respecto al mismo periodo de 2025, destacando Arco Norte con Ps. 4,898 millones acumulados. La participación en resultados de inversiones permanentes del Fideicomiso ascendió a Ps. 2,354 millones y la utilidad del periodo a Ps. 1,357 millones. Los intereses devengados a cargo disminuyeron a Ps. 986 millones desde Ps. 1,201 millones. El Fideicomiso mantiene participaciones minoritarias en las cuatro Sociedades Elegibles.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_3_121741-261029-020fda9b_1793317886283.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203345,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2025_4D_117407-260505-46cdaee1_1778015696674.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 202944,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_1_112858-260428-33dfad15_1777397265561.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204637,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_2_119957-260729-6894668e_1785376013866.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205611,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FIDEAL-3935_2026_3_121741-261029-020fda9b_1793317886283.pdf"
+  }
+ ],
  "nombre": "Fibra E IDEAL",
+ "pagos": [],
  "precio": {
   "fecha": "2026-04-08T13:16",
   "moneda": "MXN",
   "simbolo": "FIDEAL20.MX",
   "valor": 68.85
  },
+ "precios": [
+  [
+   "2026-04-08",
+   68.85
+  ]
+ ],
  "rendimiento": null,
  "serie": "20",
  "sitio": "https://invex.com/",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": null
 }

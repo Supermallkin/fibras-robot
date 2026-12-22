@@ -10,12 +10,20 @@
    "ms": 1797553305000,
    "puntos": [],
    "resumen": "",
+   "rutina": true,
    "titulo": "Avisos corporativos serie 23",
    "url": "https://www.biva.mx/storage/information-send/ACORPORATIV/BINVEX/Aviso_de_Distribucion_VF_1797553278972.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-12-24",
+    "fecha_pago": "2026-12-28",
+    "monto": "0.176418235679105 MXN por certificado",
+    "monto_num": 0.176418235679105,
+    "periodo": ""
+   },
    "fecha": "2026-12-17T18:17",
    "id": 252384,
    "importante": true,
@@ -28,6 +36,8 @@
     "Fecha ex-derecho y de registro: 24/12/2026; fecha de pago: 28/12/2026."
    ],
    "resumen": "FIBRAeMX (FMX) anunció un reembolso de capital de la serie 23 por 140 millones de pesos, a pagar el 28 de diciembre de 2026. El monto por certificado bursátil es de aproximadamente 0.1764 pesos y la fecha ex-derecho es el 24 de diciembre de 2026.",
+   "rutina": false,
+   "titular": "Reembolso de capital serie 23 por 0.1764 pesos por certificado",
    "titulo": "Reembolso serie 23 28/12/2026",
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_108363_1797553061884.pdf"
   },
@@ -41,6 +51,7 @@
    "ms": 1797541376000,
    "puntos": [],
    "resumen": "",
+   "rutina": true,
    "titulo": "Recompra",
    "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108348_1797541377164.pdf"
   },
@@ -54,12 +65,14 @@
    "ms": 1797453427000,
    "puntos": [],
    "resumen": "",
+   "rutina": true,
    "titulo": "Recompra",
    "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108272_1797453427512.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-11T13:29",
    "id": 252106,
    "importante": false,
@@ -72,12 +85,15 @@
     "La modificación y prórroga requieren autorización del Congreso de San Luis Potosí, con iniciativa estimada para diciembre de 2026; el título reexpresado sustituiría el esquema tarifario por tarifas máximas actualizables semestralmente por i"
    ],
    "resumen": "FibraEMX informó que su subsidiaria COINSAN, concesionaria de las carreteras San Luis Potosí-Rioverde y San Luis Potosí-Villa de Arriaga, presentó al Gobierno de San Luis Potosí una solicitud para modificar y prorrogar la concesión vigente. La ampliación solicitada extendería la vigencia de 2035 a 2065, sujeta a aprobaciones y a nuevas inversiones.",
+   "rutina": false,
+   "titular": "Solicita prorrogar concesión carretera de 2035 a 2065",
    "titulo": "PRESENTACIÓN DE SOLICITUD DE MODIFICACIÓN Y PRÓRROGA DE LA CONCESIÓN DE LAS CARRETERAS SAN LUIS POTOSÍ-RIOVERDE Y SAN LUIS POTOSÍ-VILLA DE ARRIAGA",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108082_1797017384721.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-01T13:54",
    "id": 251453,
    "importante": true,
@@ -90,12 +106,15 @@
     "La suscripción se liquidó con recursos del contrato de crédito revolvente celebrado el 20 de mayo de 2026; META es concesionaria de los libramientos Oriente y Poniente de San Luis Potosí."
    ],
    "resumen": "FIBRAeMX informó que el 30 de noviembre de 2026 consumó una suscripción adicional de acciones de META, con lo que el fideicomiso es titular del 10.50% de su capital social. La operación forma parte del convenio 'Proyecto Bacalar' y se liquidó con recursos de un crédito revolvente; se prevén suscripciones subsecuentes hasta alcanzar el 20.0001%.",
+   "rutina": false,
+   "titular": "Cierra suscripción adicional de acciones de META con 10.50%",
    "titulo": "FIBRAeMX ANUNCIA EL CIERRE EXITOSO DE UNA SUSCRIPCIÓN ADICIONAL DE ACCIONES DE META",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_107427_1796154882100.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-23T14:45",
    "id": 251115,
    "importante": false,
@@ -108,12 +127,21 @@
     "El aviso lo emite Banco Invex como fiduciario del fideicomiso irrevocable número F/4863, a petición de Fibra Infraestructura y Energía México."
    ],
    "resumen": "FIBRAeMX informó que el fideicomiso 4863 y Casa de Bolsa Santander renovaron el contrato de formador de mercado para los CBFIs con clave de pizarra FMX 23 serie A, que cotizan en BIVA, por un periodo de 6 meses a partir del 1 de diciembre de 2026. Es un aviso de carácter operativo y rutinario.",
+   "rutina": false,
+   "titular": "Renueva contrato de formador de mercado por 6 meses",
    "titulo": "FIBRAEMX ANUNCIA RENOVACIÓN DEL CONTRATO DE SERVICIOS DE FORMADOR DE MERCADO",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_107081_1795466712830.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-24",
+    "fecha_pago": "2026-11-25",
+    "monto": "0.176415456848422 MXN por certificado",
+    "monto_num": 0.176415456848422,
+    "periodo": ""
+   },
    "fecha": "2026-11-17T14:58",
    "id": 250902,
    "importante": true,
@@ -126,15 +154,29 @@
     "Fecha ex-derecho y de registro: 24/11/2026; fecha de pago: 25/11/2026."
    ],
    "resumen": "FibraeMX (FMX) informó un reembolso de capital por $140,000,000.00 correspondiente a la serie 23, que se pagará el 25 de noviembre de 2026. El monto por certificado bursátil será de $0.176415456848422 y la fecha ex-derecho y de registro es el 24 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Reembolso de capital serie 23 por 0.1764 pesos por certificado",
    "titulo": "Reembolso serie 23 25/11/2026",
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_106868_1794949084870.pdf"
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26172296664,
+ "capitalizacion": 26830968775,
  "cbfis": 793580857,
  "clave": "FMX",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-12-17",
+  "aviso_id": 252384,
+  "fecha_ex": "2026-12-24",
+  "fecha_pago": "2026-12-28",
+  "monto": "0.176418235679105 MXN por certificado",
+  "monto_num": 0.176418235679105,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_108363_1797553061884.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "deuda_total": "Ps. 3,670 millones",
@@ -144,7 +186,12 @@
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 250310,
+  "en_corto": "FIBRAeMX cerró el 3T26 con deuda de Ps. 3,670 millones y apalancamiento de 9.0%, tras su primera disposición de crédito.",
   "fecha": "2026-10-30T12:27",
+  "num": {
+   "ltv_pct": 9.0,
+   "moneda": "MXN"
+  },
   "otros": [
    {
     "nombre": "Monto máximo del crédito revolvente",
@@ -155,51 +202,385 @@
     "valor": "Ps. 700 millones"
    },
    {
-    "nombre": "Primera disposición de deuda",
-    "valor": "Ps. 3,670 millones (22 de julio de 2026)"
+    "nombre": "Fecha de firma del nuevo contrato de crédito",
+    "valor": "20 de mayo de 2026"
    },
    {
-    "nombre": "Precio de colocación CBFEs Serie A (oferta global feb 2026)",
-    "valor": "Ps. 27.50 por CBFE"
+    "nombre": "Vencimiento del financiamiento",
+    "valor": "Quinto aniversario de la firma"
    },
    {
-    "nombre": "Monto total de la oferta global (sin CBFEs de Contraprestaci",
-    "valor": "Ps. 6,315,656,985.00"
-   },
-   {
-    "nombre": "CBFEs Serie A en circulación al terminar la oferta global (s",
-    "valor": "647,825,642 CBFEs Serie A (considerando 100% de opciones de sobreasignación)"
-   },
-   {
-    "nombre": "Recursos netos de la oferta global",
-    "valor": "Ps. 6,041,901,328.73 (considerando 100% de opciones de sobreasignación)"
+    "nombre": "Fecha de primera disposición",
+    "valor": "22 de julio de 2026"
    },
    {
     "nombre": "Límite máximo de endeudamiento",
-    "valor": "50% del valor de valuación de activos totales"
+    "valor": "50% del valor de valuación de activos"
+   },
+   {
+    "nombre": "Antigüedad promedio de los activos",
+    "valor": "Más de 20 años de operación"
+   },
+   {
+    "nombre": "Valuación independiente de referencia",
+    "valor": "31 de diciembre de 2025"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "El 20 de mayo de 2026 se celebró un contrato de crédito revolvente por hasta Ps. 4,600 millones, con vencimiento a cinco años.",
-   "Al 30 de septiembre de 2026 se realizó la primera disposición por Ps. 3,670 millones, con fecha 22 de julio de 2026.",
-   "El indicador de deuda con recurso / valuación de activos se ubicó en 9.0%, versus un límite máximo de 50%.",
-   "La valuación de los activos proforma 3T26 se estimó en Ps. 40,732 millones, incluyendo GANA al 49%, CIBSA y META.",
-   "En febrero de 2026 se completó una oferta global de CBFEs Serie A con precio de Ps. 27.50 por CBFE.",
-   "El fideicomiso no reporta ingresos, NOI, FFO ni distribuciones en este trimestre."
+   "Primera disposición del crédito revolvente por Ps. 3,670 millones el 22 de julio de 2026.",
+   "Deuda con recurso de Ps. 3,670 millones y apalancamiento de 9.0% vs. límite de 50%.",
+   "Valuación de activos de Ps. 40,732 millones (proforma 3T26, valuación independiente al 31 de diciembre de 2025).",
+   "Nuevo Contrato de Crédito Revolvente firmado el 20 de mayo de 2026 por hasta Ps. 4,600 millones, con vencimiento a 5 años.",
+   "Hasta Ps. 700 millones del crédito disponibles para cartas de crédito.",
+   "Portafolio de concesiones carreteras con más de 20 años de operación promedio."
   ],
-  "resumen": "En el tercer trimestre de 2026, FIBRAeMX realizó su primera disposición de deuda por Ps. 3,670 millones bajo un contrato de crédito revolvente firmado en mayo de 2026. El nivel de apalancamiento se ubicó en 9.0% respecto a la valuación de activos, muy por debajo del límite del 50%. La oferta global de CBFEs de febrero de 2026 reforzó el capital del fideicomiso. No se reportan ingresos, NOI ni distribuciones en el documento.",
-  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_FMX_4863_1793384880165.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26 el Fideicomiso realizó su primera disposición del Contrato de Crédito Revolvente por Ps. 3,670 millones, con fecha 22 de julio de 2026. El nivel de endeudamiento se ubicó en 9.0% respecto a la valuación de activos de Ps. 40,732 millones, muy por debajo del límite de 50%. El portafolio se enfoca en concesiones carreteras con más de 20 años de operación promedio. El reporte no presenta cifras de ingresos, NOI, FFO ni distribución del trimestre.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_FMX_4863_1793384880165.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242664,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_4DT_2025-12-31_FMX_4863_1778122873765.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 242118,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_1T_2026-03-31_FMX_4863_1777575793288.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 246309,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_2T_2026-06-30_FMX_4863_1785444923186.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 250310,
+   "num": {
+    "ltv_pct": 9.0,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_FMX_4863_1793384880165.pdf"
+  }
+ ],
  "nombre": "FIBRAeMX",
+ "pagos": [
+  {
+   "fecha": "2025-05-12",
+   "monto": 0.119545
+  },
+  {
+   "fecha": "2025-06-09",
+   "monto": 0.119545
+  },
+  {
+   "fecha": "2025-09-18",
+   "monto": 0.119573
+  },
+  {
+   "fecha": "2025-10-16",
+   "monto": 0.119542
+  },
+  {
+   "fecha": "2025-12-24",
+   "monto": 0.119584
+  },
+  {
+   "fecha": "2026-01-27",
+   "monto": 0.119576
+  },
+  {
+   "fecha": "2026-02-26",
+   "monto": 0.062994
+  },
+  {
+   "fecha": "2026-03-27",
+   "monto": 0.12599
+  },
+  {
+   "fecha": "2026-04-29",
+   "monto": 0.125965
+  },
+  {
+   "fecha": "2026-05-20",
+   "monto": 0.125969
+  },
+  {
+   "fecha": "2026-06-16",
+   "monto": 0.176362
+  },
+  {
+   "fecha": "2026-07-23",
+   "monto": 0.176387
+  },
+  {
+   "fecha": "2026-10-27",
+   "monto": 0.176395
+  },
+  {
+   "fecha": "2026-11-24",
+   "monto": 0.176415
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:33",
+  "fecha": "2026-12-21T14:54",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 32.98
+  "valor": 33.81
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   41.48
+  ],
+  [
+   "2025-12-22",
+   44.0
+  ],
+  [
+   "2025-12-29",
+   41.08
+  ],
+  [
+   "2026-01-05",
+   38.74
+  ],
+  [
+   "2026-01-12",
+   38.01
+  ],
+  [
+   "2026-01-19",
+   42.1
+  ],
+  [
+   "2026-01-26",
+   41.86
+  ],
+  [
+   "2026-02-02",
+   34.6
+  ],
+  [
+   "2026-02-09",
+   28.48
+  ],
+  [
+   "2026-02-16",
+   29.3
+  ],
+  [
+   "2026-02-23",
+   29.26
+  ],
+  [
+   "2026-03-02",
+   29.0
+  ],
+  [
+   "2026-03-09",
+   27.85
+  ],
+  [
+   "2026-03-16",
+   27.4
+  ],
+  [
+   "2026-03-23",
+   27.37
+  ],
+  [
+   "2026-03-30",
+   28.48
+  ],
+  [
+   "2026-04-06",
+   27.94
+  ],
+  [
+   "2026-04-13",
+   28.52
+  ],
+  [
+   "2026-04-20",
+   27.92
+  ],
+  [
+   "2026-04-27",
+   30.57
+  ],
+  [
+   "2026-05-04",
+   28.32
+  ],
+  [
+   "2026-05-11",
+   28.57
+  ],
+  [
+   "2026-05-18",
+   28.52
+  ],
+  [
+   "2026-05-25",
+   30.99
+  ],
+  [
+   "2026-06-01",
+   29.1
+  ],
+  [
+   "2026-06-08",
+   29.1
+  ],
+  [
+   "2026-06-15",
+   29.26
+  ],
+  [
+   "2026-06-22",
+   28.93
+  ],
+  [
+   "2026-06-29",
+   30.03
+  ],
+  [
+   "2026-07-06",
+   30.1
+  ],
+  [
+   "2026-07-13",
+   30.3
+  ],
+  [
+   "2026-07-20",
+   30.19
+  ],
+  [
+   "2026-07-27",
+   33.49
+  ],
+  [
+   "2026-08-03",
+   30.23
+  ],
+  [
+   "2026-08-10",
+   30.11
+  ],
+  [
+   "2026-08-17",
+   29.97
+  ],
+  [
+   "2026-08-24",
+   33.38
+  ],
+  [
+   "2026-08-31",
+   33.65
+  ],
+  [
+   "2026-09-07",
+   33.67
+  ],
+  [
+   "2026-09-14",
+   34.07
+  ],
+  [
+   "2026-09-21",
+   34.47
+  ],
+  [
+   "2026-09-28",
+   33.02
+  ],
+  [
+   "2026-10-05",
+   33.8
+  ],
+  [
+   "2026-10-12",
+   34.36
+  ],
+  [
+   "2026-10-19",
+   33.9
+  ],
+  [
+   "2026-10-26",
+   34.32
+  ],
+  [
+   "2026-11-02",
+   34.35
+  ],
+  [
+   "2026-11-09",
+   34.86
+  ],
+  [
+   "2026-11-16",
+   34.87
+  ],
+  [
+   "2026-11-23",
+   33.72
+  ],
+  [
+   "2026-11-30",
+   31.81
+  ],
+  [
+   "2026-12-07",
+   32.52
+  ],
+  [
+   "2026-12-14",
+   32.96
+  ],
+  [
+   "2026-12-21",
+   33.81
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 10,
+  "pct": 4.1,
+  "suma_12m": 1.3856
+ },
  "serie": "23",
  "sitio": "https://www.alominfra.com/fibra-e-mx",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": -18.5
 }

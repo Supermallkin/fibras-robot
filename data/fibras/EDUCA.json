@@ -3,6 +3,13 @@
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-23",
+    "fecha_pago": "2026-11-24",
+    "monto": "$0.6539846158358040 pesos por CBFI",
+    "monto_num": 0.653984615835804,
+    "periodo": "3T26"
+   },
    "fecha": "2026-11-27T13:43",
    "id": 205822,
    "importante": true,
@@ -15,12 +22,21 @@
     "El pago en efectivo será en una sola exhibición el 24 de noviembre de 2026; el ex derecho y el registro serán el 23 de noviembre de 2026."
    ],
    "resumen": "Fibra Educa informó un ajuste al monto por CBFI del tercer anticipo a cuenta de la distribución del resultado fiscal 2026 y reembolso de patrimonio, debido a que solo se pudieron poner en circulación 3,444 CBFIs a tiempo. El monto total aprobado permanece sin cambio en $802,940,257.00 pesos y el pago se realizará el 24 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Ajuste al tercer anticipo: pago de $0.6539846 por CBFI el 24 de noviembre",
    "titulo": "ALCANCE AL EVENTO RELEVANTE PUBLICADO EL 12 DE NOVIEMBRE DE 2026, RELATIVO AL TERCER ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122080_EDUCA_2026_122080-261127-cff97968_1795808595319.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-23",
+    "fecha_pago": "2026-11-24",
+    "monto": "$0.6539809468795480 pesos por CBFI",
+    "monto_num": 0.653980946879548,
+    "periodo": "3T26"
+   },
    "fecha": "2026-11-12T18:39",
    "id": 205732,
    "importante": true,
@@ -33,12 +49,15 @@
     "Fecha de pago: 24 de noviembre de 2026; aprobado por el Comité Técnico el 23 de octubre de 2026."
    ],
    "resumen": "Fibra Educa informó que el Comité Técnico aprobó el tercer anticipo a cuenta de la distribución del resultado fiscal de 2026 y reembolso de patrimonio, por un monto total de $802,940,257. El pago en efectivo se hará en una sola exhibición el 24 de noviembre de 2026.",
+   "rutina": false,
+   "titular": "Tercer anticipo de $802.9 millones; pago de $0.65398 por CBFI el 24 de noviembre",
    "titulo": "TERCER ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121944_EDUCA_2026_121944-261112-a801fd5b_1794530378472.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-06T14:13",
    "id": 205700,
    "importante": false,
@@ -51,12 +70,15 @@
     "Al concluir la puesta en circulación, Fibra Educa tendrá 1,227,773,165 CBFIs en circulación."
    ],
    "resumen": "Fibra Educa anunció la puesta en circulación de 10,332 CBFIs que estaban en tesorería para liquidar el 50% de los emolumentos a miembros independientes por su asistencia a comités en octubre de 2026. Tras este proceso, los CBFIs en circulación ascenderán a 1,227,773,165.",
+   "rutina": false,
+   "titular": "Pondrá en circulación 10,332 CBFIs para emolumentos de octubre",
    "titulo": "FIBRA EDUCA ANUNCIA EL PROCESO DE PUESTA EN CIRCULACIÓN DE 10,332 CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS (\"CBFIS\")",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121893_EDUCA_2026_121893-261106-dd93712f_1793996012763.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-30T13:38",
    "id": 205640,
    "importante": true,
@@ -69,12 +91,15 @@
     "El reporte completo está disponible en la BMV, la CNBV y la página electrónica de Fibra Educa; el fideicomiso es el 3277"
    ],
    "resumen": "Fibra Educa informó la publicación de su reporte del tercer trimestre 2026, con resultados no auditados de sus operaciones por los periodos de tres y nueve meses terminados el 30 de septiembre de 2026. El aviso no incluye cifras financieras; el reporte está disponible en la BMV, la CNBV y la página de Fibra Educa.",
+   "rutina": false,
+   "titular": "Publica resultados no auditados del tercer trimestre 2026",
    "titulo": "RESULTADOS NO AUDITADOS DEL TERCER TRIMESTRE 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121804_EDUCA_2026_121804-261030-2b78f354_1793389110869.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-28T14:55",
    "id": 204952,
    "importante": true,
@@ -87,12 +112,21 @@
     "El documento no indica el monto de la transacción ni el precio por CBFI"
    ],
    "resumen": "Fibra Educa formalizó ante fedatario público la adquisición de un inmueble en Silao de la Victoria, Guanajuato, con una superficie aproximada de 51.5 hectáreas, con cargo al patrimonio del fideicomiso. La operación amplía la reserva territorial de la fibra y diversifica geográficamente sus activos.",
+   "rutina": false,
+   "titular": "Adquiere inmueble de 51.5 hectáreas en Silao, Guanajuato",
    "titulo": "ADQUISICIÓN DE UN INMUEBLE EN EL MUNICIPIO DE SILAO DE LA VICTORIA, ESTADO DE GUANAJUATO.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120575_EDUCA_2026_120575-260828-81be4d06_1787950500327.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": null,
+    "monto": "$0.6513920318475700 pesos por CBFI",
+    "monto_num": 0.65139203184757,
+    "periodo": "2T26"
+   },
    "fecha": "2026-08-25T17:53",
    "id": 204933,
    "importante": true,
@@ -105,12 +139,21 @@
     "Solo 3,238 CBFIs se pudieron poner en circulación a tiempo, destinados a emolumentos de los miembros independientes del Comité Técnico por sesiones del segundo trimestre de 2026."
    ],
    "resumen": "Fibra Educa informó un ajuste al monto por CBFI del segundo anticipo a cuenta de la distribución del resultado fiscal 2026 y reembolso de patrimonio, debido a que solo se pudieron poner en circulación 3,238 CBFIs destinados al pago de emolumentos de miembros independientes del Comité Técnico. El monto total aprobado de $799,750,708.00 pesos no cambia; el pago por CBFI sube ligeramente a $0.6513920318475700 pesos.",
+   "rutina": false,
+   "titular": "Ajuste al segundo anticipo: pago de $0.6513920 por CBFI",
    "titulo": "ALCANCE AL EVENTO RELEVANTE PUBLICADO EL 17 DE AGOSTO DE 2026, RELATIVO AL SEGUNDO ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120530_EDUCA_2026_120530-260825-b5ddc680_1787701991317.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-25",
+    "fecha_pago": "2026-08-26",
+    "monto": "$0.6513885959927900 pesos por CBFI",
+    "monto_num": 0.65138859599279,
+    "periodo": "2T26"
+   },
    "fecha": "2026-08-17T19:03",
    "id": 204884,
    "importante": true,
@@ -123,12 +166,15 @@
     "Ex derecho y registro: 25 de agosto de 2026; aprobado por el Comité Técnico en sesión del 23 de julio de 2026."
    ],
    "resumen": "Fibra Educa anunció un segundo anticipo a cuenta de la distribución del resultado fiscal 2026 y reembolso de patrimonio, aprobado por su Comité Técnico, por un monto total de $799,750,708 pesos. El pago se hará en una sola exhibición el 26 de agosto de 2026, con ex derecho y registro el 25 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Segundo anticipo de $799.75 millones; pago de $0.65139 por CBFI el 26 de agosto",
    "titulo": "SEGUNDO ANTICIPO A CUENTA DE LA DISTRIBUCIÓN DEL RESULTADO FISCAL POR EL EJERCICIO QUE TERMINARÁ EL 31 DE DICIEMBRE DE 2026 Y REEMBOLSO DE PATRIMONIO.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120390_EDUCA_2026_120390-260817-9c279d2c_1787014988923.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-14T14:22",
    "id": 204879,
    "importante": false,
@@ -141,19 +187,33 @@
     "Al concluir, los CBFIs en circulación serán 1,227,762,833."
    ],
    "resumen": "Fibra Educa anunció la puesta en circulación de 9,714 CBFIs que estaban en tesorería para liquidar el 50% de los emolumentos de miembros independientes por su asistencia a comités en julio de 2026. Tras concluir el proceso, los CBFIs en circulación de Fibra Educa ascenderán a 1,227,762,833.",
+   "rutina": false,
+   "titular": "Pondrá en circulación 9,714 CBFIs para emolumentos de julio",
    "titulo": "FIBRA EDUCA ANUNCIA EL PROCESO DE PUESTA EN CIRCULACIÓN DE 9,714 CERTIFICADOS BURSÁTILES FIDUCIARIOS INMOBILIARIOS (\"CBFIS\").",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120376_EDUCA_2026_120376-260814-01aca933_1786738935924.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 61388658250,
+ "capitalizacion": 58319225338,
  "cbfis": 1227773165,
  "clave": "EDUCA",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-11-27",
+  "aviso_id": 205822,
+  "fecha_ex": "2026-11-23",
+  "fecha_pago": "2026-11-24",
+  "monto": "$0.6539846158358040 pesos por CBFI",
+  "monto_num": 0.653984615835804,
+  "periodo": "3T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122080_EDUCA_2026_122080-261127-cff97968_1795808595319.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "affo": "Ps. 802,940 miles",
-   "area_rentable": "632,655 m²",
+   "area_rentable": "632,655 m2",
    "deuda_total": "Ps. 10,405,628 miles (deuda financiera no circulante neta)",
    "distribucion_por_cbfi": "Ps. 0.653986",
    "ffo": "Ps. 817,965 miles",
@@ -168,66 +228,417 @@
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.653986,
   "doc_id": 205635,
+  "en_corto": "Fibra Educa reporta NOI de Ps. 967,106 miles (-0.02%) y AFFO de Ps. 802,940 miles (+2.04%), con distribución récord de Ps. 0.653986 por CBFI.",
   "fecha": "2026-10-30T11:52",
+  "num": {
+   "affo_mm": 802.94,
+   "area_m2": 632655.0,
+   "distribucion_por_cbfi": 0.654,
+   "ffo_mm": 817.965,
+   "ingresos_mm": 1111.111,
+   "moneda": "MXN",
+   "noi_mm": 967.106,
+   "ocupacion_pct": 100.0,
+   "propiedades": 77.0
+  },
   "otros": [
    {
-    "nombre": "CBFIs en circulación",
+    "nombre": "Plusvalía del CBFI en el año",
+    "valor": "0.97%"
+   },
+   {
+    "nombre": "Rendimiento total acumulado por CBFI",
+    "valor": "4.76%"
+   },
+   {
+    "nombre": "Precio de cotización del CBFI al cierre del 3T26",
+    "valor": "Ps. 52.00"
+   },
+   {
+    "nombre": "Número de CBFIs en circulación",
     "valor": "1,227,762,833"
    },
    {
     "nombre": "Contratos de arrendamiento",
-    "valor": "41"
+    "valor": "41 contratos con 5 arrendatarios"
    },
    {
-    "nombre": "Arrendatarios",
-    "valor": "5"
-   },
-   {
-    "nombre": "Superficie adquirida en Silao",
+    "nombre": "Superficie del terreno adquirido en Silao",
     "valor": "50.66 hectáreas"
    },
    {
-    "nombre": "Precio de adquisición del inmueble",
-    "valor": "Ps. 468,000 miles"
-   },
-   {
-    "nombre": "Monto de emisión BVS Serie 26",
+    "nombre": "Monto de la emisión de BVS serie 26",
     "valor": "Ps. 3,999,999 miles"
    },
    {
-    "nombre": "Demanda de BVS Serie 26",
-    "valor": "1.79 veces el monto colocado"
-   },
-   {
-    "nombre": "Participación de Nacer Global en CBFIs",
-    "valor": "64.14%"
+    "nombre": "Recuperación de pérdidas consecuenciales por seguro",
+    "valor": "Ps. 294,868 miles"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos por arrendamiento del 3T26 disminuyeron 0.84% anual a $1,111,111 miles.",
-   "NOI del 3T26 fue de $967,106 miles, una ligera baja de 0.02% anual; margen NOI de 87.04%.",
-   "AFFO del 3T26 creció 2.04% a $802,940 miles, equivalente a $0.653986 por CBFI.",
-   "Se emitió BVS Serie 26 por $3,999,999 miles, con demanda de 1.79 veces el monto colocado.",
-   "Se adquirió un inmueble de 50.66 hectáreas en Silao, Guanajuato, por $468,000 miles más gastos de $17,876 miles.",
-   "Se aprobó un fondo de recompra de CBFIs por hasta $100,000 miles y una emisión de CBFIs en tesorería por hasta $500,000 miles."
+   "Ingresos por arrendamiento del 3T26: Ps. 1,111,111 miles, -0.84% vs 3T25.",
+   "NOI del 3T26: Ps. 967,106 miles, -0.02% anual; margen NOI 87.04%.",
+   "AFFO del 3T26: Ps. 802,940 miles, +2.04% anual; AFFO por CBFI Ps. 0.653986.",
+   "Distribución aprobada de Ps. 802,940 miles (Ps. 0.653986 por CBFI), la más alta desde 2018.",
+   "Emisión de Bonos Vinculados a Sostenibilidad serie 26 por Ps. 3,999,999 miles el 19 de junio de 2026.",
+   "Adquisición de inmueble de 50.66 hectáreas en Silao, Guanajuato, por Ps. 468,000 miles."
   ],
-  "resumen": "En el 3T26, Fibra Educa reportó ingresos por arrendamiento de $1,111,111 miles, una disminución de 0.84% anual, debido principalmente a la reducción temporal de rentas por reconversión de activos. El NOI fue de $967,106 miles, prácticamente sin cambio (-0.02%), con un margen NOI de 87.04%. El AFFO aumentó 2.04% a $802,940 miles, impulsado por el desempeño operativo. La compañía realizó una emisión de Bonos Vinculados a la Sostenibilidad por $3,999,999 miles y adquirió un terreno en Silao, Guanajuato. Se anunció la distribución más alta desde el inicio de operaciones, con un pago por CBFI de $0.653986.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_3_121791-261030-9571dce8_1793382766402.pdf"
+  "rendimiento_reportado": 4.76,
+  "resumen": "En el 3T26, Fibra Educa mantuvo ingresos por arrendamiento de Ps. 1,111,111 miles, una ligera disminución de 0.84% anual, debido a reducciones temporales por reconversión de activos. El NOI fue de Ps. 967,106 miles, prácticamente estable (-0.02%), con un margen NOI de 87.04%. El AFFO aumentó 2.04% a Ps. 802,940 miles, impulsado por el desempeño operativo. La utilidad integral neta creció 0.52% a Ps. 782,540 miles. Se realizó una emisión de bonos por Ps. 3,999,999 miles y se adquirió un terreno en Silao, Guanajuato.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_3_121791-261030-9571dce8_1793382766402.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203387,
+   "num": {
+    "affo_mm": 795.586,
+    "area_m2": 632655.0,
+    "distribucion_por_cbfi": 0.648,
+    "ffo_mm": 1096.237,
+    "ingresos_mm": 1112.498,
+    "moneda": "MXN",
+    "noi_mm": 1232.381,
+    "propiedades": 78.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2025_4D_117467-260506-d3390743_1778099415226.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203167,
+   "num": {
+    "affo_mm": 797.499,
+    "area_m2": 632655.0,
+    "distribucion_por_cbfi": 0.648,
+    "ffo_mm": 1099.142,
+    "ingresos_mm": 1389.607,
+    "moneda": "MXN",
+    "noi_mm": 1234.804,
+    "ocupacion_pct": 100.0,
+    "propiedades": 78.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_1_113193-260430-63240fca_1777559253070.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204716,
+   "num": {
+    "affo_mm": 799.751,
+    "area_m2": 632655.0,
+    "distribucion_por_cbfi": 0.6514,
+    "ffo_mm": 814.526,
+    "ingresos_mm": 1095.972,
+    "moneda": "MXN",
+    "noi_mm": 952.662,
+    "propiedades": 78.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_2_120098-260731-64cddb66_1785512863837.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205635,
+   "num": {
+    "affo_mm": 802.94,
+    "area_m2": 632655.0,
+    "distribucion_por_cbfi": 0.654,
+    "ffo_mm": 817.965,
+    "ingresos_mm": 1111.111,
+    "moneda": "MXN",
+    "noi_mm": 967.106,
+    "ocupacion_pct": 100.0,
+    "propiedades": 77.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_EDUCA_2026_3_121791-261030-9571dce8_1793382766402.pdf"
+  }
+ ],
  "nombre": "Fibra Educa",
+ "pagos": [
+  {
+   "fecha": "2025-03-13",
+   "monto": 0.630217
+  },
+  {
+   "fecha": "2025-05-23",
+   "monto": 0.634109
+  },
+  {
+   "fecha": "2025-08-22",
+   "monto": 0.635337
+  },
+  {
+   "fecha": "2025-11-21",
+   "monto": 0.640943
+  },
+  {
+   "fecha": "2026-03-12",
+   "monto": 0.648016
+  },
+  {
+   "fecha": "2026-05-25",
+   "monto": 0.64956
+  },
+  {
+   "fecha": "2026-08-25",
+   "monto": 0.651391
+  },
+  {
+   "fecha": "2026-11-23",
+   "monto": 0.653981
+  }
+ ],
  "precio": {
-  "fecha": "2026-11-30T11:28",
+  "fecha": "2026-12-21T14:55",
   "moneda": "MXN",
   "simbolo": "EDUCA18.MX",
-  "valor": 50.0
+  "valor": 47.5
  },
+ "precios": [
+  [
+   "2025-12-15",
+   50.0
+  ],
+  [
+   "2025-12-22",
+   50.0
+  ],
+  [
+   "2025-12-29",
+   51.5
+  ],
+  [
+   "2026-01-05",
+   51.5
+  ],
+  [
+   "2026-01-12",
+   48.89
+  ],
+  [
+   "2026-01-19",
+   49.0
+  ],
+  [
+   "2026-01-26",
+   49.0
+  ],
+  [
+   "2026-02-02",
+   49.0
+  ],
+  [
+   "2026-02-09",
+   49.0
+  ],
+  [
+   "2026-02-16",
+   49.0
+  ],
+  [
+   "2026-02-23",
+   47.7
+  ],
+  [
+   "2026-03-02",
+   47.7
+  ],
+  [
+   "2026-03-09",
+   49.52
+  ],
+  [
+   "2026-03-16",
+   48.75
+  ],
+  [
+   "2026-03-23",
+   48.75
+  ],
+  [
+   "2026-03-30",
+   56.0
+  ],
+  [
+   "2026-04-06",
+   56.0
+  ],
+  [
+   "2026-04-13",
+   57.0
+  ],
+  [
+   "2026-04-20",
+   56.5
+  ],
+  [
+   "2026-04-27",
+   55.0
+  ],
+  [
+   "2026-05-04",
+   57.0
+  ],
+  [
+   "2026-05-11",
+   59.01
+  ],
+  [
+   "2026-05-18",
+   59.0
+  ],
+  [
+   "2026-05-25",
+   56.99
+  ],
+  [
+   "2026-06-01",
+   53.9
+  ],
+  [
+   "2026-06-08",
+   53.9
+  ],
+  [
+   "2026-06-15",
+   53.9
+  ],
+  [
+   "2026-06-22",
+   53.9
+  ],
+  [
+   "2026-06-29",
+   52.5
+  ],
+  [
+   "2026-07-06",
+   52.5
+  ],
+  [
+   "2026-07-13",
+   54.5
+  ],
+  [
+   "2026-07-20",
+   54.5
+  ],
+  [
+   "2026-07-27",
+   54.0
+  ],
+  [
+   "2026-08-03",
+   54.0
+  ],
+  [
+   "2026-08-10",
+   54.0
+  ],
+  [
+   "2026-08-17",
+   52.5
+  ],
+  [
+   "2026-08-24",
+   52.5
+  ],
+  [
+   "2026-08-31",
+   54.0
+  ],
+  [
+   "2026-09-07",
+   52.0
+  ],
+  [
+   "2026-09-14",
+   52.0
+  ],
+  [
+   "2026-09-21",
+   52.0
+  ],
+  [
+   "2026-09-28",
+   51.5
+  ],
+  [
+   "2026-10-05",
+   51.0
+  ],
+  [
+   "2026-10-12",
+   51.0
+  ],
+  [
+   "2026-10-19",
+   51.0
+  ],
+  [
+   "2026-10-26",
+   51.0
+  ],
+  [
+   "2026-11-02",
+   53.4
+  ],
+  [
+   "2026-11-09",
+   53.4
+  ],
+  [
+   "2026-11-16",
+   53.4
+  ],
+  [
+   "2026-11-23",
+   50.0
+  ],
+  [
+   "2026-11-30",
+   50.0
+  ],
+  [
+   "2026-12-07",
+   50.0
+  ],
+  [
+   "2026-12-14",
+   50.0
+  ],
+  [
+   "2026-12-21",
+   47.5
+  ]
+ ],
  "rendimiento": {
-  "anualizado": 2.6159,
-  "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 5.23
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 5.48,
+  "suma_12m": 2.6029
  },
  "serie": "18",
  "sitio": "http://fibraeduca.com/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.4,
+  "ffo_mm": 0.4,
+  "ingresos_mm": 1.4,
+  "noi_mm": 1.5
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": -5.0
 }

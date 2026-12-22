@@ -3,6 +3,7 @@
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-11T16:52",
    "id": 205936,
    "importante": true,
@@ -15,12 +16,15 @@
     "El documento no precisa montos, fechas de pago ni condiciones de la reestructura"
    ],
    "resumen": "Fibra Infraex informó la publicación del folleto informativo relacionado con su reestructura societaria, así como que existe información financiera pendiente de incorporarse. El aviso corresponde al 11 de diciembre de 2026 y no detalla montos ni condiciones de la operación en el texto disponible.",
+   "rutina": false,
+   "titular": "Publica folleto de reestructura societaria; falta información financiera",
    "titulo": "FIBRA INFRAEX INFORMA SOBRE LA PUBLICACIÓN DEL FOLLETO INFORMATIVO DE REESTRUCTURA SOCIETARIA, Y LA INFORMACIÓN FINANCIERA PENDIENTE DE INCORPORACIÓN",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122295_INFRAEX_2026_122295-261211-85c73c51_1797029572283.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-08T18:20",
    "id": 205901,
    "importante": true,
@@ -33,12 +37,21 @@
     "El administrador convocará a una asamblea de tenedores de los CBFEs Serie A para presentar información sobre el contrato y el seguimiento de la operación."
    ],
    "resumen": "Fibra Infraex (INFRAEX18) informó que firmó un contrato de compraventa para adquirir las acciones de un activo de infraestructura social, operación que aún está sujeta al cumplimiento de condiciones suspensivas. El administrador convocará a una asamblea de tenedores de CBFEs Serie A para presentar información del contrato y el seguimiento de la operación.",
+   "rutina": false,
+   "titular": "Firma contrato para adquirir activo de infraestructura social",
    "titulo": "FIBRA INFRAEX INFORMA QUE HA FIRMADO UN CONTRATO DE COMPRAVENTA SUJETO A CONDICIONES SUSPENSIVAS PARA LA ADQUISICIÓN DE UN ACTIVO.",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122249_INFRAEX_2026_122249-261208-63a7299e_1796775622298.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-23",
+    "fecha_pago": "2026-11-24",
+    "monto": "$0.34 MXN por CBFE",
+    "monto_num": 0.34,
+    "periodo": "4T26"
+   },
    "fecha": "2026-11-13T16:42",
    "id": 205757,
    "importante": true,
@@ -51,12 +64,21 @@
     "Fecha de pago: 24 de noviembre de 2026; fecha ex-derecho y de registro: 23 de noviembre de 2026. El importe fue revisado por el Comité Técnico."
    ],
    "resumen": "Fibra Infraex (INFRAEX18) anunció una distribución trimestral de flujo a tenedores de CBFE Serie \"B\" por un monto total de $160,717,537.26 pesos mexicanos, equivalente a $0.3400000000000 pesos por CBFE. El pago se realizará el 24 de noviembre de 2026, con fecha ex-derecho y de registro el 23 de noviembre de 2026, bajo el concepto de dividendo a cuenta del resultado fiscal proyectado de 2026.",
+   "rutina": false,
+   "titular": "Distribución trimestral Serie B de $0.34 por CBFE",
    "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $160,717,537.26 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL PROYECTADO PARA EJERCICIO 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121975_INFRAEX_2026_121975-261113-c9649798_1794609732849.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-10-09",
+    "fecha_pago": "2026-10-12",
+    "monto": "$0.52 MXN por CBFE",
+    "monto_num": 0.52,
+    "periodo": "3T26"
+   },
    "fecha": "2026-10-01T17:10",
    "id": 205201,
    "importante": true,
@@ -69,12 +91,21 @@
     "Número de CBFEs: 472,698,639; concepto: dividendo a cuenta de resultado fiscal proyectado para el ejercicio 2026."
    ],
    "resumen": "Fibra Infraex anunció una distribución trimestral a los tenedores de CBFE Serie \"B\" por un monto total de $245,803,292.28 pesos mexicanos, equivalente a $0.5200000000000 pesos por CBFE, bajo el concepto de dividendo a cuenta de resultado fiscal proyectado para el ejercicio 2026.",
+   "rutina": false,
+   "titular": "Distribución trimestral Serie B de $0.52 por CBFE",
    "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $245,803,292.28 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL PROYECTADO PARA EJERCICIO 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121045_INFRAEX_2026_121045-261001-245381ec_1790896221238.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-09-08",
+    "fecha_pago": "2026-09-09",
+    "monto": "$0.52 MXN por CBFE",
+    "monto_num": 0.52,
+    "periodo": "3T26"
+   },
    "fecha": "2026-08-31T16:17",
    "id": 204960,
    "importante": true,
@@ -87,12 +118,15 @@
     "Número de CBFEs: 472,698,639; concepto: dividendo a cuenta de resultado fiscal proyectado para 2026"
    ],
    "resumen": "Fibra Infraex anunció una distribución trimestral a los tenedores de CBFE Serie \"B\" por un monto total de $245,803,292.28 pesos mexicanos, equivalente a $0.5200000000000 pesos por CBFE, bajo el concepto de dividendo a cuenta del resultado fiscal proyectado para el ejercicio 2026. El pago se realizará el 9 de septiembre de 2026.",
+   "rutina": false,
+   "titular": "Distribución trimestral Serie B de $0.52 por CBFE",
    "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $245,803,292.28 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL PROYECTADO PARA EJERCICIO 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120590_INFRAEX_2026_120590-260831-0924ff05_1788214627774.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-07T15:14",
    "id": 204841,
    "importante": false,
@@ -105,12 +139,15 @@
     "El comunicado indica que dicho proceso ya concluyó."
    ],
    "resumen": "Fibra Infraex informó que concluyó el proceso de revisión y auditoría que la autoridad fiscal inició durante el ejercicio 2024 respecto del fideicomiso 3369. El aviso no detalla el resultado de dicha revisión ni montos involucrados.",
+   "rutina": false,
+   "titular": "Concluye revisión y auditoría fiscal del fideicomiso 3369",
    "titulo": "FIBRA INFRAEX ANUNCIA QUE CONCLUYÓ EL PROCESO DE REVISIÓN Y AUDITORÍA QUE LA AUTORIDAD FISCAL INICIO DURANTE EL EJERCICIO 2024 PARA EL FIDEICOMISO 3369",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120308_INFRAEX_2026_120308-260807-21b16619_1786137242632.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-28T05:04",
    "id": 204563,
    "importante": false,
@@ -123,12 +160,21 @@
     "El aviso indica que no hay métricas definidas por la entidad ni riesgos u objetivos reportados; varias secciones quedaron en blanco y las cartas de verificación están vacías"
    ],
    "resumen": "Fibra Infraex (INFRAEX, Fideicomiso 3369, administrado por Administrador Fibraestructura y con Banco Actinver como fiduciario) presentó su Informe de Sostenibilidad 2025 bajo las normas IFRS S1-S2. El documento no reporta métricas, riesgos, oportunidades ni objetivos relacionados con sostenibilidad o clima.",
+   "rutina": false,
+   "titular": "Presenta Informe de Sostenibilidad 2025 sin métricas ni objetivos",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/_INFRAEX_2025_119821-260728-071128e8.html"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-06-25",
+    "fecha_pago": "2026-06-26",
+    "monto": "$0.52 MXN por CBFE",
+    "monto_num": 0.52,
+    "periodo": "2T26"
+   },
    "fecha": "2026-06-17T18:56",
    "id": 203964,
    "importante": true,
@@ -141,6 +187,8 @@
     "Número de CBFEs: 472,698,639; tipo de distribución: trimestral."
    ],
    "resumen": "Fibra Infraex anunció una distribución trimestral de flujo a los tenedores de CBFE Serie 'B' por un monto total de $245,803,292.28 pesos mexicanos, equivalente a $0.5200000000000 pesos por CBFE. El pago se realizará el 26 de junio de 2026 bajo el concepto de dividendo a cuenta de resultado fiscal 2026.",
+   "rutina": false,
+   "titular": "Distribución trimestral Serie B de $0.52 por CBFE",
    "titulo": "FIBRA INFRAEX ANUNCIA DISTRIBUCIÓN DE FLUJO TRIMESTRAL A LOS TENEDORES DE CBFE SERIE \"B\" POR UN MONTO DE $245,803,292.28 PESOS MEXICANOS BAJO EL CONCEPTO DIVIDENDO A CUENTA DE RESULTADO FISCAL 2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_118980_INFRAEX_2026_118980-260617-e404f9d4_1781744180947.pdf"
   }
@@ -149,65 +197,144 @@
  "capitalizacion": null,
  "cbfis": 472698649,
  "clave": "INFRAEX",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-11-13",
+  "aviso_id": 205757,
+  "fecha_ex": "2026-11-23",
+  "fecha_pago": "2026-11-24",
+  "monto": "$0.34 MXN por CBFE",
+  "monto_num": 0.34,
+  "periodo": "4T26",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121975_INFRAEX_2026_121975-261113-c9649798_1794609732849.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "distribucion_por_cbfi": "$0.52 por CBFE Serie B"
+   "distribucion_por_cbfi": "$0.52 por CBFE"
   },
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.52,
   "doc_id": 205558,
+  "en_corto": "INFRAEX distribuyó $0.52 por CBFE y acumula $2.08 en el año, récord en cuatro años.",
   "fecha": "2026-10-28T18:22",
+  "num": {
+   "distribucion_por_cbfi": 0.52,
+   "moneda": "MXN"
+  },
   "otros": [
    {
-    "nombre": "Fondos en fideicomiso",
-    "valor": "$197.6 MDP"
-   },
-   {
-    "nombre": "Participación en Promovidas",
+    "nombre": "Participación en promovidas del trimestre",
     "valor": "$240.0 MDP"
    },
    {
-    "nombre": "Gastos de operación del trimestre",
-    "valor": "$17.8 MDP"
-   },
-   {
     "nombre": "Resultado neto del trimestre",
-    "valor": "($10.3) MDP"
+    "valor": "-$10.3 MDP"
    },
    {
-    "nombre": "Distribuciones acumuladas 2026",
-    "valor": "$984.8 MDP"
+    "nombre": "Fondos en fideicomiso al cierre",
+    "valor": "$197.6 MDP"
+   },
+   {
+    "nombre": "Patrimonio del fideicomiso al cierre",
+    "valor": "$7,959.3 MDP"
+   },
+   {
+    "nombre": "Distribuciones acumuladas en el año",
+    "valor": "$984.8 MDP ($2.08 por CBFE)"
+   },
+   {
+    "nombre": "Pago extraordinario de ISR y recargos",
+    "valor": "$236.6 MDP"
    },
    {
     "nombre": "Participación en Proyecto Vialidad",
     "valor": "90.00%"
    },
    {
-    "nombre": "Participación en Proyecto Durango",
-    "valor": "50.59%"
-   },
-   {
-    "nombre": "Participación en Proyecto Michoacán",
-    "valor": "50.59%"
+    "nombre": "Participación en Proyectos Durango y Michoacán",
+    "valor": "50.59% cada uno"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Pérdida neta de $10.3 MDP en el 3T26, afectada por pago de ISR de $105.9 MDP y actualización/recargos de $130.7 MDP por revisión del SAT del ejercicio 2018.",
-   "Participación en Promovidas de $240.0 MDP, un aumento de 36.1% vs. 3T25.",
-   "Distribución de $0.52 por CBFE Serie B ($245.8 MDP) pagada el 9 de septiembre de 2026.",
-   "Distribuciones acumuladas al 3T26 de $984.8 MDP ($2.08 por CBFE), récord para el mismo periodo en los últimos 4 años.",
-   "Fondos en fideicomiso de $197.6 MDP al cierre de septiembre, una disminución neta de $102.6 MDP vs. 2T26.",
-   "Gastos de operación del trimestre de $17.8 MDP, una disminución de 13.5% vs. 3T25."
+   "Distribución trimestral de $0.52 por CBFE Serie B pagada el 9 de septiembre de 2026.",
+   "Distribuciones acumuladas en el año por $984.8 MDP ($2.08 por CBFE), cifra récord en cuatro años.",
+   "Participación en promovidas del trimestre: $240.0 MDP, +36.1% vs 3T25.",
+   "Resultado neto del trimestre: -$10.3 MDP por pago extraordinario de ISR y recargos por $236.6 MDP (revisión fiscal 2018).",
+   "Fondos en fideicomiso al cierre: $197.6 MDP, una disminución de $102.6 MDP vs 2T26.",
+   "Distribución adicional de $245.8 MDP ($0.52 por CBFE) realizada el 12 de octubre de 2026."
   ],
-  "resumen": "En el 3T26, Fibra Infraex reportó una pérdida neta de $10.3 MDP, principalmente por un evento extraordinario derivado del cierre de revisión de gabinete del SAT del ejercicio 2018, que implicó un pago de ISR de $105.9 MDP más actualización y recargos de $130.7 MDP. La participación en Promovidas ascendió a $240.0 MDP, un incremento de 36.1% contra el 3T25. Se realizó una distribución de $0.52 por CBFE Serie B, equivalente a $245.8 MDP, pagada el 9 de septiembre de 2026. Acumulado al cierre de septiembre, las distribuciones suman $984.8 MDP ($2.08 por CBFE), cifra récord para el mismo periodo de los últimos cuatro años. Los fondos en fideicomiso disminuyeron a $197.6 MDP, una reducción neta de $102.6 MDP respecto al 2T26.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_3_121655-261028-5c3e81ae_1793233340308.pdf"
+  "rendimiento_reportado": 11.26,
+  "resumen": "En el 3T26, INFRAEX realizó una distribución de $0.52 por CBFE Serie B, con lo que acumula $2.08 por CBFE en el año, cumpliendo su compromiso anual. La participación en promovidas aumentó 36.1% a $240.0 MDP, pero el resultado neto fue negativo en $10.3 MDP debido a un evento extraordinario: el pago de ISR, actualización y recargos por $236.6 MDP derivado de una revisión fiscal del ejercicio 2018. Los fondos en fideicomiso disminuyeron a $197.6 MDP y el patrimonio neto bajó a $7,959.3 MDP. La administración espera mantener distribuciones estables y un rendimiento anual del 11.26%.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_3_121655-261028-5c3e81ae_1793233340308.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203067,
+   "num": {
+    "distribucion_por_cbfi": 0.52,
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2025_4D_113048-260429-8bb5b310_1777498160553.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203009,
+   "num": {
+    "distribucion_por_cbfi": 1.04,
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_1_112958-260429-99cf1c1b_1777447274060.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204296,
+   "num": {
+    "distribucion_por_cbfi": 0.52,
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_2_119687-260724-28ae6fea_1784931190735.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205558,
+   "num": {
+    "distribucion_por_cbfi": 0.52,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_INFRAEX-3369_2026_3_121655-261028-5c3e81ae_1793233340308.pdf"
+  }
+ ],
  "nombre": "Fibra Infraex",
+ "pagos": [],
  "precio": null,
- "rendimiento": null,
+ "precios": [],
+ "rendimiento": {
+  "base": "reportado",
+  "nota": "Reportado por la fibra en su informe 3T26",
+  "pct": 11.26
+ },
  "serie": "18",
  "sitio": "https://www.invexfiduciario.com/",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.0
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": null
 }

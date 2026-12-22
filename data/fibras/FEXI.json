@@ -3,9 +3,10 @@
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-04T16:55",
    "id": 205689,
-   "importante": true,
+   "importante": false,
    "ingles": false,
    "ms": 1793832938064,
    "puntos": [
@@ -15,12 +16,21 @@
     "La emisora señala que las correcciones no modifican la información financiera enviada ni los resultados contables y financieros reportados del periodo."
    ],
    "resumen": "Fibra EXI reenvió su reporte trimestral del 3T-2026 para corregir dos datos: el EBITDA de LIPSA y la tasa de interés de un crédito con Goldman Sachs. La emisora aclara que estas correcciones no modifican la información financiera enviada ni tienen implicación en los resultados contables y financieros del periodo.",
+   "rutina": true,
+   "titular": "Reenvío reporte 3T26 corrige EBITDA de LIPSA y tasa de crédito",
    "titulo": "Reenvío Reporte Trimestral 3Q-2026",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121876_FEXI_2026_121876-261104-cefe500d_1793832938064.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-10-12",
+    "monto": "0.3094959576924 pesos moneda nacional po",
+    "monto_num": 0.3094959576924,
+    "periodo": ""
+   },
    "fecha": "2026-10-12T19:02",
    "id": 205280,
    "importante": true,
@@ -33,12 +43,15 @@
     "Fecha del pago informado: 12 de octubre de 2026."
    ],
    "resumen": "Fibra EXI informó que el 12 de octubre de 2026 el Fideicomiso Emisor realizó un pago de distribuciones a tenedores de Certificados FEXI 21 por un monto total de $444,000,000.00 M.N. El pago por certificado fue de $0.3094959576924 pesos y el 100% corresponde a reembolso de capital.",
+   "rutina": false,
+   "titular": "Pago de distribuciones por 444 millones de pesos a tenedores",
    "titulo": "Pago de distribuciones",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121157_FEXI_2026_121157-261012-e5b34a8e_1791853327858.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-25T14:01",
    "id": 204923,
    "importante": false,
@@ -51,12 +64,15 @@
     "Fecha de publicación del evento relevante: 25 de agosto de 2026; contacto: Raúl Daniel Martínez Chávez, rmartinez@mexicoinfra.com, +52 (55) 5292-4772."
    ],
    "resumen": "Fibra EXI (FEXI, Fibra E) informó, a través del administrador Mexico Infrastructure Partners F1, que no existe información pendiente de divulgar al mercado que haya ocasionado el incremento en el precio de los Certificados Bursátiles. Las variaciones registradas corresponden a la propia operación del certificado en el mercado secundario.",
+   "rutina": false,
+   "titular": "Sin información pendiente de divulgar que explique alza del certificado",
    "titulo": "Operatividad del certificado",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120519_FEXI_2026_120519-260825-0849aeea_1787688111973.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-13T16:23",
    "id": 204873,
    "importante": false,
@@ -69,12 +85,15 @@
     "Fideicomiso Irrevocable No. 5073, administrado por Mexico Infrastructure Partners F1, S.A.P.I. de C.V. (MIP)"
    ],
    "resumen": "Fibra EXI informó que el Fideicomiso Emisor renovó el Contrato de Prestación de Servicios de Formador de Mercado con BTG Pactual Casa de Bolsa, S.A. de C.V. para los CBFEs Serie 21 (clave FEXI21) que cotizan en la Bolsa Mexicana de Valores, por un periodo adicional de un año.",
+   "rutina": false,
+   "titular": "Renueva contrato de formador de mercado con BTG Pactual",
    "titulo": "Formador de Mercado",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120366_FEXI_2026_120366-260813-548247e8_1786659837427.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-31T06:38",
    "id": 204782,
    "importante": false,
@@ -87,12 +106,15 @@
     "No aparecen montos, fechas de pago, CBFIs ni propiedades en el material proporcionado"
    ],
    "resumen": "El aviso corresponde al informe de sostenibilidad 2025 de Fibra EXI (FEXI), pero el documento recibido solo contiene imágenes codificadas y el encabezado 'TAXONOMÍA S1 y S2', sin texto legible que permita extraer cifras o detalles.",
+   "rutina": false,
+   "titular": "Informe de sostenibilidad 2025 sin texto legible en el documento",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/_FEXI_2025_120224-260731-2b231fbd.html"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-26T10:49",
    "id": 204006,
    "importante": true,
@@ -105,80 +127,396 @@
     "Fideicomiso Irrevocable No. 5073, serie 21, clave de pizarra FEXI 21; fecha de publicación del evento: 22/06/2026"
    ],
    "resumen": "FEXI informó que realizó un prepago de deuda por 4,547 millones de pesos al crédito contratado con Goldman Sachs Bank USA. El prepago se hizo con recursos provenientes de la primera oferta global subsecuente de Certificados FEXI 21, conforme al destino de recursos previsto en esa oferta.",
+   "rutina": false,
+   "titular": "Prepago de deuda por 4,547 millones de pesos con Goldman Sachs",
    "titulo": "FEXI anuncia prepago de deuda",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119077_FEXI_2026_119077-260626-32c53134_1782492549362.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 25110806572,
+ "capitalizacion": 25024217584,
  "cbfis": 1443149803,
  "clave": "FEXI",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-10-12",
+  "aviso_id": 205280,
+  "fecha_ex": null,
+  "fecha_pago": "2026-10-12",
+  "monto": "0.3094959576924 pesos moneda nacional po",
+  "monto_num": 0.3094959576924,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121157_FEXI_2026_121157-261012-e5b34a8e_1791853327858.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "deuda_total": "Ps. 19,643,830 miles",
+   "deuda_total": "Ps. 19,643,830 miles (sociedades elegibles)",
    "distribucion_por_cbfi": "Ps. 0.4217",
-   "ingresos": "Ps. 4,357,889 miles"
+   "ingresos": "Ps. 4,357,889 miles (acumulado 9M26)",
+   "propiedades": "6 concesiones carreteras"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": 0.4217,
   "doc_id": 205690,
+  "en_corto": "FEXI adquirió CIBSA (Salamanca-León) y emitió 277.3 millones de CBFEs para prepagar deuda; ingresos acumulados crecieron 26.3%.",
   "fecha": "2026-11-04T16:55",
+  "num": {
+   "distribucion_por_cbfi": 0.4217,
+   "ingresos_mm": 4357.889,
+   "moneda": "MXN",
+   "propiedades": 6.0
+  },
   "otros": [
    {
     "nombre": "Utilidad neta acumulada",
     "valor": "Ps. 683,057 miles"
    },
    {
-    "nombre": "UAFIDA total de las concesiones",
-    "valor": "Ps. 3,543 miles"
-   },
-   {
-    "nombre": "Certificados en circulación",
+    "nombre": "CBFEs en circulación",
     "valor": "1,443,604,803"
    },
    {
-    "nombre": "TPDA total de las concesiones",
-    "valor": "46,356"
+    "nombre": "TPDA total ponderado",
+    "valor": "No reportado"
    },
    {
-    "nombre": "Deuda de las sociedades elegibles",
+    "nombre": "UAFIDA total 9M26",
+    "valor": "Ps. 3,543 millones"
+   },
+   {
+    "nombre": "Margen UAFIDA AQSA",
+    "valor": "86.2%"
+   },
+   {
+    "nombre": "Margen UAFIDA MAYAB",
+    "valor": "81.5%"
+   },
+   {
+    "nombre": "Margen UAFIDA CIBSA",
+    "valor": "83.5%"
+   },
+   {
+    "nombre": "Deuda total sociedades elegibles",
     "valor": "Ps. 19,643,830 miles"
-   },
-   {
-    "nombre": "Saldo insoluto crédito FEXI",
-    "valor": "Ps. 765,932 miles"
-   },
-   {
-    "nombre": "Saldo insoluto notas PGIM",
-    "valor": "Ps. 2,800,000 miles"
-   },
-   {
-    "nombre": "Monto de la distribución pagada",
-    "valor": "Ps. 489,000 miles"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Adquisición del 41.35% del capital social de CIBSA (51% de derechos económicos) el 16 de abril de 2026, incorporando la concesión Salamanca-León.",
-   "Emisión subsecuente de 277,344,350 CBFEs a Ps. 15.50 cada uno, con recursos brutos de aproximadamente Ps. 4,298,837 miles.",
-   "Prepago de Ps. 4,547,000 al crédito con Goldman Sachs el 22 de junio de 2026, dejando un saldo insoluto de Ps. 765,932.",
-   "Pago de distribución de Ps. 489,000 miles (Ps. 0.4217 por certificado) el 25 de mayo de 2026, 100% reembolso de capital.",
-   "Ingresos totales de las concesiones por Ps. 4,357,889 miles en el periodo enero-septiembre 2026, un aumento de Ps. 908,206 miles respecto a 2025.",
-   "Renovación del contrato de formador de mercado con BTG Pactual por un año adicional hasta agosto de 2027."
+   "Adquisición del 41.35% de CIBSA (51% de derechos económicos) el 16 de abril de 2026, incorporando la autopista Salamanca-León.",
+   "Emisión subsecuente de 277,344,350 CBFEs a MXN 15.50 por certificado, con recursos brutos de MXN 4,298,837 miles.",
+   "Prepago de MXN 4,547,000 al crédito con Goldman Sachs el 22 de junio de 2026; saldo insoluto de MXN 765,932.",
+   "Ingresos acumulados de las concesiones por MXN 4,357,889 miles, +26.3% vs. 2025.",
+   "Utilidad neta acumulada de MXN 683,057 miles al 30 de septiembre de 2026.",
+   "Distribución de MXN 0.4217 por certificado pagada el 25 de mayo de 2026 (100% reembolso de capital)."
   ],
-  "resumen": "Fibra EXI concluyó el tercer trimestre de 2026 con la adquisición de la autopista Salamanca-León (CIBSA) y una emisión subsecuente de certificados por 277.3 millones, cuyos recursos se usaron para prepagar deuda. Los ingresos de las concesiones crecieron a Ps. 4,357,889 miles en los primeros nueve meses, impulsados por la incorporación de CIBSA y el alza en AQSA. La utilidad neta acumulada fue de Ps. 683,057 miles. Se pagó una distribución de Ps. 0.4217 por certificado en mayo de 2026.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_3_121875-261104-bc5bfc59_1793832948601.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el trimestre, FEXI consumó la adquisición del 41.35% de CIBSA, concesionaria de la autopista Salamanca-León, y realizó una emisión subsecuente de 277,344,350 CBFEs por MXN 4,298,837 miles, cuyos recursos se destinaron a prepagar el crédito con Goldman Sachs. Los ingresos acumulados de las concesiones al 30 de septiembre de 2026 sumaron MXN 4,357,889 miles, un aumento de 26.3% frente al mismo periodo de 2025, impulsado por la incorporación de CIBSA y el crecimiento en AQSA. La utilidad neta acumulada fue de MXN 683,057 miles. Se pagó una distribución de MXN 0.4217 por certificado el 25 de mayo de 2026, 100% reembolso de capital.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_3_121875-261104-bc5bfc59_1793832948601.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203153,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2025_4D_113176-260430-d86b9de8_1777535681288.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204458,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_1_118341-260724-ec9a8bea_1784954212595.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204699,
+   "num": {
+    "distribucion_por_cbfi": 0.4217,
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_2_120069-260730-1e37f374_1785460116473.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205690,
+   "num": {
+    "distribucion_por_cbfi": 0.4217,
+    "ingresos_mm": 4357.889,
+    "moneda": "MXN",
+    "propiedades": 6.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FEXI-5073_2026_3_121875-261104-bc5bfc59_1793832948601.pdf"
+  }
+ ],
  "nombre": "Fibra EXI",
+ "pagos": [
+  {
+   "fecha": "2025-03-06",
+   "monto": 0.137573
+  },
+  {
+   "fecha": "2026-05-22",
+   "monto": 0.421724
+  },
+  {
+   "fecha": "2026-10-09",
+   "monto": 0.309496
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T13:58",
+  "fecha": "2026-12-21T14:57",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.4
+  "valor": 17.34
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   18.3
+  ],
+  [
+   "2025-12-22",
+   19.0
+  ],
+  [
+   "2025-12-29",
+   19.01
+  ],
+  [
+   "2026-01-05",
+   19.0
+  ],
+  [
+   "2026-01-12",
+   19.0
+  ],
+  [
+   "2026-01-19",
+   19.25
+  ],
+  [
+   "2026-01-26",
+   19.26
+  ],
+  [
+   "2026-02-02",
+   19.2
+  ],
+  [
+   "2026-02-09",
+   19.0
+  ],
+  [
+   "2026-02-16",
+   19.91
+  ],
+  [
+   "2026-02-23",
+   20.25
+  ],
+  [
+   "2026-03-02",
+   19.2
+  ],
+  [
+   "2026-03-09",
+   19.6
+  ],
+  [
+   "2026-03-16",
+   19.83
+  ],
+  [
+   "2026-03-23",
+   19.83
+  ],
+  [
+   "2026-03-30",
+   20.23
+  ],
+  [
+   "2026-04-06",
+   19.7
+  ],
+  [
+   "2026-04-13",
+   20.08
+  ],
+  [
+   "2026-04-20",
+   19.89
+  ],
+  [
+   "2026-04-27",
+   20.0
+  ],
+  [
+   "2026-05-04",
+   19.59
+  ],
+  [
+   "2026-05-11",
+   19.48
+  ],
+  [
+   "2026-05-18",
+   18.0
+  ],
+  [
+   "2026-05-25",
+   19.2
+  ],
+  [
+   "2026-06-01",
+   18.0
+  ],
+  [
+   "2026-06-08",
+   17.4
+  ],
+  [
+   "2026-06-15",
+   17.5
+  ],
+  [
+   "2026-06-22",
+   17.42
+  ],
+  [
+   "2026-06-29",
+   17.77
+  ],
+  [
+   "2026-07-06",
+   17.48
+  ],
+  [
+   "2026-07-13",
+   17.0
+  ],
+  [
+   "2026-07-20",
+   17.23
+  ],
+  [
+   "2026-07-27",
+   16.99
+  ],
+  [
+   "2026-08-03",
+   16.98
+  ],
+  [
+   "2026-08-10",
+   17.15
+  ],
+  [
+   "2026-08-17",
+   17.47
+  ],
+  [
+   "2026-08-24",
+   17.92
+  ],
+  [
+   "2026-08-31",
+   17.36
+  ],
+  [
+   "2026-09-07",
+   17.5
+  ],
+  [
+   "2026-09-14",
+   17.39
+  ],
+  [
+   "2026-09-21",
+   17.19
+  ],
+  [
+   "2026-09-28",
+   16.9
+  ],
+  [
+   "2026-10-05",
+   16.9
+  ],
+  [
+   "2026-10-12",
+   16.81
+  ],
+  [
+   "2026-10-19",
+   16.99
+  ],
+  [
+   "2026-10-26",
+   16.88
+  ],
+  [
+   "2026-11-02",
+   17.04
+  ],
+  [
+   "2026-11-09",
+   16.9
+  ],
+  [
+   "2026-11-16",
+   16.62
+  ],
+  [
+   "2026-11-23",
+   16.55
+  ],
+  [
+   "2026-11-30",
+   16.9
+  ],
+  [
+   "2026-12-07",
+   17.0
+  ],
+  [
+   "2026-12-14",
+   17.4
+  ],
+  [
+   "2026-12-21",
+   17.34
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 2,
+  "pct": 4.22,
+  "suma_12m": 0.7312
+ },
  "serie": "21",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.0
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": -5.2
 }

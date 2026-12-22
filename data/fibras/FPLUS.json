@@ -1,11 +1,33 @@
 {
  "avisos": [
   {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-21T18:05",
+   "id": 206031,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797897943828,
+   "puntos": [
+    "El fondo de recompra operó CBFIs durante el periodo de movimientos inusitados reportados el 21 de diciembre de 2026",
+    "La emisora no puede establecer relación exclusiva o determinante entre las operaciones y la variación del precio",
+    "No es del conocimiento de la emisora que participaran miembros del Comité Técnico, directivos de Fibra Plus o de Fibra Plus Management",
+    "La aclaración se realiza a solicitud de la Bolsa Mexicana de Valores conforme al artículo 106 de la Ley del Mercado de Valores"
+   ],
+   "resumen": "Fibra Plus informó que su fondo de recompra realizó operaciones con sus CBFIs durante el periodo de movimientos inusitados en el precio o volumen. La emisora aclaró que no puede establecer una relación exclusiva entre esas operaciones y la variación del precio, y que no tiene conocimiento de participación de consejeros ni directivos relevantes.",
+   "rutina": false,
+   "titular": "Aclara movimientos inusitados; fondo de recompra operó CBFIs",
+   "titulo": "MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DE FIBRA PLUS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122497_FPLUS_2026_122497-261221-c15c939d_1797897943828.pdf"
+  },
+  {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-18T17:04",
    "id": 206015,
-   "importante": true,
+   "importante": false,
    "ingles": false,
    "ms": 1797635091805,
    "puntos": [
@@ -15,15 +37,18 @@
     "Fideicomiso F/1110, fiduciario Banco Azteca; clave de cotización FPLUS (BMV: FPLUS16)"
    ],
    "resumen": "Fibra Plus retransmitió su reporte trimestral del 3T26, publicado originalmente el 27 de octubre de 2026, para corregir una imprecisión en el cálculo del Índice de Cobertura del Servicio de la Deuda (ICSD). La emisora aclara que la corrección no modifica la situación financiera subyacente ni representa incumplimiento, y que no hay cambios que impacten los valores más allá de ese ajuste.",
+   "rutina": true,
+   "titular": "Retransmite reporte 3T26 para corregir cálculo del ICSD",
    "titulo": "Retransmisión de Reporte Trimestral 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122429_FPLUS_2026_122429-261218-b8d6ef94_1797635091805.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-18T16:45",
    "id": 206014,
-   "importante": true,
+   "importante": false,
    "ingles": false,
    "ms": 1797633943568,
    "puntos": [
@@ -33,12 +58,15 @@
     "Tasa de ocupación de 94.07%, con incremento anual de 97 pb; renta promedio del portafolio en operación de Ps. 151.1 por m²."
    ],
    "resumen": "Fibra Plus reportó ingresos por Ps. 197.0 millones en el 3T26, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación tras la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones y se registró una pérdida neta de Ps. 36.7 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
+   "rutina": true,
+   "titular": "Ingresos 3T26 caen 8.8% anual a Ps. 197.0 millones",
    "titulo": "Reporte trimestral 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-27T17:59",
    "id": 205488,
    "importante": true,
@@ -51,12 +79,15 @@
     "La ocupación llegó a 94.07% (+97 pb anual), la renta promedio fue de Ps.151.1 por m² y el LTV se ubicó en 30.58% (-81 pb vs 3T25), con deuda de Ps.6,094 millones."
    ],
    "resumen": "Fibra Plus reportó resultados del 3T26 con ingresos de Ps.197.0 millones, una caída de 8.8% anual por menor tipo de cambio y por la rotación de activos, así como una utilidad neta consolidada negativa de Ps.36.7 millones. La ocupación subió a 94.07% y el LTV bajó a 30.58%; la empresa concretó la venta de un activo comercial y tiene más inmuebles en proceso de desinversión.",
+   "rutina": false,
+   "titular": "Resultados 3T26: ingresos Ps. 197.0 millones, ocupación 94.07%",
    "titulo": "Fibra Plus Reporta Resultados del 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121555_FPLUS_2026_121555-261027-9c075242_1793145555724.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-02T16:59",
    "id": 205207,
    "importante": false,
@@ -69,12 +100,15 @@
     "Ya se trabaja en una estrategia de comercialización para recolocar el espacio y mitigar el impacto en ocupación e ingresos por arrendamiento."
    ],
    "resumen": "Fibra Plus informó que un arrendatario de una propiedad industrial en Nogales, Sonora, notificó que no renovará su contrato de arrendamiento, por lo que se anticipa la desocupación a partir del 1 de enero de 2027. La Administración estima una disminución de 5.47% en el ingreso anualizado, pero considera que la situación no genera estrés financiero ni compromete el pago de sus obligaciones.",
+   "rutina": false,
+   "titular": "Arrendatario en Nogales no renovará; impacto de 5.47%",
    "titulo": "FIBRA PLUS INFORMA SOBRE LA NO RENOVACIÓN DE UN CONTRATO DE ARRENDAMIENTO EN NOGALES, SONORA",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121061_FPLUS_2026_121061-261002-eae5cb2b_1790981979125.pdf"
   },
   {
    "categoria": "trimestral",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-28T18:41",
    "id": 204573,
    "importante": true,
@@ -87,12 +121,15 @@
     "Deuda de Ps.6,110 millones, LTV de 30.51% (-133 pb anual) y NAV por CBFI de Ps.20.57; Espacio Condesa Comercial sigue en ruta para iniciar operaciones en 2S26."
    ],
    "resumen": "Fibra Plus reportó resultados del 2T26 con ingresos de Ps.201.7 millones (-1.6% anual) y utilidad neta consolidada de Ps.95.9 millones (-65.0%), afectada por menores ingresos, mayor gasto y un resultado financiero negativo. La ocupación se mantuvo estable en 93.31% y el LTV mejoró a 30.51%; la empresa avanzó en la venta del Portafolio Olab y en la adquisición de portafolios industriales para Fibra HD.",
+   "rutina": false,
+   "titular": "Resultados 2T26: ingresos Ps. 201.7 millones, utilidad Ps. 95.9 millones",
    "titulo": "Fibra Plus Reporta Resultados del 2T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119846_FPLUS_2026_119846-260728-185a9cd0_1785285715417.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-26T10:49",
    "id": 204008,
    "importante": false,
@@ -105,12 +142,15 @@
     "No es del conocimiento de Fibra Plus que hayan participado el Comité Técnico, directivos relevantes de la Fibra o de Fibra Plus Management, S.C."
    ],
    "resumen": "Fibra Plus aclaró, a solicitud de la Bolsa Mexicana de Valores, que el fondo de recompra realizó operaciones con sus CBFIs durante el periodo en que se registraron los movimientos inusitados en la negociación de sus valores. La Emisora señaló que no puede establecer una relación exclusiva o determinante entre esas operaciones y la variación del precio, y que no tiene conocimiento de participación de miembros de su Comité Técnico, directivos relevantes de Fibra Plus ni de Fibra Plus Management, S.C.",
+   "rutina": false,
+   "titular": "Aclara movimientos inusitados y operaciones del fondo de recompra",
    "titulo": "MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DE FIBRA PLUS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119073_FPLUS_2026_119073-260626-9b61f8af_1782492565317.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-24T13:48",
    "id": 203995,
    "importante": false,
@@ -123,12 +163,15 @@
     "Fiduciario: Banco Azteca, S.A., Institución de Banca Múltiple; fideicomiso F/1110; clave de cotización FPLUS."
    ],
    "resumen": "Fibra Plus emitió una fe de erratas sobre el aviso de movimientos inusitados en la negociación de sus CBFIs (FPLUS16, fideicomiso F/1110). La emisora señala que, con la información disponible, dichos movimientos corresponden a movimientos propios del mercado y no tiene conocimiento de participación de su consejo, directivos relevantes ni del Comité Técnico.",
+   "rutina": false,
+   "titular": "Fe de erratas sobre movimientos inusitados en la negociación",
    "titulo": "FE DE ERRATAS MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DE FIBRA PLUS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119093_FPLUS_2026_119093-260624-95f4e070_1782330512332.pdf"
   },
   {
    "categoria": "inusitados",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-19T13:28",
    "id": 203979,
    "importante": false,
@@ -141,20 +184,24 @@
     "No es del conocimiento de Fibra Plus que en esos movimientos hayan participado miembros de su Comité Técnico, directivos relevantes de la Fibra o de Fibra Plus Management, S.C.; el fideicomiso es F/1110 con Banco Azteca como fiduciario."
    ],
    "resumen": "Fibra Plus aclaró, a solicitud de la Bolsa Mexicana de Valores, que el fondo de recompra realizó operaciones con sus CBFIs durante el periodo de los movimientos inusitados reportados el 19 de junio de 2026. La Emisora indicó que no puede establecer una relación exclusiva entre esas operaciones y la variación del precio, y que no tiene conocimiento de participación de su Comité Técnico, directivos relevantes o de Fibra Plus Management, S.C.",
+   "rutina": false,
+   "titular": "Aclara movimientos inusitados; fondo de recompra operó CBFIs",
    "titulo": "MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DE FIBRA PLUS",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119048_FPLUS_2026_119048-260619-c9e340c2_1781897281907.pdf"
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3791758997,
+ "capitalizacion": 3842655091,
  "cbfis": 636201174,
  "clave": "FPLUS",
+ "desc_nav": -70.3,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
    "area_rentable": "620,361 m2",
    "deuda_total": "Ps. 6,094,087 miles",
-   "distribucion_por_cbfi": "Ps. 0.00",
    "ffo": "Ps. (9,850) miles",
    "ingresos": "Ps. 196,990 miles",
    "ltv": "30.58%",
@@ -168,33 +215,41 @@
    "valor_propiedades": "Ps. 18,521,848 miles"
   },
   "distribucion_frecuencia": null,
-  "distribucion_num": 0.0,
+  "distribucion_num": null,
   "doc_id": 206014,
+  "en_corto": "Fibra Plus reportó ingresos por Ps. 197.0 millones, ocupación de 94.07% y LTV de 30.58%, sin distribuciones en el trimestre.",
   "fecha": "2026-12-18T16:45",
+  "num": {
+   "area_m2": 620361.0,
+   "ffo_mm": -9.85,
+   "ingresos_mm": 196.99,
+   "ltv_pct": 30.58,
+   "moneda": "MXN",
+   "nav_por_cbfi": 20.35,
+   "noi_mm": 149.898,
+   "ocupacion_pct": 94.07,
+   "propiedades": 53.0
+  },
   "otros": [
-   {
-    "nombre": "EBITDA",
-    "valor": "Ps. 117,107 miles"
-   },
-   {
-    "nombre": "Utilidad neta",
-    "valor": "Ps. (36,692) miles"
-   },
-   {
-    "nombre": "CBFIs en circulación",
-    "valor": "636,628,013"
-   },
-   {
-    "nombre": "NAV total",
-    "valor": "Ps. 13,145,767 miles"
-   },
    {
     "nombre": "Eficiencia de cobranza",
     "valor": "92.5%"
    },
    {
+    "nombre": "Cartera vencida recuperada",
+    "valor": "Ps. 16 millones"
+   },
+   {
     "nombre": "Tasa de retención",
     "valor": "95.9%"
+   },
+   {
+    "nombre": "ABR renovada",
+    "valor": "16,128 m2"
+   },
+   {
+    "nombre": "ABR en proceso de renovación",
+    "valor": "11,697 m2"
    },
    {
     "nombre": "ICD",
@@ -203,29 +258,344 @@
    {
     "nombre": "Costo promedio ponderado de deuda",
     "valor": "8.35%"
+   },
+   {
+    "nombre": "CBFIs en circulación",
+    "valor": "636,628,013"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos totales de Ps. 197.0 millones, -8.8% vs. 3T25, por menor tipo de cambio promedio (-7.3%) y reducción de 3.5% en ABR en operación.",
-   "ION de Ps. 149.9 millones (-8.6% anual) y margen ION de 76.1%, 0.2 pp. mayor al 3T25.",
-   "FFO negativo de Ps. 9.9 millones vs. Ps. 37.3 millones positivos en 3T25; utilidad neta negativa de Ps. 36.7 millones.",
-   "Tasa de ocupación de 94.07%, con incremento anual de 97 pb; renta promedio del portafolio en operación de Ps. 151.1 por m².",
-   "LTV de 30.58%, 81 pb menor al 3T25; deuda total de Ps. 6,094 millones (+1.2% anual).",
-   "Venta de un activo comercial (La Pilita) por Ps. 95 millones; 2 inmuebles adicionales por Ps. 153 millones en proceso de cierre y 10 propiedades por Ps. 1,075 millones en negociación."
+   "Ingresos del 3T26: Ps. 197.0 millones, -8.8% vs. 3T25.",
+   "ION: Ps. 149.9 millones, -8.6% anual; margen ION de 76.1%.",
+   "FFO negativo de Ps. 9.9 millones vs. Ps. 37.3 millones positivos en 3T25.",
+   "Ocupación del portafolio en operación: 94.07%, +97 pb anual.",
+   "LTV de 30.58%, -81 pb vs. 3T25; deuda total de Ps. 6,094 millones.",
+   "Venta de activo comercial La Pilita por Ps. 95 millones; 2 inmuebles en cierre por Ps. 153 millones y 10 en negociación por Ps. 1,075 millones."
   ],
-  "resumen": "Fibra Plus reportó ingresos por Ps. 197.0 millones en el 3T26, una disminución de 8.8% anual, principalmente por un menor tipo de cambio promedio y la reducción del ABR en operación tras la rotación de activos. El ION cayó 8.6% a Ps. 149.9 millones, mientras que el FFO fue negativo en Ps. 9.9 millones y se registró una pérdida neta de Ps. 36.7 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26, Fibra Plus registró ingresos de Ps. 197.0 millones, una disminución de 8.8% anual, principalmente por menor tipo de cambio y reducción del ABR en operación. El ION fue de Ps. 149.9 millones (-8.6%) y el FFO negativo de Ps. 9.9 millones. La ocupación mejoró a 94.07% y el LTV bajó a 30.58%. No se realizaron distribuciones de efectivo en el trimestre.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203782,
+   "num": {
+    "affo_mm": -73.348,
+    "area_m2": 634665.0,
+    "ffo_mm": -63.749,
+    "ingresos_mm": 203.485,
+    "ltv_pct": 31.61,
+    "moneda": "MXN",
+    "nav_por_cbfi": 18.88,
+    "noi_mm": 142.73,
+    "ocupacion_pct": 93.06,
+    "propiedades": 56.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2025_4D_118680-260526-942a3cc7_1779845558461.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203107,
+   "num": {
+    "affo_mm": 62.413,
+    "area_m2": 630330.0,
+    "ffo_mm": 65.87,
+    "ingresos_mm": 212.71,
+    "ltv_pct": 30.76,
+    "moneda": "MXN",
+    "nav_por_cbfi": 20.37,
+    "noi_mm": 176.397,
+    "ocupacion_pct": 93.09,
+    "propiedades": 55.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_1_113099-260429-ccb1a989_1777506380074.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204570,
+   "num": {
+    "affo_mm": -25.733,
+    "area_m2": 626811.0,
+    "ffo_mm": -24.832,
+    "ingresos_mm": 201.748,
+    "ltv_pct": 30.51,
+    "moneda": "MXN",
+    "nav_por_cbfi": 20.57,
+    "noi_mm": 159.905,
+    "ocupacion_pct": 93.31,
+    "propiedades": 54.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_2_119845-260728-60022bc2_1785285431798.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 206014,
+   "num": {
+    "area_m2": 620361.0,
+    "ffo_mm": -9.85,
+    "ingresos_mm": 196.99,
+    "ltv_pct": 30.58,
+    "moneda": "MXN",
+    "nav_por_cbfi": 20.35,
+    "noi_mm": 149.898,
+    "ocupacion_pct": 94.07,
+    "propiedades": 53.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FPLUS_2026_3_122427-261218-f1da6c57_1797633943568.pdf"
+  }
+ ],
  "nombre": "Fibra Plus",
+ "pagos": [],
  "precio": {
-  "fecha": "2026-12-18T14:57",
+  "fecha": "2026-12-21T14:56",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 5.96
+  "valor": 6.04
  },
+ "precios": [
+  [
+   "2025-12-15",
+   5.15
+  ],
+  [
+   "2025-12-22",
+   5.15
+  ],
+  [
+   "2025-12-29",
+   5.82
+  ],
+  [
+   "2026-01-05",
+   5.84
+  ],
+  [
+   "2026-01-12",
+   5.57
+  ],
+  [
+   "2026-01-19",
+   5.48
+  ],
+  [
+   "2026-01-26",
+   5.5
+  ],
+  [
+   "2026-02-02",
+   5.42
+  ],
+  [
+   "2026-02-09",
+   5.44
+  ],
+  [
+   "2026-02-16",
+   5.42
+  ],
+  [
+   "2026-02-23",
+   5.25
+  ],
+  [
+   "2026-03-02",
+   5.2
+  ],
+  [
+   "2026-03-09",
+   5.13
+  ],
+  [
+   "2026-03-16",
+   5.4
+  ],
+  [
+   "2026-03-23",
+   5.24
+  ],
+  [
+   "2026-03-30",
+   5.3
+  ],
+  [
+   "2026-04-06",
+   5.28
+  ],
+  [
+   "2026-04-13",
+   5.43
+  ],
+  [
+   "2026-04-20",
+   5.5
+  ],
+  [
+   "2026-04-27",
+   5.32
+  ],
+  [
+   "2026-05-04",
+   5.24
+  ],
+  [
+   "2026-05-11",
+   5.28
+  ],
+  [
+   "2026-05-18",
+   5.12
+  ],
+  [
+   "2026-05-25",
+   5.08
+  ],
+  [
+   "2026-06-01",
+   5.15
+  ],
+  [
+   "2026-06-08",
+   5.2
+  ],
+  [
+   "2026-06-15",
+   5.0
+  ],
+  [
+   "2026-06-22",
+   5.15
+  ],
+  [
+   "2026-06-29",
+   5.04
+  ],
+  [
+   "2026-07-06",
+   5.05
+  ],
+  [
+   "2026-07-13",
+   5.15
+  ],
+  [
+   "2026-07-20",
+   5.09
+  ],
+  [
+   "2026-07-27",
+   5.05
+  ],
+  [
+   "2026-08-03",
+   4.99
+  ],
+  [
+   "2026-08-10",
+   5.18
+  ],
+  [
+   "2026-08-17",
+   5.09
+  ],
+  [
+   "2026-08-24",
+   5.03
+  ],
+  [
+   "2026-08-31",
+   5.01
+  ],
+  [
+   "2026-09-07",
+   5.09
+  ],
+  [
+   "2026-09-14",
+   5.02
+  ],
+  [
+   "2026-09-21",
+   5.04
+  ],
+  [
+   "2026-09-28",
+   5.03
+  ],
+  [
+   "2026-10-05",
+   5.04
+  ],
+  [
+   "2026-10-12",
+   5.02
+  ],
+  [
+   "2026-10-19",
+   5.02
+  ],
+  [
+   "2026-10-26",
+   5.22
+  ],
+  [
+   "2026-11-02",
+   5.5
+  ],
+  [
+   "2026-11-09",
+   5.5
+  ],
+  [
+   "2026-11-16",
+   5.29
+  ],
+  [
+   "2026-11-23",
+   5.48
+  ],
+  [
+   "2026-11-30",
+   5.5
+  ],
+  [
+   "2026-12-07",
+   5.5
+  ],
+  [
+   "2026-12-14",
+   5.96
+  ],
+  [
+   "2026-12-21",
+   6.04
+  ]
+ ],
  "rendimiento": null,
  "serie": "16",
  "sitio": "http://www.fibraplus.mx/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "ffo_mm": -60.3,
+  "ingresos_mm": -2.4,
+  "ltv_pct": 0.07,
+  "nav_por_cbfi": -1.1,
+  "noi_mm": -6.3,
+  "ocupacion_pct": 0.76
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": 17.3
 }

@@ -3,6 +3,13 @@
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-18",
+    "fecha_pago": "2026-11-19",
+    "monto": "$0.35 MXN por CBFE Serie A (XFRA22)",
+    "monto_num": 0.35,
+    "periodo": ""
+   },
    "fecha": "2026-11-10T17:35",
    "id": 250739,
    "importante": true,
@@ -15,12 +22,21 @@
     "El fiduciario emisor no retendrá ISR; la retención la hará el intermediario financiero conforme al régimen fiscal de cada tenedor."
    ],
    "resumen": "Xinfra anunció una distribución trimestral bajo el concepto de \"resultado fiscal\" de $0.35 pesos por CBFE Serie A (XFRA22), con fecha de pago el 19 de noviembre de 2026. El monto total a distribuir es de $237,686,579.55.",
+   "rutina": false,
+   "titular": "Distribución trimestral de $0.35 por CBFE Serie A; pago 19 de noviembre",
    "titulo": "\"XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22) \"",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106700_1794353729732.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-11-18",
+    "fecha_pago": "2026-11-19",
+    "monto": "$0.35 MXN por CBFI",
+    "monto_num": 0.35,
+    "periodo": ""
+   },
    "fecha": "2026-11-10T15:17",
    "id": 250720,
    "importante": true,
@@ -33,12 +49,15 @@
     "Fecha ex-derecho y de registro: 18/11/2026; fecha de pago: 19/11/2026"
    ],
    "resumen": "Xinfra Fibra E (XFRA) anunció una distribución en efectivo de la serie 22 por $0.35 por CBFI, con pago el 19 de noviembre de 2026. El monto total asciende a $237,686,579.55 y proviene de dividendos recibidos de sociedades elegibles.",
+   "rutina": false,
+   "titular": "Distribución en efectivo de $0.35 por CBFI serie 22",
    "titulo": "Distribución en efectivo serie 22 19/11/2026",
    "url": "https://www.biva.mx/storage/information-send/DEFIBRAS/BINVEX/Distribucion_en_efectivo_-_FIBRAs_106682_1794345424409.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-29T14:08",
    "id": 250221,
    "importante": false,
@@ -51,12 +70,15 @@
     "El aviso fue publicado el 29 de octubre de 2026 por Banco Invex como fiduciario, a petición de Promotora Mexpac como administrador"
    ],
    "resumen": "XINFRA informó que Alonso Pascual García Tamés renunció por motivos personales a su cargo de miembro independiente del Comité Técnico del fideicomiso F/4640, con efectos a partir del 28 de octubre de 2026. Conforme al contrato de fideicomiso, su designación quedó revocada de forma automática desde esa fecha y el administrador interno agradeció su gestión.",
+   "rutina": false,
+   "titular": "Renuncia de miembro independiente del Comité Técnico",
    "titulo": "XINFRA ANUNCIA LA RENUNCIA DE UN MIEMBRO INDEPENDIENTE DEL COMITÉ TÉCNICO",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106180_1793304537352.pdf"
   },
   {
    "categoria": "directivos",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-02T14:09",
    "id": 248813,
    "importante": false,
@@ -69,12 +91,15 @@
     "Su nombramiento como Director de Finanzas se someterá a consideración de la Asamblea de Tenedores en la próxima sesión."
    ],
    "resumen": "Xinfra informó que Lorena Barrientos Ávila dejó el puesto de Directora de Finanzas por motivos personales a partir del 2 de octubre de 2026. León Barrí Colín asume funciones como Director de Administración desde esa misma fecha y su nombramiento como Director de Finanzas será sometido a la Asamblea de Tenedores en su próxima sesión.",
+   "rutina": false,
+   "titular": "Cambios en el equipo de administración de Xinfra",
    "titulo": "XINFRA ANUNCIA MOVIMIENTOS EN EL EQUIPO DE ADMINISTRACION",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104764_1790971762282.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-09-15T13:57",
    "id": 248138,
    "importante": false,
@@ -87,12 +112,21 @@
     "Fecha del aviso: 15 de septiembre de 2026; fideicomiso F/4640, claves XFRA 22 y XFRA 22-2"
    ],
    "resumen": "Xinfra informó que cerró operaciones de cobertura de tipo de cambio mediante la venta forward de dólares en posición propia por un monto nocional total de 5 millones de dólares, a un plazo máximo de 422 días. La operación se realizó a través del fideicomiso F/4640, bajo el cual se emitieron los CBFIs XFRA 22 y XFRA 22-2.",
+   "rutina": false,
+   "titular": "Cierre de cobertura cambiaria por USD 5 millones",
    "titulo": "XINFRA ANUNCIA EL CIERRE DE OPERACIONES DE COBERTURA",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_104077_1789502263259.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-19",
+    "fecha_pago": "2026-08-20",
+    "monto": "$0.35 MXN por CBFE Serie A (XFRA22)",
+    "monto_num": 0.35,
+    "periodo": ""
+   },
    "fecha": "2026-08-12T14:00",
    "id": 246917,
    "importante": true,
@@ -105,12 +139,21 @@
     "El fiduciario emisor (Banco Invex) no efectuará retención de ISR; solo informará el monto a Indeval y las retenciones las hará el intermediario financiero custodio según el régimen fiscal de cada tenedor."
    ],
    "resumen": "Xinfra anunció una distribución trimestral bajo el concepto de \"Reembolso de Capital\" de $0.35 pesos por CBFE Serie A (XFRA22), con pago el 20 de agosto de 2026. El monto total a distribuir es de $237,686,579.55 pesos y la fecha ex-derecho y de registro es el 19 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Distribución trimestral de $0.35 por CBFE Serie A; pago 20 de agosto",
    "titulo": "XINFRA ANUNCIA LA DISTRIBUCIÓN TRIMESTRAL DE $0.35 PESOS POR CERTIFICADOS A FAVOR DE LOS TENEDORES DE CBFES SERIE A (XFRA22)",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_102847_1786564840189.pdf"
   },
   {
    "categoria": "distribucion",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": "2026-08-19",
+    "fecha_pago": "2026-08-20",
+    "monto": "$0.35 MXN por certificado",
+    "monto_num": 0.35,
+    "periodo": ""
+   },
    "fecha": "2026-08-12T11:40",
    "id": 246902,
    "importante": true,
@@ -123,12 +166,15 @@
     "Los recursos provienen de dividendos recibidos de sociedades elegibles por $237,686,579.55; se considera reembolso de capital para efectos fiscales."
    ],
    "resumen": "Xinfra Fibra E (XFRA) informó una distribución por reembolso de capital de la serie 22, con pago el 20 de agosto de 2026. El monto total es de $237,686,579.55 y equivale a $0.35 por certificado bursátil.",
+   "rutina": false,
+   "titular": "Reembolso de capital de $0.35 por certificado serie 22",
    "titulo": "Reembolso serie 22 20/08/2026",
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_102832_1786556431341.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-30T15:22",
    "id": 246313,
    "importante": false,
@@ -141,6 +187,8 @@
     "El documento reporta $0 de gasto de capital, financiación e inversión aplicados a riesgos y oportunidades relacionados con el clima en el año actual."
    ],
    "resumen": "Xinfra Fibra E (XFRA/F4640, Banco Invex) publicó su Informe de Sostenibilidad 2025 bajo IFRS S1-S2. Reportó emisiones de GEI Alcance 1 de 0 tCO₂e, Alcance 2 de 5.53 tCO₂e y Alcance 3 de 252,310.09 tCO₂e, más del 99% por inversiones. Realizó por primera vez un análisis de riesgos y oportunidades climáticos, sin identificar asuntos de relevancia crítica.",
+   "rutina": false,
+   "titular": "Publica Informe de Sostenibilidad 2025 bajo IFRS S1-S2",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/information-send/SOSTENIBILIDADPDFFIDE/BINVEX/Informe_de_Sostenibilidad_2025_1_1785446536093.pdf"
   }
@@ -149,71 +197,151 @@
  "capitalizacion": 13242539954,
  "cbfis": 679104613,
  "clave": "XFRA",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-11-10",
+  "aviso_id": 250739,
+  "fecha_ex": "2026-11-18",
+  "fecha_pago": "2026-11-19",
+  "monto": "$0.35 MXN por CBFE Serie A (XFRA22)",
+  "monto_num": 0.35,
+  "periodo": "",
+  "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_106700_1794353729732.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "ingresos": "$456.7 millones de pesos",
-   "valor_propiedades": "$15,353.9 millones de pesos"
+   "ingresos": "Ps. 456.7 millones",
+   "valor_propiedades": "Ps. 15,353.9 millones"
   },
   "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 250287,
+  "en_corto": "Xinfra reporta utilidad neta de Ps. 451.9 millones por dividendos de Huinalá y COBI.",
   "fecha": "2026-10-30T11:15",
+  "num": {
+   "ingresos_mm": 456.7,
+   "moneda": "MXN"
+  },
   "otros": [
    {
-    "nombre": "Activos totales al 30 de septiembre de 2026",
-    "valor": "$16,286.1 millones de pesos"
+    "nombre": "Utilidad neta del trimestre",
+    "valor": "Ps. 451.9 millones"
    },
    {
-    "nombre": "Pasivos totales al 30 de septiembre de 2026",
-    "valor": "$841.7 millones de pesos"
+    "nombre": "Gastos de administración y mantenimiento del trimestre",
+    "valor": "Ps. 20.8 millones"
+   },
+   {
+    "nombre": "Resultado de financiamiento del trimestre",
+    "valor": "Ps. 15.5 millones favorable"
+   },
+   {
+    "nombre": "Activos totales al 30 de septiembre de 2026",
+    "valor": "Ps. 16,286.1 millones"
    },
    {
     "nombre": "Patrimonio al 30 de septiembre de 2026",
-    "valor": "$15,444.5 millones de pesos"
+    "valor": "Ps. 15,444.5 millones"
    },
    {
-    "nombre": "Efectivo y equivalentes al 30 de septiembre de 2026",
-    "valor": "$865.3 millones de pesos"
+    "nombre": "Pasivos totales al 30 de septiembre de 2026",
+    "valor": "Ps. 841.7 millones"
+   },
+   {
+    "nombre": "Distribuciones recibidas de Sociedades Elegibles en el trime",
+    "valor": "Ps. 492.8 millones y USD 5.5 millones"
    },
    {
     "nombre": "CBFEs Serie A en circulación",
-    "valor": "679,104,513 CBFEs Serie A"
-   },
-   {
-    "nombre": "CBFEs Serie A en tesorería",
-    "valor": "920,895,487 CBFEs Serie A"
-   },
-   {
-    "nombre": "Participación en Agua de Puebla",
-    "valor": "25.15% del capital social"
-   },
-   {
-    "nombre": "Capacidad de generación de PemCorp",
-    "valor": "aproximadamente 131.7 MW"
+    "valor": "679,104,513"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ingresos del trimestre por $456.7 millones, integrados principalmente por dividendos de sociedades promovidas por $486.1 millones y una disminución en el valor razonable de activos financieros de $30.4 millones.",
-   "Utilidad neta del trimestre de $451.9 millones, frente a una pérdida de $30.9 millones en el 3T25.",
-   "Gastos de administración y mantenimiento del trimestre por $20.8 millones, menores a los $23.3 millones del 3T25.",
-   "Al 30 de septiembre de 2026, los activos totales sumaron $16,286.1 millones, un aumento de 2.8% anual.",
-   "El pasivo total se redujo a $841.7 millones, desde $1,494.7 millones en septiembre de 2025, principalmente por el pago del precio contingente de Sociedades Huinalá.",
-   "El patrimonio ascendió a $15,444.5 millones, comparado con $14,352.8 millones en septiembre de 2025."
+   "Ingresos del trimestre por Ps. 456.7 millones, integrados por dividendos de sociedades promovidas por Ps. 486.1 millones y una disminución en valor razonable de Ps. 30.4 millones.",
+   "Utilidad neta del trimestre de Ps. 451.9 millones, comparada con pérdida de Ps. 30.9 millones en 3T25.",
+   "Gastos de administración y mantenimiento del trimestre por Ps. 20.8 millones.",
+   "Resultado de financiamiento favorable por Ps. 15.5 millones en el trimestre.",
+   "Distribuciones recibidas de Sociedades Elegibles por Ps. 492.8 millones y USD 5.5 millones, incluyendo Ps. 459.2 millones de Huinalá y Ps. 27.0 millones de COBI.",
+   "Activos totales al 30 de septiembre de 2026 por Ps. 16,286.1 millones, un incremento de 2.8% respecto a 3T25."
   ],
-  "resumen": "En el 3T26 el fideicomiso reportó ingresos por $456.7 millones, principalmente por dividendos de sociedades promovidas por $486.1 millones, compensados por una disminución en el valor razonable de activos financieros de $30.4 millones. Los gastos de administración y mantenimiento fueron de $20.8 millones, con un resultado de financiamiento favorable de $15.5 millones y una participación en resultados de asociadas de $0.5 millones. El resultado neto del trimestre fue una utilidad de $451.9 millones, comparado con una pérdida de $30.9 millones en el 3T25. Al 30 de septiembre de 2026, los activos totales ascendieron a $16,286.1 millones, un incremento de 2.8% respecto al mismo periodo de 2025, mientras que el pasivo disminuyó a $841.7 millones y el patrimonio aumentó a $15,444.5 millones.",
-  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_XFRA_F4640_1793380536171.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26 el fideicomiso tuvo ingresos por Ps. 456.7 millones, principalmente dividendos de sociedades promovidas por Ps. 486.1 millones, compensados por una disminución en valor razonable de Ps. 30.4 millones. Los gastos de administración y mantenimiento fueron de Ps. 20.8 millones y el resultado de financiamiento fue favorable en Ps. 15.5 millones. El resultado neto del trimestre fue una utilidad de Ps. 451.9 millones, frente a una pérdida de Ps. 30.9 millones en 3T25. Al 30 de septiembre de 2026 los activos sumaron Ps. 16,286.1 millones y el patrimonio Ps. 15,444.5 millones.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_XFRA_F4640_1793380536171.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242519,
+   "num": {
+    "ingresos_mm": 633.9,
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_4DT_2025-12-31_XFRA_F4640_1778087388186.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 241910,
+   "num": {
+    "ingresos_mm": 329.951,
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_1T_2026-03-31_XFRA_F4640_1777486679823.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 246416,
+   "num": {
+    "ingresos_mm": 436.7,
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_2T_2026-06-30_XFRA_F4640_1785525956867.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 250287,
+   "num": {
+    "ingresos_mm": 456.7,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFCKDS/BINVEX/ReporteTrimestral_3T_2026-09-30_XFRA_F4640_1793380536171.pdf"
+  }
+ ],
  "nombre": "Xinfra Fibra E",
+ "pagos": [],
  "precio": {
   "fecha": "2026-10-02T10:04",
   "moneda": "MXN",
   "simbolo": "XFRA22.MX",
   "valor": 19.5
  },
+ "precios": [
+  [
+   "2026-10-02",
+   19.5
+  ]
+ ],
  "rendimiento": null,
  "serie": "22",
  "sitio": "https://invex.com/",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26",
+  "ingresos_mm": 4.6
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": null
 }

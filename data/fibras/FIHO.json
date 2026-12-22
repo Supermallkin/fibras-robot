@@ -3,6 +3,13 @@
   {
    "categoria": "deuda",
    "con_ia": true,
+   "distribucion": {
+    "fecha_ex": null,
+    "fecha_pago": "2026-09-17",
+    "monto": "$111,601,388.89",
+    "monto_num": 111601388.89,
+    "periodo": "19/03/2026 al 17/09/2026"
+   },
    "fecha": "2026-09-14T16:54",
    "id": 248065,
    "importante": false,
@@ -15,6 +22,8 @@
     "Cupón 15: tasa de interés de 8.8300%, período del 17/09/2026 al 18/03/2027."
    ],
    "resumen": "Banco Multiva, S.A. Institución de Banca Múltiple, Grupo Financiero Multiva informó el pago de intereses del cupón 14 de la emisión de certificados bursátiles serie 19 con clave FIHO. El pago corresponde al período del 19/03/2026 al 17/09/2026, con tasa fija de 8.8300% y fecha de pago 17/09/2026.",
+   "rutina": false,
+   "titular": "Pago de intereses cupón 14 serie 19 el 17 de septiembre",
    "titulo": "Aviso a tenedores serie 19",
    "url": "https://www.biva.mx/storage/information-send/ATENEDORES/MSRI/Aviso_a_tenedores_104007_1789426456928.pdf"
   },
@@ -28,6 +37,7 @@
    "ms": 1788190597000,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "Prospecto de colocación o Folleto informativo",
    "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivi%20%28parte%201%29.pdf"
   },
@@ -41,6 +51,7 @@
    "ms": 1788190596000,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "Prospecto de colocación o Folleto informativo",
    "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%203%29.pdf"
   },
@@ -54,12 +65,14 @@
    "ms": 1788190596000,
    "puntos": [],
    "resumen": "",
+   "rutina": false,
    "titulo": "Prospecto de colocación o Folleto informativo",
    "url": "https://www.biva.mx/storage/data-listing/1779/0002255/21/6/Anexo%201%20-%20Prospecto%20Definitivo%20%28parte%202%29.pdf"
   },
   {
    "categoria": "calificacion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-08-27T16:49",
    "id": 247528,
    "importante": false,
@@ -72,48 +85,68 @@
     "Se anticipa un LTV de 29.8% al cierre de 2026 y 33.8% en 2027, desde 25.9% en 2025, por deuda adicional para el Proyecto Nizuc."
    ],
    "resumen": "HR Ratings ratificó la calificación HR AA+ de la emisión FIHO 19 de Fibra Hotel, pero cambió la Perspectiva de Estable a Negativa. La acción refleja deterioro en ingresos y rentabilidad observado al cierre de 2025 y en el 2T26, así como un mayor apalancamiento esperado por el financiamiento del plan de inversiones, principalmente el Proyecto Nizuc.",
+   "rutina": false,
+   "titular": "HR Ratings ratifica HR AA+ y cambia perspectiva a negativa",
    "titulo": "HR Ratings ratificó la calificación de HR AA+ para la emisión FIHO 19 modificando la Perspectiva de Estable a Negativa",
    "url": "https://www.biva.mx/storage/information-send/ERELEVANTES/HR/Eventos_relevantes_Plantilla_de_captura_103462_1787870962651.pdf"
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 6451894278,
+ "capitalizacion": 6214982616,
  "cbfis": 789705542,
  "clave": "FIHO",
+ "desc_nav": null,
+ "distribucion": {
+  "anunciada": "2026-09-14",
+  "aviso_id": 248065,
+  "fecha_ex": null,
+  "fecha_pago": "2026-09-17",
+  "monto": "$111,601,388.89",
+  "monto_num": 111601388.89,
+  "periodo": "19/03/2026 al 17/09/2026",
+  "url": "https://www.biva.mx/storage/information-send/ATENEDORES/MSRI/Aviso_a_tenedores_104007_1789426456928.pdf"
+ },
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "affo": "Ps. $65 millones",
-   "distribucion_por_cbfi": "Ps. $0.1555 por CBFI",
-   "ingresos": "Ps. $1,204 millones",
+   "affo": "Ps. 65 millones",
+   "distribucion_por_cbfi": "Ps. 0.1555",
+   "ingresos": "Ps. 1,204 millones",
    "ltv": "29.1%",
    "ocupacion": "55.8%",
-   "propiedades": "84 hoteles en operación"
+   "propiedades": "84 hoteles"
   },
   "distribucion_frecuencia": "trimestral",
   "distribucion_num": 0.1555,
   "doc_id": 249674,
+  "en_corto": "Demanda hotelera débil: ocupación 55.8%, ingresos Ps. 1,204 millones y distribución de Ps. 0.1555 por CBFI.",
   "fecha": "2026-10-21T19:18",
+  "num": {
+   "affo_mm": 65.0,
+   "distribucion_por_cbfi": 0.1555,
+   "ingresos_mm": 1204.0,
+   "ltv_pct": 29.1,
+   "moneda": "MXN",
+   "ocupacion_pct": 55.8,
+   "propiedades": 84.0
+  },
   "otros": [
    {
     "nombre": "EBITDA",
-    "valor": "Ps. $228 millones"
+    "valor": "Ps. 228 millones"
    },
    {
     "nombre": "Habitaciones totales",
     "valor": "12,300"
    },
    {
-    "nombre": "Hoteles administrados",
-    "valor": "80"
-   },
-   {
-    "nombre": "Hoteles arrendados",
-    "valor": "4"
+    "nombre": "Hoteles en operación",
+    "valor": "84"
    },
    {
     "nombre": "Inversión acumulada en The Ritz-Carlton Cancún",
-    "valor": "Ps. $919 millones"
+    "valor": "Ps. 919 millones"
    },
    {
     "nombre": "Avance de obra The Ritz-Carlton Cancún",
@@ -121,38 +154,369 @@
    },
    {
     "nombre": "Gasto financiero de desarrollos sin flujo",
-    "valor": "aproximadamente Ps. $17 millones"
+    "valor": "aproximadamente Ps. 17 millones"
    },
    {
-    "nombre": "Variación de ocupación año contra año",
+    "nombre": "Variación de tarifa efectiva",
+    "valor": "-2.2% año contra año"
+   },
+   {
+    "nombre": "Variación de ocupación",
     "valor": "-411 puntos base"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Ocupación del portafolio de 55.8%, una de las más bajas para un trimestre fuera de la pandemia.",
+   "Ocupación del portafolio se ubicó en 55.8%, una de las más bajas para un trimestre fuera de la pandemia.",
    "Tarifa efectiva del portafolio disminuyó 2.2% año contra año.",
-   "La Ciudad de México mostró el mejor desempeño con crecimiento en tarifa efectiva de 9.1%.",
-   "El 27% del portafolio registró ocupaciones por debajo del 50%.",
-   "El hotel de Mexicali reabrió como Holiday Inn Mexicali en agosto tras reposicionamiento y cambio de marca.",
-   "El desarrollo de The Ritz-Carlton Cancún, Punta Nizuc, continúa con avance de obra del 35% y una inversión acumulada de FibraHotel de Ps. $919 millones."
+   "Ingresos del trimestre de Ps. 1,204 millones; EBITDA de Ps. 228 millones; AFFO de Ps. 65 millones.",
+   "Distribución del trimestre de Ps. 0.1555 por CBFI.",
+   "LTV de 29.1%.",
+   "El hotel de Mexicali reabrió como Holiday Inn Mexicali en agosto tras reposicionamiento y cambio de marca."
   ],
-  "resumen": "El tercer trimestre de 2026 mostró una demanda hotelera débil en México, con resultados por debajo del año anterior. La tarifa efectiva del portafolio disminuyó 2.2% año contra año, debido a una caída de 411 puntos base en la ocupación, que se ubicó en 55.8%, y un incremento de 5.0% en la tarifa promedio. Los ingresos del trimestre fueron de Ps. $1,204 millones, el EBITDA de Ps. $228 millones y el AFFO de Ps. $65 millones. La distribución del trimestre será de Ps. $0.1555 por CBFI. La posición de balance se mantiene sólida con un LTV de 29.1%.",
-  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_3T_2026-09-30_FIHO_1792631899090.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "El tercer trimestre de 2026 mostró una demanda hotelera débil en México, con resultados por debajo del año anterior. La tarifa efectiva del portafolio disminuyó 2.2% año contra año, debido a una caída de 411 puntos base en la ocupación a 55.8%, aunque la tarifa promedio aumentó 5.0%. Los ingresos del trimestre fueron de Ps. 1,204 millones, el EBITDA de Ps. 228 millones y el AFFO de Ps. 65 millones. La posición de balance se mantiene sólida con un LTV de 29.1%, y se anunció una distribución de Ps. 0.1555 por CBFI.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_3T_2026-09-30_FIHO_1792631899090.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 242685,
+   "num": {
+    "distribucion_por_cbfi": 0.15,
+    "ingresos_mm": 1376.0,
+    "ltv_pct": 25.9,
+    "moneda": "MXN",
+    "propiedades": 85.0
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_4DT_2025-12-31_FIHO_1778171476372.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 241188,
+   "num": {
+    "distribucion_por_cbfi": 0.1555,
+    "ingresos_mm": 1235.0,
+    "ltv_pct": 27.2,
+    "moneda": "MXN",
+    "propiedades": 85.0
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_1T_2026-03-31_FIHO_1776302917629.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 245595,
+   "num": {
+    "affo_mm": 115.0,
+    "distribucion_por_cbfi": 0.1555,
+    "ingresos_mm": 1365.0,
+    "ltv_pct": 27.8,
+    "moneda": "MXN",
+    "propiedades": 84.0
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_2T_2026-06-30_FIHO_1784156893284.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 249674,
+   "num": {
+    "affo_mm": 65.0,
+    "distribucion_por_cbfi": 0.1555,
+    "ingresos_mm": 1204.0,
+    "ltv_pct": 29.1,
+    "moneda": "MXN",
+    "ocupacion_pct": 55.8,
+    "propiedades": 84.0
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/information-send/IFFIBRAS/BMULTI/ReporteTrimestral_3T_2026-09-30_FIHO_1792631899090.pdf"
+  }
+ ],
  "nombre": "Fibra Hotel",
+ "pagos": [
+  {
+   "fecha": "2025-03-07",
+   "monto": 0.1375
+  },
+  {
+   "fecha": "2025-05-16",
+   "monto": 0.15
+  },
+  {
+   "fecha": "2025-08-01",
+   "monto": 0.15
+  },
+  {
+   "fecha": "2025-10-31",
+   "monto": 0.15
+  },
+  {
+   "fecha": "2026-03-06",
+   "monto": 0.15
+  },
+  {
+   "fecha": "2026-05-04",
+   "monto": 0.1555
+  },
+  {
+   "fecha": "2026-07-31",
+   "monto": 0.1555
+  },
+  {
+   "fecha": "2026-11-06",
+   "monto": 0.1555
+  }
+ ],
  "precio": {
-  "fecha": "2026-12-18T14:58",
+  "fecha": "2026-12-21T14:58",
   "moneda": "MXN",
   "simbolo": "FIHO12.MX",
-  "valor": 8.17
+  "valor": 7.87
  },
+ "precios": [
+  [
+   "2025-12-15",
+   7.93
+  ],
+  [
+   "2025-12-22",
+   7.71
+  ],
+  [
+   "2025-12-29",
+   7.96
+  ],
+  [
+   "2026-01-05",
+   7.79
+  ],
+  [
+   "2026-01-12",
+   7.84
+  ],
+  [
+   "2026-01-19",
+   7.86
+  ],
+  [
+   "2026-01-26",
+   7.71
+  ],
+  [
+   "2026-02-02",
+   7.9
+  ],
+  [
+   "2026-02-09",
+   7.7
+  ],
+  [
+   "2026-02-16",
+   7.99
+  ],
+  [
+   "2026-02-23",
+   7.99
+  ],
+  [
+   "2026-03-02",
+   8.02
+  ],
+  [
+   "2026-03-09",
+   7.96
+  ],
+  [
+   "2026-03-16",
+   8.03
+  ],
+  [
+   "2026-03-23",
+   7.96
+  ],
+  [
+   "2026-03-30",
+   7.96
+  ],
+  [
+   "2026-04-06",
+   7.98
+  ],
+  [
+   "2026-04-13",
+   7.96
+  ],
+  [
+   "2026-04-20",
+   7.85
+  ],
+  [
+   "2026-04-27",
+   7.7
+  ],
+  [
+   "2026-05-04",
+   7.86
+  ],
+  [
+   "2026-05-11",
+   7.76
+  ],
+  [
+   "2026-05-18",
+   7.57
+  ],
+  [
+   "2026-05-25",
+   7.52
+  ],
+  [
+   "2026-06-01",
+   7.7
+  ],
+  [
+   "2026-06-08",
+   7.55
+  ],
+  [
+   "2026-06-15",
+   7.24
+  ],
+  [
+   "2026-06-22",
+   7.34
+  ],
+  [
+   "2026-06-29",
+   7.39
+  ],
+  [
+   "2026-07-06",
+   7.5
+  ],
+  [
+   "2026-07-13",
+   7.52
+  ],
+  [
+   "2026-07-20",
+   7.48
+  ],
+  [
+   "2026-07-27",
+   7.67
+  ],
+  [
+   "2026-08-03",
+   7.57
+  ],
+  [
+   "2026-08-10",
+   7.6
+  ],
+  [
+   "2026-08-17",
+   7.65
+  ],
+  [
+   "2026-08-24",
+   7.6
+  ],
+  [
+   "2026-08-31",
+   7.58
+  ],
+  [
+   "2026-09-07",
+   7.55
+  ],
+  [
+   "2026-09-14",
+   7.59
+  ],
+  [
+   "2026-09-21",
+   7.56
+  ],
+  [
+   "2026-09-28",
+   7.52
+  ],
+  [
+   "2026-10-05",
+   7.51
+  ],
+  [
+   "2026-10-12",
+   7.5
+  ],
+  [
+   "2026-10-19",
+   7.59
+  ],
+  [
+   "2026-10-26",
+   7.43
+  ],
+  [
+   "2026-11-02",
+   7.63
+  ],
+  [
+   "2026-11-09",
+   7.56
+  ],
+  [
+   "2026-11-16",
+   7.46
+  ],
+  [
+   "2026-11-23",
+   7.46
+  ],
+  [
+   "2026-11-30",
+   7.47
+  ],
+  [
+   "2026-12-07",
+   7.54
+  ],
+  [
+   "2026-12-14",
+   8.17
+  ],
+  [
+   "2026-12-21",
+   7.87
+  ]
+ ],
  "rendimiento": {
-  "anualizado": 0.622,
-  "nota": "Estimado: última distribución anualizada entre el precio actual",
-  "pct": 7.61
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 7.83,
+  "suma_12m": 0.6165
  },
  "serie": "12",
  "sitio": "http://www.fibrahotel.mx/esp/",
- "tipo": "Inmobiliaria"
+ "tendencia": {
+  "contra": "2T26",
+  "distribucion_por_cbfi": 0.0,
+  "ingresos_mm": -11.8,
+  "ltv_pct": 1.3
+ },
+ "tipo": "Inmobiliaria",
+ "v_avisos": 2,
+ "var_1a": -0.8
 }

@@ -3,6 +3,7 @@
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-10-12T13:24",
    "id": 205275,
    "importante": true,
@@ -15,12 +16,15 @@
     "Entrega contra pago (DVP) mediante Indeval; los tenedores deben notificar la fecha de operación al menos un Día Hábil de anticipación"
    ],
    "resumen": "Fibra Vía (FVIA) informó que la segunda colocación de CBFEs Serie L derivada del ejercicio del derecho de preferencia se realizará a más tardar el 27 de octubre de 2026 por un monto total de $1,100,711,304.29, mediante la colocación de 65,383,030 CBFEs Serie L. La liquidación y entrega se hará bajo modalidad DVP a través de Indeval, previa notificación con al menos un día hábil de anticipación.",
+   "rutina": false,
+   "titular": "Segunda colocación de CBFEs Serie L por $1,100.7 millones",
    "titulo": "SEGUNDA COLACACIÓN DERIVADA DEL EJERCICIO DE DERECHO DE PREFERENCIA",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121152_FVIA_2026_121152-261012-3cd07665_1791833080373.pdf"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-30T15:57",
    "id": 204666,
    "importante": true,
@@ -33,12 +37,15 @@
     "La emisión adicional fue aprobada por la Asamblea de Tenedores del 22 de abril de 2026, con votación diferida y reanudada el 27 de abril de 2026."
    ],
    "resumen": "Fibra Vía informó la primera colocación y liquidación de CBFEs Serie L derivada del ejercicio del derecho de preferencia, aprobada en asamblea. La colocación será por un monto total de $905,426,172.49 y deberá realizarse a más tardar el 14 de agosto de 2026.",
+   "rutina": false,
+   "titular": "Primera colocación de CBFEs Serie L por $905.4 millones",
    "titulo": "PRIMERA COLOCACIÓN DERIVADA DEL EJERCICIO DE DERECHO DE PREFERENCIA",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120018_FVIA_2026_120018-260730-58a3d9d1_1785448628792.pdf"
   },
   {
    "categoria": "otro",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-24T04:20",
    "id": 204298,
    "importante": false,
@@ -51,12 +58,15 @@
     "La asignación actual de recursos para gestionar riesgos climáticos no se considera significativa, ya que no se identificaron impactos financieros materiales a la fecha."
    ],
    "resumen": "Fibra Vía publicó su Informe de Sostenibilidad 2025 bajo divulgaciones IFRS S1-S2, identificando dos riesgos climáticos principales: exposición a inundaciones en zonas de 100 años y interrupciones por eventos extremos. La supervisión recae en el Comité Técnico y el Equipo ASG, pero no se reportaron objetivos de sostenibilidad ni metas cuantitativas de reducción de emisiones.",
+   "rutina": false,
+   "titular": "Publica informe de sostenibilidad 2025 con dos riesgos climáticos",
    "titulo": "Informe de sostenibilidad 2025",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/_FVIA_2025_119690-260724-0494d7c5.html"
   },
   {
    "categoria": "oferta",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-07-10T14:43",
    "id": 204091,
    "importante": true,
@@ -69,12 +79,15 @@
     "La asamblea se celebró el 22 de abril de 2026 con votación diferida y reanudada el 27 de abril de 2026; el registro fue el 27 de abril de 2026 y el canje en Indeval el 7 de julio de 2026."
    ],
    "resumen": "Fibra Vía informó la actualización de la inscripción en el RNV de sus CBFEs Serie L derivada de una emisión adicional aprobada en asambleas de abril de 2026. La cuarta emisión adicional fue de 683,108,134 CBFEs Serie L por un monto total de $11,499,999,998.84 M.N., con lo que el total emitido de Serie L llega a 1,914,568,618 CBFEs.",
+   "rutina": false,
+   "titular": "Actualiza inscripción en RNV de CBFEs Serie L",
    "titulo": "Aviso con Fines Informativos",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_119287_FVIA_2026_119287-260710-d5b5c80d_1783716192693.pdf"
   },
   {
    "categoria": "adquisicion",
    "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-06-10T17:36",
    "id": 203919,
    "importante": true,
@@ -87,6 +100,8 @@
     "La sociedad concesionaria es Concesionaria de Autopistas de Michoacán, S.A. de C.V., sociedad elegible del Fideicomiso F/2886; la inversión fue aprobada por la asamblea de tenedores de los CBFEs Serie C el 22 de abril de 2026."
    ],
    "resumen": "Fibra Vía (FVIA) informó que recibió del Gobierno Federal, por conducto de la Secretaría de Infraestructura, Comunicaciones y Transportes, la formalización de la modificación al título de concesión del tramo carretero Nueva Italia – Lázaro Cárdenas, con efectos al 5 de junio de 2026. Esta modificación deriva de la inversión aprobada por la asamblea de tenedores de los CBFEs Serie C del 22 de abril de 2026 y contempla la ampliación de la autopista Uruapan-Nueva Italia-Lázaro Cárdenas.",
+   "rutina": false,
+   "titular": "Obtiene modificación al título de concesión Nueva Italia-Lázaro Cárdenas",
    "titulo": "Se obtiene la modificación al Título de Concesión",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_118898_FVIA_2026_118898-260610-8216a20b_1781134564443.pdf"
   }
@@ -95,70 +110,386 @@
  "capitalizacion": 27012529380,
  "cbfis": 1350626469,
  "clave": "FVIA",
+ "desc_nav": null,
+ "distribucion": null,
  "ficha": {
+  "anio": 2026,
   "con_ia": true,
   "datos": {
-   "ingresos": "$2,879.7 millones (acumulado 2026)"
+   "ingresos": "Ps. 1,011.1 millones"
   },
-  "distribucion_frecuencia": "anual",
+  "distribucion_frecuencia": null,
   "distribucion_num": null,
   "doc_id": 205604,
+  "en_corto": "FVIA reporta aforo total de 247,182 vehículos, +2.90% anual, y utilidad neta de Ps. 1,013.5 millones, +30%.",
   "fecha": "2026-10-29T16:26",
+  "num": {
+   "ingresos_mm": 1011.1,
+   "moneda": "MXN"
+  },
   "otros": [
    {
     "nombre": "Aforo total 3T26",
     "valor": "247,182 vehículos"
    },
    {
-    "nombre": "Variación aforo total vs 3T25",
-    "valor": "2.90%"
-   },
-   {
-    "nombre": "Ingresos por método de participación (acumulado)",
-    "valor": "$1,910.9 millones"
+    "nombre": "Variación de aforo vs 3T25",
+    "valor": "+2.90%"
    },
    {
     "nombre": "Utilidad neta del trimestre",
-    "valor": "$1,013.5 millones"
+    "valor": "Ps. 1,013.5 millones"
    },
    {
-    "nombre": "Utilidad neta integral consolidada acumulada",
-    "valor": "$2,979.4 millones"
+    "nombre": "Ingresos por método de participación (acumulado al 30-sep-20",
+    "valor": "Ps. 1,910.9 millones"
    },
    {
-    "nombre": "Activos totales al 30-sep-2026",
-    "valor": "$41,655.7 millones"
+    "nombre": "Flujo de efectivo de actividades de operación (acumulado)",
+    "valor": "Ps. 727.3 millones"
    },
    {
-    "nombre": "Pasivos totales al 30-sep-2026",
-    "valor": "$4,031.5 millones"
+    "nombre": "Efectivo final del periodo",
+    "valor": "Ps. 3,087.0 millones"
    },
    {
-    "nombre": "Patrimonio al 30-sep-2026",
-    "valor": "$37,624.1 millones"
+    "nombre": "Total de activos al 30-sep-2026",
+    "valor": "Ps. 41,655.7 millones"
+   },
+   {
+    "nombre": "Total de pasivos al 30-sep-2026",
+    "valor": "Ps. 4,031.5 millones"
    }
   ],
   "periodo": "3T26",
   "puntos_clave": [
-   "Aforo total de 247,182 vehículos en el 3T26, un incremento de 2.90% respecto al 3T25.",
-   "Ingresos por método de participación de $1,910.9 millones, +35% anual, por mayores tarifas y aforo en Paquete Michoacán.",
-   "Utilidad neta de $1,013.5 millones en el trimestre, +30% anual; utilidad neta integral consolidada acumulada de $2,979.4 millones.",
-   "Colocación del 100% de la emisión de CBFEs por $11,500 millones; PINFRA suscribió $11,086.1 millones y las afores $413.9 millones.",
-   "Primera llamada de capital por $905.4 millones liquidada el 14 de agosto de 2026; segunda llamada por $1,100.7 millones liquidada el 27 de octubre de 2026.",
-   "Modificación al Título de Concesión de CAMSA para ampliar de 2 a 4 carriles aproximadamente 80 km, con inversión estimada de $6,375 millones."
+   "Aforo total de 247,182 vehículos en el 3T26, +2.90% vs 3T25.",
+   "Utilidad neta del trimestre de Ps. 1,013.5 millones, +30% anual.",
+   "Ingresos del trimestre por Ps. 1,011.1 millones.",
+   "Colocación del 100% de la emisión de CBFEs por Ps. 11,500 millones; PINFRA suscribió Ps. 11,086.1 millones.",
+   "Primera llamada de capital por Ps. 905.4 millones liquidada el 14 de agosto de 2026; quedan Ps. 9,493.9 millones por aportar en cinco llamadas.",
+   "El fideicomiso no ha incurrido en deudas al 30 de septiembre de 2026."
   ],
-  "resumen": "Fibra Vía reportó un trimestre con crecimiento operativo: el aforo total de sus autopistas aumentó 2.90% anual, con incrementos en la mayoría de los tramos. Los ingresos por método de participación ascendieron a $1,910.9 millones, un alza de 35% anual, impulsados por mayores tarifas y aforo en el Paquete Michoacán. La utilidad neta del trimestre fue de $1,013.5 millones, 30% superior al 3T25. Se colocó el 100% de una emisión adicional de CBFEs por $11,500 millones, con lo que PINFRA incrementó su participación. El fideicomiso no tiene deuda contratada a nivel fideicomiso, aunque CAMSA mantiene adeudos reflejados en el anexo.",
-  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_3_121725-261029-8169a38a_1793312774496.pdf"
+  "rendimiento_reportado": null,
+  "resumen": "En el 3T26 el fideicomiso reportó un aforo total de 247,182 vehículos, un incremento de 2.90% respecto al 3T25. Los ingresos del trimestre fueron de Ps. 1,011.1 millones y la utilidad neta de Ps. 1,013.5 millones, 30% mayor al mismo trimestre del año anterior. Los gastos de concesiones aumentaron 91% por un incremento en la reserva de mantenimiento. Se colocó el 100% de la emisión de CBFEs por Ps. 11,500 millones, con PINFRA suscribiendo Ps. 11,086.1 millones, y se liquidó la primera llamada de capital por Ps. 905.4 millones. El fideicomiso no ha incurrido en deudas.",
+  "trim": 3,
+  "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_3_121725-261029-8169a38a_1793312774496.pdf",
+  "v": 3
  },
+ "hist_intentos": {},
+ "historial": [
+  {
+   "anio": 2025,
+   "doc_id": 203356,
+   "num": {
+    "ingresos_mm": 826.3,
+    "moneda": "MXN"
+   },
+   "periodo": "4T25",
+   "trim": 4,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2025_4D_117422-260505-e557283e_1778028402892.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 203143,
+   "num": {
+    "ingresos_mm": 862.311,
+    "moneda": "MXN"
+   },
+   "periodo": "1T26",
+   "trim": 1,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_1_113157-260429-a73953ee_1777519672186.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 204651,
+   "num": {
+    "moneda": "MXN"
+   },
+   "periodo": "2T26",
+   "trim": 2,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_2_119980-260730-e5f9c4bd_1785432123373.pdf"
+  },
+  {
+   "anio": 2026,
+   "doc_id": 205604,
+   "num": {
+    "ingresos_mm": 1011.1,
+    "moneda": "MXN"
+   },
+   "periodo": "3T26",
+   "trim": 3,
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/ReporteTrimestral_FVIA-2886_2026_3_121725-261029-8169a38a_1793312774496.pdf"
+  }
+ ],
  "nombre": "Fibra Vía",
+ "pagos": [
+  {
+   "fecha": "2025-01-28",
+   "monto": 0.727892
+  },
+  {
+   "fecha": "2025-04-25",
+   "monto": 0.453871
+  },
+  {
+   "fecha": "2025-08-04",
+   "monto": 0.358511
+  },
+  {
+   "fecha": "2025-11-03",
+   "monto": 0.341203
+  },
+  {
+   "fecha": "2026-02-12",
+   "monto": 0.403134
+  },
+  {
+   "fecha": "2026-04-29",
+   "monto": 0.335557
+  },
+  {
+   "fecha": "2026-07-24",
+   "monto": 0.388979
+  },
+  {
+   "fecha": "2026-11-10",
+   "monto": 0.761328
+  }
+ ],
  "precio": {
   "fecha": "2026-12-17T12:36",
   "moneda": "MXN",
   "simbolo": "FVIA16.MX",
   "valor": 20.0
  },
- "rendimiento": null,
+ "precios": [
+  [
+   "2025-12-15",
+   18.5
+  ],
+  [
+   "2025-12-22",
+   18.5
+  ],
+  [
+   "2025-12-29",
+   18.5
+  ],
+  [
+   "2026-01-05",
+   18.5
+  ],
+  [
+   "2026-01-12",
+   18.5
+  ],
+  [
+   "2026-01-19",
+   18.5
+  ],
+  [
+   "2026-01-26",
+   18.51
+  ],
+  [
+   "2026-02-02",
+   19.0
+  ],
+  [
+   "2026-02-09",
+   18.43
+  ],
+  [
+   "2026-02-16",
+   18.43
+  ],
+  [
+   "2026-02-23",
+   19.0
+  ],
+  [
+   "2026-03-02",
+   18.99
+  ],
+  [
+   "2026-03-09",
+   18.99
+  ],
+  [
+   "2026-03-16",
+   18.99
+  ],
+  [
+   "2026-03-23",
+   18.9
+  ],
+  [
+   "2026-03-30",
+   18.95
+  ],
+  [
+   "2026-04-06",
+   19.54
+  ],
+  [
+   "2026-04-13",
+   19.0
+  ],
+  [
+   "2026-04-20",
+   19.0
+  ],
+  [
+   "2026-04-27",
+   19.0
+  ],
+  [
+   "2026-05-04",
+   19.0
+  ],
+  [
+   "2026-05-11",
+   19.54
+  ],
+  [
+   "2026-05-18",
+   20.0
+  ],
+  [
+   "2026-05-25",
+   20.0
+  ],
+  [
+   "2026-06-01",
+   20.11
+  ],
+  [
+   "2026-06-08",
+   20.09
+  ],
+  [
+   "2026-06-15",
+   19.95
+  ],
+  [
+   "2026-06-22",
+   20.0
+  ],
+  [
+   "2026-06-29",
+   19.98
+  ],
+  [
+   "2026-07-06",
+   19.98
+  ],
+  [
+   "2026-07-13",
+   19.98
+  ],
+  [
+   "2026-07-20",
+   19.96
+  ],
+  [
+   "2026-07-27",
+   19.75
+  ],
+  [
+   "2026-08-03",
+   19.94
+  ],
+  [
+   "2026-08-10",
+   19.75
+  ],
+  [
+   "2026-08-17",
+   19.74
+  ],
+  [
+   "2026-08-24",
+   19.6
+  ],
+  [
+   "2026-08-31",
+   19.57
+  ],
+  [
+   "2026-09-07",
+   19.45
+  ],
+  [
+   "2026-09-14",
+   19.6
+  ],
+  [
+   "2026-09-21",
+   19.3
+  ],
+  [
+   "2026-09-28",
+   19.99
+  ],
+  [
+   "2026-10-05",
+   19.99
+  ],
+  [
+   "2026-10-12",
+   19.99
+  ],
+  [
+   "2026-10-19",
+   19.58
+  ],
+  [
+   "2026-10-26",
+   19.55
+  ],
+  [
+   "2026-11-02",
+   20.33
+  ],
+  [
+   "2026-11-09",
+   19.9
+  ],
+  [
+   "2026-11-16",
+   19.79
+  ],
+  [
+   "2026-11-23",
+   20.17
+  ],
+  [
+   "2026-11-30",
+   19.48
+  ],
+  [
+   "2026-12-07",
+   20.0
+  ],
+  [
+   "2026-12-14",
+   20.0
+  ]
+ ],
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 4,
+  "pct": 9.45,
+  "suma_12m": 1.889
+ },
  "serie": "16",
  "sitio": "https://www.invexfiduciario.com/",
- "tipo": "Fibra E (infraestructura)"
+ "tendencia": {
+  "contra": "2T26"
+ },
+ "tipo": "Fibra E (infraestructura)",
+ "v_avisos": 2,
+ "var_1a": 8.1
 }

@@ -1,6 +1,15 @@
 {
  "avisos": [
   {
+   "c": "FIBRAMQ",
+   "f": "2026-12-22",
+   "i": 206036,
+   "k": "asamblea",
+   "m": 1,
+   "r": 0,
+   "t": "Tenedores aprueban con más del 95% el desliste de FIBRAMQ12"
+  },
+  {
    "c": "FIBRAPL",
    "f": "2026-12-22",
    "i": 206033,
@@ -8,6 +17,24 @@
    "m": 1,
    "r": 0,
    "t": "Concluye venta de 9 propiedades por US$129 millones"
+  },
+  {
+   "c": "FMTY",
+   "f": "2026-12-22",
+   "i": 206037,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Fibra MQ aprueba desliste con más del 95% de tenedores"
+  },
+  {
+   "c": "FORION",
+   "f": "2026-12-22",
+   "i": 252616,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Formaliza crédito por MXN$500 millones; recursos el 28 de diciembre"
   },
   {
    "c": "FCFE",

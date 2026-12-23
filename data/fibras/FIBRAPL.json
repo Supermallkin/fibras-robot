@@ -215,7 +215,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 145067046798,
+ "capitalizacion": 148103178642,
  "cbfis": 1668204310,
  "clave": "FIBRAPL",
  "desc_nav": null,
@@ -391,10 +391,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-21T14:59",
+  "fecha": "2026-12-22T14:59",
   "moneda": "MXN",
   "simbolo": "FIBRAPL14.MX",
-  "valor": 86.96
+  "valor": 88.78
  },
  "precios": [
   [
@@ -608,13 +608,17 @@
   [
    "2026-12-21",
    86.96
+  ],
+  [
+   "2026-12-22",
+   88.78
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 3.35,
+  "pct": 3.28,
   "suma_12m": 2.9108
  },
  "serie": "14",
@@ -625,5 +629,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 12.4
+ "var_1a": 14.7
 }

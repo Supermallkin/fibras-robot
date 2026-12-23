@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "deuda",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-22T16:32",
+   "id": 252616,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797978725000,
+   "puntos": [
+    "Monto del crédito: MXN$500,000,000.00",
+    "Banco Multiva actúa como Banco Agente de los Acreditantes",
+    "Aprobado por la Asamblea de Tenedores el 19 de noviembre de 2026",
+    "Disposición de recursos el 28 de diciembre de 2026"
+   ],
+   "resumen": "Fibra Orión formalizó un contrato de crédito con Banco Multiva como Banco Agente de los Acreditantes por MXN$500 millones, conforme a la aprobación de la Asamblea de Tenedores del 19 de noviembre de 2026. Los recursos se dispondrán el 28 de diciembre de 2026 y se ejecutarán conforme al destino autorizado.",
+   "rutina": false,
+   "titular": "Formaliza crédito por MXN$500 millones; recursos el 28 de diciembre",
+   "titulo": "FORION ANUNCIA DISPOSICIÓN DEL CONTRATO DE CRÉDITO",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_108617_1797978726717.pdf"
+  },
+  {
    "categoria": "distribucion",
    "con_ia": true,
    "distribucion": {

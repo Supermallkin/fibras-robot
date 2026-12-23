@@ -4,6 +4,27 @@
    "categoria": "asamblea",
    "con_ia": true,
    "distribucion": null,
+   "fecha": "2026-12-22T16:46",
+   "id": 206036,
+   "importante": true,
+   "ingles": false,
+   "ms": 1797979572533,
+   "puntos": [
+    "Asamblea celebrada el 21 de diciembre de 2026 con aprobación de más del 95% de los tenedores",
+    "Desliste de los CBFIs del Fideicomiso F1622 del RNV y de la BMV, sujeto a autorizaciones regulatorias",
+    "Trámite iniciado ante la CNBV conforme al artículo 108 de la Ley del Mercado de Valores",
+    "Al 30 de octubre de 2026, Fibra Mty (FMTY14) es titular del 98.12% de los CBFIs en circulación de FIBRAMQ12"
+   ],
+   "resumen": "La asamblea de tenedores del 21 de diciembre de 2026 aprobó con más del 95% la cancelación de la inscripción de los CBFIs de FIBRAMQ12 en el RNV y su desliste de la BMV. El proceso ya inició ante la CNBV y queda sujeto a autorizaciones regulatorias; también se aprobaron ciertas operaciones sujetas a autorizaciones.",
+   "rutina": false,
+   "titular": "Tenedores aprueban con más del 95% el desliste de FIBRAMQ12",
+   "titulo": "TENEDORES APRUEBAN EL DESLISTE DE FIBRAMQ12",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122510_FIBRAMQ_2026_122510-261222-18bdf732_1797979572533.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-04T17:41",
    "id": 205877,
    "importante": true,
@@ -176,7 +197,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 34324255641,
+ "capitalizacion": 35081701468,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
  "desc_nav": null,
@@ -398,10 +419,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-21T14:48",
+  "fecha": "2026-12-22T14:59",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 43.05
+  "valor": 44.0
  },
  "precios": [
   [
@@ -615,13 +636,17 @@
   [
    "2026-12-21",
    43.05
+  ],
+  [
+   "2026-12-22",
+   44.0
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 8,
-  "pct": 7.59,
+  "pct": 7.42,
   "suma_12m": 3.2668
  },
  "serie": "12",
@@ -632,5 +657,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 28.1
+ "var_1a": 31.0
 }

@@ -194,7 +194,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 58319225338,
+ "capitalizacion": 61167659080,
  "cbfis": 1227773165,
  "clave": "EDUCA",
  "desc_nav": null,
@@ -399,10 +399,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-21T14:55",
+  "fecha": "2026-12-22T09:10",
   "moneda": "MXN",
   "simbolo": "EDUCA18.MX",
-  "valor": 47.5
+  "valor": 49.82
  },
  "precios": [
   [
@@ -616,13 +616,17 @@
   [
    "2026-12-21",
    47.5
+  ],
+  [
+   "2026-12-22",
+   49.82
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 5.48,
+  "pct": 5.22,
   "suma_12m": 2.6029
  },
  "serie": "18",
@@ -636,5 +640,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -5.0
+ "var_1a": -0.4
 }

@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-22T17:16",
+   "id": 206037,
+   "importante": false,
+   "ingles": false,
+   "ms": 1797981377509,
+   "puntos": [
+    "Asamblea extraordinaria y ordinaria de tenedores del Fideicomiso 1622 celebrada el 21 de diciembre de 2026",
+    "Más del 95% de los tenedores aprobó el desliste de los CBFIs de Fibra MQ (FIBRAMQ12)",
+    "El trámite ante la CNBV ya fue iniciado; el desliste depende de autorizaciones regulatorias (art. 108 LMV)",
+    "Se aprobó además celebrar ciertas operaciones, sujetas a autorizaciones regulatorias y corporativas"
+   ],
+   "resumen": "Fibra Mty informa que el Fideicomiso 1622 (Fibra MQ, BMV: FIBRAMQ12) obtuvo en asamblea del 21 de diciembre de 2026 la aprobación de más del 95% de los tenedores para cancelar la inscripción de sus CBFIs en el RNV y en la BMV. El desliste está sujeto a autorizaciones regulatorias de la CNBV; también se aprobó celebrar ciertas operaciones sujetas a autorizaciones.",
+   "rutina": false,
+   "titular": "Fibra MQ aprueba desliste con más del 95% de tenedores",
+   "titulo": "FIBRA MTY INFORMA SOBRE EL EVENTO RELEVANTE PUBLICADO POR FIBRA MQ (BMV: FIBRAMQ12)",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122512_FMTY_2026_122512-261222-ff7eadbf_1797981377509.pdf"
+  },
+  {
    "categoria": "otro",
    "con_ia": true,
    "distribucion": null,
@@ -170,10 +191,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 85064552919,
+ "capitalizacion": 86233999851,
  "cbfis": 5084551878,
  "clave": "FMTY",
- "desc_nav": 23.3,
+ "desc_nav": 25.0,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -441,10 +462,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-21T14:59",
+  "fecha": "2026-12-22T14:59",
   "moneda": "MXN",
   "simbolo": "FMTY14.MX",
-  "valor": 16.73
+  "valor": 16.96
  },
  "precios": [
   [
@@ -658,13 +679,17 @@
   [
    "2026-12-21",
    16.73
+  ],
+  [
+   "2026-12-22",
+   16.96
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 11,
-  "pct": 6.08,
+  "pct": 5.99,
   "suma_12m": 1.0167
  },
  "serie": "14",
@@ -681,5 +706,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 9.0
+ "var_1a": 10.5
 }

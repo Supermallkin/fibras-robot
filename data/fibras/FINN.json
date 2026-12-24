@@ -203,7 +203,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 3445687625,
+ "capitalizacion": 3438433546,
  "cbfis": 725407921,
  "clave": "FINN",
  "desc_nav": null,
@@ -345,10 +345,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T14:24",
+  "fecha": "2026-12-23T14:55",
   "moneda": "MXN",
   "simbolo": "FINN13.MX",
-  "valor": 4.75
+  "valor": 4.74
  },
  "precios": [
   [
@@ -564,15 +564,15 @@
    4.75
   ],
   [
-   "2026-12-22",
-   4.75
+   "2026-12-23",
+   4.74
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 7.37,
+  "pct": 7.38,
   "suma_12m": 0.35
  },
  "serie": "13",
@@ -582,5 +582,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -16.4
+ "var_1a": -16.5
 }

@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "oferta",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-23T19:11",
+   "id": 252680,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798074695000,
+   "puntos": [
+    "Monto de la emisión: $6,000 millones de pesos (667.6 millones de UDIs), el doble del objetivo de $3,000 millones",
+    "Plazo de aproximadamente 31.5 años, vencimiento el 30 de diciembre de 2057 y tasa real fija de 6.00%",
+    "Amortizaciones trimestrales a partir del 30 de marzo de 2028",
+    "Calificaciones HR AAA de HR Ratings y AAA(mex)vra de Fitch Ratings; demanda de 1.5 veces el monto colocado"
+   ],
+   "resumen": "FIBRAeMX colocó y liquidó su primera emisión de certificados bursátiles fiduciarios de deuda de largo plazo vinculados a la sostenibilidad, clave FMX 26UL, por $6,000 millones de pesos. Los recursos se destinarán principalmente al prepago del crédito revolvente y al reembolso de adquisiciones ya realizadas.",
+   "rutina": false,
+   "titular": "Coloca certificados de deuda vinculados a sostenibilidad por $6,000 millones",
+   "titulo": "FIBRAEMX ANUNCIA LA EXITOSA COLOCACIÓN DE CERTIFICADOS BURSÁTILES VINCULADOS A LA SOSTENIBILIDAD POR $6,000 MILLONES DE PESOS",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108682_1798074696119.pdf"
+  },
+  {
    "categoria": "otro",
    "con_ia": false,
    "fecha": "2026-12-17T18:21",
@@ -161,7 +182,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26425842938,
+ "capitalizacion": 26655977907,
  "cbfis": 793568857,
  "clave": "FMX",
  "desc_nav": null,
@@ -345,10 +366,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T14:58",
+  "fecha": "2026-12-23T14:57",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 33.3
+  "valor": 33.59
  },
  "precios": [
   [
@@ -561,18 +582,18 @@
   ],
   [
    "2026-12-21",
-   33.45
+   33.59
   ],
   [
-   "2026-12-22",
-   33.3
+   "2026-12-23",
+   33.59
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 10,
-  "pct": 4.16,
+  "pct": 4.13,
   "suma_12m": 1.3856
  },
  "serie": "23",
@@ -582,5 +603,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": -24.3
+ "var_1a": -23.7
 }

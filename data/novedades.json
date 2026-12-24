@@ -1,6 +1,75 @@
 {
  "avisos": [
   {
+   "categoria": "oferta",
+   "clave": "FMX",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-23T19:11",
+   "id": 252680,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798074695000,
+   "nombre": "FIBRAeMX",
+   "puntos": [
+    "Monto de la emisión: $6,000 millones de pesos (667.6 millones de UDIs), el doble del objetivo de $3,000 millones",
+    "Plazo de aproximadamente 31.5 años, vencimiento el 30 de diciembre de 2057 y tasa real fija de 6.00%",
+    "Amortizaciones trimestrales a partir del 30 de marzo de 2028",
+    "Calificaciones HR AAA de HR Ratings y AAA(mex)vra de Fitch Ratings; demanda de 1.5 veces el monto colocado"
+   ],
+   "resumen": "FIBRAeMX colocó y liquidó su primera emisión de certificados bursátiles fiduciarios de deuda de largo plazo vinculados a la sostenibilidad, clave FMX 26UL, por $6,000 millones de pesos. Los recursos se destinarán principalmente al prepago del crédito revolvente y al reembolso de adquisiciones ya realizadas.",
+   "rutina": false,
+   "titular": "Coloca certificados de deuda vinculados a sostenibilidad por $6,000 millones",
+   "titulo": "FIBRAEMX ANUNCIA LA EXITOSA COLOCACIÓN DE CERTIFICADOS BURSÁTILES VINCULADOS A LA SOSTENIBILIDAD POR $6,000 MILLONES DE PESOS",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108682_1798074696119.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "clave": "STORAGE",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-23T17:13",
+   "id": 206046,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798067598595,
+   "nombre": "Fibra Storage",
+   "puntos": [
+    "Precio de adquisición: $60.3 millones, incluyendo gastos de cierre",
+    "Fecha de formalización de la compraventa: 17 de diciembre de 2026",
+    "Ubicación: Avenida Dr. José Eleuterio González \"Gonzalitos\", Colonia Urdiales, Monterrey, Nuevo León",
+    "Anuncio publicado el 23 de diciembre de 2026"
+   ],
+   "resumen": "Fibra Storage formalizó el 17 de diciembre de 2026 la compraventa de un inmueble ubicado en Avenida Dr. José Eleuterio González \"Gonzalitos\", Colonia Urdiales, en Monterrey, Nuevo León. El precio de la adquisición fue de $60.3 millones, incluyendo gastos de cierre.",
+   "rutina": false,
+   "titular": "Compra inmueble en Gonzalitos, Monterrey por $60.3 millones",
+   "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN INMUEBLE UBICADO EN AV. GONZALITOS EN MONTERREY, NUEVO LEÓN",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122525_STORAGE_2026_122525-261223-d1b4e5af_1798067598595.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "clave": "FGAP",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-23T12:08",
+   "id": 252656,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798049334000,
+   "nombre": "Fibra GAP",
+   "puntos": [
+    "Asistencia del 71.63% en la asamblea del 22 de diciembre de 2026",
+    "Se ratificaron cinco miembros propietarios del Comité Técnico; los tres primeros son Miembros Independientes",
+    "Se aprobó un límite máximo de endeudamiento consolidado del 35% del Patrimonio del Fideicomiso",
+    "Se aprobó un índice de cobertura del servicio de la deuda consolidada no menor a 1.0 vez al contratar cualquier Deuda"
+   ],
+   "resumen": "La asamblea de tenedores de títulos Serie 26 de Fibra GAP, con 71.63% de asistencia, tomó conocimiento de la ratificación y designación de miembros del Comité Técnico, calificó su independencia y aprobó sus remuneraciones. También aprobó los Lineamientos de Apalancamiento, con un límite máximo de endeudamiento consolidado del 35% del Patrimonio y un índice de cobertura del servicio de la deuda no menor a 1.0 vez.",
+   "rutina": false,
+   "titular": "Asamblea de tenedores aprueba lineamientos de apalancamiento",
+   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 26 22/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_108658_1798049334717.pdf"
+  },
+  {
    "categoria": "asamblea",
    "clave": "FMTY",
    "con_ia": true,
@@ -2292,81 +2361,6 @@
    "rutina": false,
    "titulo": "REPORTE DE RESULTADOS 3T26",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121557_FIBRAUP_2026_121557-261027-be33703a_1793146706881.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FIBRAUP",
-   "con_ia": true,
-   "distribucion": null,
-   "fecha": "2026-10-27T18:18",
-   "id": 205489,
-   "importante": false,
-   "ingles": false,
-   "ms": 1793146702478,
-   "nombre": "Fibra Upsite",
-   "puntos": [
-    "Fecha de publicación: 27/10/2026",
-    "Clave de cotización: FIBRAUP",
-    "Serie: 18; fideicomiso número 3218",
-    "Tipo de evento relevante: Otros eventos relevantes"
-   ],
-   "resumen": "Fibra Upsite publicó un aviso de evento relevante identificado como información suplementaria del 3T 26, con fecha de publicación 27/10/2026. El documento no incluye montos, resultados ni datos operativos o financieros adicionales.",
-   "rutina": false,
-   "titular": "Fibra Upsite publica información suplementaria del 3T26 sin datos financieros",
-   "titulo": "INFORMACIÓN SUPLEMENTARIA 3T 26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121558_FIBRAUP_2026_121558-261027-17af3d27_1793146702478.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FPLUS",
-   "con_ia": true,
-   "distribucion": null,
-   "fecha": "2026-10-27T17:59",
-   "id": 205488,
-   "importante": true,
-   "ingles": false,
-   "ms": 1793145555724,
-   "nombre": "Fibra Plus",
-   "puntos": [
-    "Ingresos totales del 3T26 por Ps.197.0 millones (-8.8% vs 3T25), ION de Ps.149.9 millones y EBITDA de Ps.117.1 millones; utilidad neta consolidada de -Ps.36.7 millones.",
-    "El ION por CBFI fue de Ps.0.24 (-8.4% anual) y el NAV por CBFI de Ps.20.35 (+5.6% anual), con 636,628,013 CBFIs en circulación al cierre del trimestre.",
-    "En el trimestre se concretó la venta de un activo comercial (La Pilita, Estado de México, 6,450 m²) por Ps.95 millones; además había 2 inmuebles por Ps.153 millones en proceso de cierre y 10 propiedades por Ps.1,075 millones en negociación.",
-    "La ocupación llegó a 94.07% (+97 pb anual), la renta promedio fue de Ps.151.1 por m² y el LTV se ubicó en 30.58% (-81 pb vs 3T25), con deuda de Ps.6,094 millones."
-   ],
-   "resumen": "Fibra Plus reportó resultados del 3T26 con ingresos de Ps.197.0 millones, una caída de 8.8% anual por menor tipo de cambio y por la rotación de activos, así como una utilidad neta consolidada negativa de Ps.36.7 millones. La ocupación subió a 94.07% y el LTV bajó a 30.58%; la empresa concretó la venta de un activo comercial y tiene más inmuebles en proceso de desinversión.",
-   "rutina": false,
-   "titular": "Resultados 3T26: ingresos Ps. 197.0 millones, ocupación 94.07%",
-   "titulo": "Fibra Plus Reporta Resultados del 3T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121555_FPLUS_2026_121555-261027-9c075242_1793145555724.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FINN",
-   "con_ia": true,
-   "distribucion": {
-    "fecha_ex": null,
-    "fecha_pago": "2026-11-30",
-    "monto": "$0.0800 M.N. por CBFI",
-    "monto_num": 0.08,
-    "periodo": "3T26"
-   },
-   "fecha": "2026-10-27T17:18",
-   "id": 205483,
-   "importante": true,
-   "ingles": false,
-   "ms": 1793143122304,
-   "nombre": "Fibra Inn",
-   "puntos": [
-    "Distribución a tenedores de Ps. 58.0 millones, o Ps. 0.0800 por CBFI, sobre 725,309,783 CBFIs con derecho; pago a más tardar el 30 de noviembre de 2026.",
-    "Ingresos totales de Ps. 674.3 millones (+3.0% vs. 3T25); NOI de Ps. 195.4 millones con margen de 29.0%.",
-    "EBITDA Ajustado de Ps. 152.6 millones (-3.1%) y FFO de Ps. 63.1 millones (-34.0%) frente al 3T25.",
-    "Ocupación de 59.4%, tarifa de Ps. 2,017.2 (+4.6%) y RevPAR de Ps. 1,198.0 (+5.8%); la Asamblea aprobó la adquisición de Secrets Puerto Los Cabos."
-   ],
-   "resumen": "Fibra Inn reportó resultados del tercer trimestre de 2026 con ingresos totales de Ps. 674.3 millones (+3.0% anual) y NOI de Ps. 195.4 millones (+4.1%), aunque el EBITDA Ajustado y el FFO cayeron. El Comité Técnico autorizó una distribución en efectivo de Ps. 58.0 millones, equivalente a Ps. 0.0800 por CBFI, pagadera a más tardar el 30 de noviembre de 2026. También se aprobó la adquisición del hotel Secrets Puerto Los Cabos.",
-   "rutina": false,
-   "titular": "Fibra Inn reporta ingresos de Ps. 674.3 millones en 3T26",
-   "titulo": "Fibra Inn Anuncia Resultados del Tercer Trimestre 2026",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121549_FINN_2026_121549-261027-967d8b5b_1793143122304.pdf"
   }
  ]
 }

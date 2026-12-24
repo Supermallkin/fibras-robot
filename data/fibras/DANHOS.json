@@ -206,7 +206,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 47815226857,
+ "capitalizacion": 48026295770,
  "cbfis": 1623607024,
  "clave": "DANHOS",
  "desc_nav": null,
@@ -404,10 +404,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T14:59",
+  "fecha": "2026-12-23T14:59",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 29.45
+  "valor": 29.58
  },
  "precios": [
   [
@@ -623,15 +623,15 @@
    29.45
   ],
   [
-   "2026-12-22",
-   29.45
+   "2026-12-23",
+   29.58
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 6.11,
+  "pct": 6.09,
   "suma_12m": 1.8
  },
  "serie": "13",
@@ -645,5 +645,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 4.6
+ "var_1a": 5.0
 }

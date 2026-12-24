@@ -4,6 +4,27 @@
    "categoria": "adquisicion",
    "con_ia": true,
    "distribucion": null,
+   "fecha": "2026-12-23T17:13",
+   "id": 206046,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798067598595,
+   "puntos": [
+    "Precio de adquisición: $60.3 millones, incluyendo gastos de cierre",
+    "Fecha de formalización de la compraventa: 17 de diciembre de 2026",
+    "Ubicación: Avenida Dr. José Eleuterio González \"Gonzalitos\", Colonia Urdiales, Monterrey, Nuevo León",
+    "Anuncio publicado el 23 de diciembre de 2026"
+   ],
+   "resumen": "Fibra Storage formalizó el 17 de diciembre de 2026 la compraventa de un inmueble ubicado en Avenida Dr. José Eleuterio González \"Gonzalitos\", Colonia Urdiales, en Monterrey, Nuevo León. El precio de la adquisición fue de $60.3 millones, incluyendo gastos de cierre.",
+   "rutina": false,
+   "titular": "Compra inmueble en Gonzalitos, Monterrey por $60.3 millones",
+   "titulo": "FIBRA STORAGE ANUNCIA LA ADQUISICIÓN DE UN INMUEBLE UBICADO EN AV. GONZALITOS EN MONTERREY, NUEVO LEÓN",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122525_STORAGE_2026_122525-261223-d1b4e5af_1798067598595.pdf"
+  },
+  {
+   "categoria": "adquisicion",
+   "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-11-20T13:23",
    "id": 205794,
    "importante": true,
@@ -332,7 +353,7 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T14:35",
+  "fecha": "2026-12-23T08:34",
   "moneda": "MXN",
   "simbolo": "STORAGE18.MX",
   "valor": 25.0
@@ -543,7 +564,7 @@
    25.0
   ],
   [
-   "2026-12-22",
+   "2026-12-23",
    25.0
   ]
  ],

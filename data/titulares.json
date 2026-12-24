@@ -1,6 +1,33 @@
 {
  "avisos": [
   {
+   "c": "FGAP",
+   "f": "2026-12-23",
+   "i": 252656,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Asamblea de tenedores aprueba lineamientos de apalancamiento"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-23",
+   "i": 252680,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Coloca certificados de deuda vinculados a sostenibilidad por $6,000 millones"
+  },
+  {
+   "c": "STORAGE",
+   "f": "2026-12-23",
+   "i": 206046,
+   "k": "adquisicion",
+   "m": 1,
+   "r": 0,
+   "t": "Compra inmueble en Gonzalitos, Monterrey por $60.3 millones"
+  },
+  {
    "c": "FIBRAMQ",
    "f": "2026-12-22",
    "i": 206036,

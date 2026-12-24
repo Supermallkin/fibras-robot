@@ -154,7 +154,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 1870557395,
+ "capitalizacion": 1950724140,
  "cbfis": 53444497,
  "clave": "FIBRAUP",
  "desc_nav": null,
@@ -314,18 +314,18 @@
  "pagos": [
   {
    "fecha": "2025-12-26",
-   "monto": 22.068201
+   "monto": 21.911495
   },
   {
    "fecha": "2026-11-23",
-   "monto": 2.20682
+   "monto": 2.191149
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T10:57",
+  "fecha": "2026-12-23T11:34",
   "moneda": "MXN",
   "simbolo": "FIBRAUP18.MX",
-  "valor": 35.0
+  "valor": 36.5
  },
  "precios": [
   [
@@ -541,8 +541,8 @@
    35.0
   ],
   [
-   "2026-12-22",
-   35.0
+   "2026-12-23",
+   36.5
   ]
  ],
  "rendimiento": null,
@@ -558,5 +558,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -5.4
+ "var_1a": -1.3
 }

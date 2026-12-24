@@ -112,7 +112,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 48434715541,
+ "capitalizacion": 48495844757,
  "cbfis": 2037640536,
  "clave": "FCFE",
  "desc_nav": null,
@@ -286,10 +286,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-22T14:59",
+  "fecha": "2026-12-23T14:59",
   "moneda": "MXN",
   "simbolo": "FCFE18.MX",
-  "valor": 23.77
+  "valor": 23.8
  },
  "precios": [
   [
@@ -502,18 +502,18 @@
   ],
   [
    "2026-12-21",
-   23.79
+   23.8
   ],
   [
-   "2026-12-22",
-   23.77
+   "2026-12-23",
+   23.8
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 6,
-  "pct": 13.06,
+  "pct": 13.04,
   "suma_12m": 3.1045
  },
  "serie": "18",
@@ -524,5 +524,5 @@
  },
  "tipo": "Fibra E (energía)",
  "v_avisos": 2,
- "var_1a": -0.9
+ "var_1a": -0.8
 }

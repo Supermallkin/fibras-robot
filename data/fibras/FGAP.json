@@ -4,6 +4,27 @@
    "categoria": "asamblea",
    "con_ia": true,
    "distribucion": null,
+   "fecha": "2026-12-23T12:08",
+   "id": 252656,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798049334000,
+   "puntos": [
+    "Asistencia del 71.63% en la asamblea del 22 de diciembre de 2026",
+    "Se ratificaron cinco miembros propietarios del Comité Técnico; los tres primeros son Miembros Independientes",
+    "Se aprobó un límite máximo de endeudamiento consolidado del 35% del Patrimonio del Fideicomiso",
+    "Se aprobó un índice de cobertura del servicio de la deuda consolidada no menor a 1.0 vez al contratar cualquier Deuda"
+   ],
+   "resumen": "La asamblea de tenedores de títulos Serie 26 de Fibra GAP, con 71.63% de asistencia, tomó conocimiento de la ratificación y designación de miembros del Comité Técnico, calificó su independencia y aprobó sus remuneraciones. También aprobó los Lineamientos de Apalancamiento, con un límite máximo de endeudamiento consolidado del 35% del Patrimonio y un índice de cobertura del servicio de la deuda no menor a 1.0 vez.",
+   "rutina": false,
+   "titular": "Asamblea de tenedores aprueba lineamientos de apalancamiento",
+   "titulo": "Acuerdos de asamblea Tenedores de títulos Serie 26 22/12/2026",
+   "url": "https://www.biva.mx/storage/information-send/ACASAMBLEA/MNXCB/Acuerdos_de_asamblea_108658_1798049334717.pdf"
+  },
+  {
+   "categoria": "asamblea",
+   "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-11T11:16",
    "id": 252093,
    "importante": false,

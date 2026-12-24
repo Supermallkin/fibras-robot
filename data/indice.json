@@ -16,9 +16,9 @@
  },
  "con_ia": true,
  "consumo": {
-  "consultas": 3,
-  "tokens_entrada": 5077,
-  "tokens_salida": 779
+  "consultas": 0,
+  "tokens_entrada": 0,
+  "tokens_salida": 0
  },
  "errores": [],
  "fibras": [
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-23T19:49",
+ "revisado": "2026-12-23T23:33",
  "ultimo_id": 266789,
  "version": 3
 }

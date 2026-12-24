@@ -182,7 +182,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26655977907,
+ "capitalizacion": 26663913595,
  "cbfis": 793568857,
  "clave": "FMX",
  "desc_nav": null,
@@ -369,7 +369,7 @@
   "fecha": "2026-12-23T14:57",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 33.59
+  "valor": 33.6
  },
  "precios": [
   [
@@ -586,14 +586,14 @@
   ],
   [
    "2026-12-23",
-   33.59
+   33.6
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 10,
-  "pct": 4.13,
+  "pct": 4.12,
   "suma_12m": 1.3856
  },
  "serie": "23",
@@ -603,5 +603,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": -23.7
+ "var_1a": -23.6
 }

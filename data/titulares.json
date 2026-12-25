@@ -1,6 +1,33 @@
 {
  "avisos": [
   {
+   "c": "FIBRAHD",
+   "f": "2026-12-24",
+   "i": 206051,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Contrata crédito con BBVA para refinanciar deuda"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-24",
+   "i": 267605,
+   "k": "oferta",
+   "m": 1,
+   "r": 0,
+   "t": "Inscribe programa de Cebures por hasta $30,000 millones"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-24",
+   "i": 206054,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
+  },
+  {
    "c": "FGAP",
    "f": "2026-12-23",
    "i": 252656,

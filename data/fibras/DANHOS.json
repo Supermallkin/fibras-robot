@@ -206,7 +206,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 48107476121,
+ "capitalizacion": 48091240051,
  "cbfis": 1623607024,
  "clave": "DANHOS",
  "desc_nav": null,
@@ -404,10 +404,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-23T14:59",
+  "fecha": "2026-12-24T11:59",
   "moneda": "MXN",
   "simbolo": "DANHOS13.MX",
-  "valor": 29.63
+  "valor": 29.62
  },
  "precios": [
   [
@@ -623,15 +623,15 @@
    29.63
   ],
   [
-   "2026-12-23",
-   29.63
+   "2026-12-24",
+   29.62
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 6.07,
+  "pct": 6.08,
   "suma_12m": 1.8
  },
  "serie": "13",

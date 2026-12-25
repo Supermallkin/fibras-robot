@@ -194,7 +194,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26129205362,
+ "capitalizacion": 26432135454,
  "cbfis": 593980572,
  "clave": "FNOVA",
  "desc_nav": null,
@@ -376,10 +376,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-23T14:57",
+  "fecha": "2026-12-24T11:22",
   "moneda": "MXN",
   "simbolo": "FNOVA17.MX",
-  "valor": 43.99
+  "valor": 44.5
  },
  "precios": [
   [
@@ -595,15 +595,15 @@
    28.15
   ],
   [
-   "2026-12-23",
-   43.99
+   "2026-12-24",
+   44.5
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 5.66,
+  "pct": 5.59,
   "suma_12m": 2.4895
  },
  "serie": "17",
@@ -616,5 +616,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 56.3
+ "var_1a": 58.1
 }

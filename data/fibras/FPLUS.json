@@ -4,6 +4,27 @@
    "categoria": "inusitados",
    "con_ia": true,
    "distribucion": null,
+   "fecha": "2026-12-24T14:29",
+   "id": 206054,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798144149219,
+   "puntos": [
+    "El fondo de recompra operó CBFIs de la emisora durante el periodo de los movimientos inusitados",
+    "La emisora no puede establecer relación exclusiva o determinante entre las operaciones y la variación del precio",
+    "No tiene conocimiento de participación de miembros del Comité Técnico, directivos de Fibra Plus ni de Fibra Plus Management",
+    "Aclaración realizada a solicitud de la Bolsa Mexicana de Valores conforme al artículo 106 de la Ley del Mercado de Valores"
+   ],
+   "resumen": "Fibra Plus informó que su fondo de recompra realizó operaciones con sus CBFIs durante el periodo en que se registraron movimientos inusitados en el precio o volumen. La emisora aclara que no puede establecer una relación exclusiva entre esas operaciones y la variación del precio, y desconoce participación de consejeros o directivos relevantes.",
+   "rutina": false,
+   "titular": "Aclara movimientos inusitados; fondo de recompra operó CBFIs",
+   "titulo": "MOVIMIENTOS INUSITADOS EN LA NEGOCIACIÓN DE LOS VALORES REPRESENTATIVOS DE FIBRA PLUS",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122539_FPLUS_2026_122539-261224-b22d757d_1798144149219.pdf"
+  },
+  {
+   "categoria": "inusitados",
+   "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-21T18:05",
    "id": 206031,
    "importante": false,
@@ -191,10 +212,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 4128945619,
+ "capitalizacion": 4364340054,
  "cbfis": 636201174,
  "clave": "FPLUS",
- "desc_nav": -68.1,
+ "desc_nav": -66.3,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -360,10 +381,10 @@
  "nombre": "Fibra Plus",
  "pagos": [],
  "precio": {
-  "fecha": "2026-12-23T14:42",
+  "fecha": "2026-12-24T11:45",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 6.49
+  "valor": 6.86
  },
  "precios": [
   [
@@ -579,8 +600,8 @@
    6.49
   ],
   [
-   "2026-12-23",
-   6.49
+   "2026-12-24",
+   6.86
   ]
  ],
  "rendimiento": null,
@@ -597,5 +618,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 26.0
+ "var_1a": 33.2
 }

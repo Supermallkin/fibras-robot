@@ -4,6 +4,27 @@
    "categoria": "oferta",
    "con_ia": true,
    "distribucion": null,
+   "fecha": "2026-12-24T15:13",
+   "id": 267605,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798146782000,
+   "puntos": [
+    "Monto total del programa: hasta $30,000,000,000.00 M.N. o su equivalente en UDIs o dólares, con carácter revolvente",
+    "Vigencia del programa: 5 años a partir del oficio de autorización de la inscripción preventiva en el RNV",
+    "Fiduciario: Banco Invex; Fideicomitente y Administrador Interno: Fibra Infraestructura y Energía México",
+    "Los valores fueron inscritos de manera preventiva en el RNV de la CNBV"
+   ],
+   "resumen": "Fibra Infraestructura y Energía México (FIBRAeMX) inscribió de forma preventiva un programa revolvente de certificados bursátiles fiduciarios de deuda de largo plazo por hasta $30,000 millones de pesos o su equivalente en UDIs o dólares. Cada emisión tendrá características propias que se detallarán en su suplemento y aviso de colocación.",
+   "rutina": false,
+   "titular": "Inscribe programa de Cebures por hasta $30,000 millones",
+   "titulo": "Prospecto de colocación o Folleto informativo",
+   "url": "https://www.biva.mx/storage/data-listing/17291/0002717/21/2/FIBRAeMX%20-%20Programa%202026%20-%20Prospecto%20Definitivo%20%28rubricado%29.pdf"
+  },
+  {
+   "categoria": "oferta",
+   "con_ia": true,
+   "distribucion": null,
    "fecha": "2026-12-23T19:11",
    "id": 252680,
    "importante": true,
@@ -366,7 +387,7 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-23T14:57",
+  "fecha": "2026-12-24T11:45",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
   "valor": 33.6
@@ -582,10 +603,10 @@
   ],
   [
    "2026-12-21",
-   33.59
+   33.6
   ],
   [
-   "2026-12-23",
+   "2026-12-24",
    33.6
   ]
  ],

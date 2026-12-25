@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "deuda",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-24T10:27",
+   "id": 206051,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798129673495,
+   "puntos": [
+    "Crédito bancario contratado con BBVA México para refinanciamiento de deuda con la misma institución",
+    "Sin disposiciones realizadas al amparo del contrato a la fecha del comunicado",
+    "Comunicado fechado el 23 de diciembre de 2026 y publicado el 24 de diciembre de 2026",
+    "Parte de la estrategia de consolidación del portafolio industrial de Fibra HD"
+   ],
+   "resumen": "Fibra HD informó la contratación de un crédito bancario con BBVA México destinado a refinanciar deuda con la misma institución. A la fecha del comunicado no se ha realizado disposición alguna del crédito. La operación busca consolidar su portafolio industrial y fortalecer la generación de ingresos y dividendos.",
+   "rutina": false,
+   "titular": "Contrata crédito con BBVA para refinanciar deuda",
+   "titulo": "FIBRA HD ANUNCIA EL CIERRE DE FINANCIAMIENTO",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122533_FIBRAHD_2026_122533-261224-abc2ed3e_1798129673495.pdf"
+  },
+  {
    "categoria": "adquisicion",
    "con_ia": true,
    "distribucion": null,
@@ -65,10 +86,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 957424182,
+ "capitalizacion": 961795982,
  "cbfis": 437179992,
  "clave": "FIBRAHD",
- "desc_nav": -78.9,
+ "desc_nav": -78.8,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -231,10 +252,10 @@
  "nombre": "Fibra HD",
  "pagos": [],
  "precio": {
-  "fecha": "2026-12-23T14:52",
+  "fecha": "2026-12-24T11:27",
   "moneda": "MXN",
   "simbolo": "FIBRAHD15.MX",
-  "valor": 2.19
+  "valor": 2.2
  },
  "precios": [
   [
@@ -450,8 +471,8 @@
    2.19
   ],
   [
-   "2026-12-23",
-   2.19
+   "2026-12-24",
+   2.2
   ]
  ],
  "rendimiento": null,
@@ -468,5 +489,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -4.8
+ "var_1a": -4.3
 }

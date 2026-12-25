@@ -111,12 +111,12 @@
    "nombre": "FIBRAeMX",
    "ocupacion": null,
    "ocupacion_num": null,
-   "pagos_12m": 10,
+   "pagos_12m": 9,
    "periodo": "3T26",
    "precio": 33.6,
    "rend_base": "12m",
-   "rendimiento": 4.12,
-   "suma_12m": 1.3856,
+   "rendimiento": 3.77,
+   "suma_12m": 1.2661,
    "tend": {},
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
@@ -470,12 +470,12 @@
    "nombre": "Fibra Mty",
    "ocupacion": "93.9%",
    "ocupacion_num": 93.9,
-   "pagos_12m": 11,
+   "pagos_12m": 10,
    "periodo": "3T26",
    "precio": 17.12,
    "rend_base": "12m",
-   "rendimiento": 5.94,
-   "suma_12m": 1.0167,
+   "rendimiento": 5.45,
+   "suma_12m": 0.9326,
    "tend": {
     "ltv_pct": 0.6,
     "ocupacion_pct": 0.0
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-24T23:35",
+ "revisado": "2026-12-25T07:56",
  "ultimo_id": 267605,
  "version": 3
 }

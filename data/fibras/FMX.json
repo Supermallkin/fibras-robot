@@ -613,9 +613,9 @@
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
-  "pagos_12m": 10,
-  "pct": 4.12,
-  "suma_12m": 1.3856
+  "pagos_12m": 9,
+  "pct": 3.77,
+  "suma_12m": 1.2661
  },
  "serie": "23",
  "sitio": "https://www.alominfra.com/fibra-e-mx",

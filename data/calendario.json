@@ -1,18 +1,6 @@
 {
  "pagos": [
   {
-   "aviso_id": 204884,
-   "clave": "EDUCA",
-   "fecha_ex": "2026-08-25",
-   "fecha_pago": "2026-08-26",
-   "monto": "$0.6513885959927900 pesos por CBFI",
-   "monto_num": 0.65138859599279,
-   "nombre": "Fibra Educa",
-   "periodo": "2T26",
-   "tipo": "anunciado",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_120390_EDUCA_2026_120390-260817-9c279d2c_1787014988923.pdf"
-  },
-  {
    "clave": "FIBRAMQ",
    "fecha_ex": "2026-08-27",
    "fecha_pago": null,

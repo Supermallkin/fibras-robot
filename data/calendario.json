@@ -1,28 +1,6 @@
 {
  "pagos": [
   {
-   "clave": "FIBRAMQ",
-   "fecha_ex": "2026-08-27",
-   "fecha_pago": null,
-   "monto": "$0.2042",
-   "monto_num": 0.2042,
-   "nombre": "Fibra Macquarie",
-   "periodo": "",
-   "tipo": "historial",
-   "url": ""
-  },
-  {
-   "clave": "FMTY",
-   "fecha_ex": "2026-08-27",
-   "fecha_pago": null,
-   "monto": "$0.0759",
-   "monto_num": 0.075922,
-   "nombre": "Fibra Mty",
-   "periodo": "",
-   "tipo": "historial",
-   "url": ""
-  },
-  {
    "aviso_id": 204960,
    "clave": "INFRAEX",
    "fecha_ex": "2026-09-08",

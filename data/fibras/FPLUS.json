@@ -212,10 +212,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 4364340054,
+ "capitalizacion": 4383426089,
  "cbfis": 636201174,
  "clave": "FPLUS",
- "desc_nav": -66.3,
+ "desc_nav": -66.1,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -384,7 +384,7 @@
   "fecha": "2026-12-24T11:45",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 6.86
+  "valor": 6.89
  },
  "precios": [
   [
@@ -601,7 +601,7 @@
   ],
   [
    "2026-12-24",
-   6.86
+   6.89
   ]
  ],
  "rendimiento": null,
@@ -618,5 +618,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 33.2
+ "var_1a": 33.8
 }

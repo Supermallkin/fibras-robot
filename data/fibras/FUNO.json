@@ -163,7 +163,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 139618021024,
+ "capitalizacion": 139502856311,
  "cbfis": 3838823784,
  "clave": "FUNO",
  "desc_nav": null,
@@ -351,7 +351,7 @@
   "fecha": "2026-12-24T11:59",
   "moneda": "MXN",
   "simbolo": "FUNO11.MX",
-  "valor": 36.37
+  "valor": 36.34
  },
  "precios": [
   [
@@ -568,7 +568,7 @@
   ],
   [
    "2026-12-24",
-   36.37
+   36.34
   ]
  ],
  "rendimiento": {
@@ -590,5 +590,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 34.8
+ "var_1a": 34.6
 }

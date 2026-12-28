@@ -314,11 +314,11 @@
  "pagos": [
   {
    "fecha": "2025-12-26",
-   "monto": 21.835001
+   "monto": 21.852623
   },
   {
    "fecha": "2026-11-23",
-   "monto": 2.1835
+   "monto": 2.185262
   }
  ],
  "precio": {
@@ -549,8 +549,8 @@
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 1,
-  "pct": 5.98,
-  "suma_12m": 2.1835
+  "pct": 5.99,
+  "suma_12m": 2.1853
  },
  "serie": "18",
  "sitio": "http://fibra-upsite.com/",

@@ -910,8 +910,8 @@
    "periodo": "3T26",
    "precio": 36.5,
    "rend_base": "12m",
-   "rendimiento": 5.98,
-   "suma_12m": 2.1835,
+   "rendimiento": 5.99,
+   "suma_12m": 2.1853,
    "tend": {
     "ltv_pct": 0.75,
     "ocupacion_pct": 0.0
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-27T07:49",
+ "revisado": "2026-12-27T19:53",
  "ultimo_id": 267605,
  "version": 3
 }

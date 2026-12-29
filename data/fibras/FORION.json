@@ -429,6 +429,10 @@
   {
    "fecha": "2026-09-24",
    "monto": 8.588644
+  },
+  {
+   "fecha": "2026-12-29",
+   "monto": 27.483189
   }
  ],
  "precio": {
@@ -645,14 +649,18 @@
   [
    "2026-12-21",
    1250.0
+  ],
+  [
+   "2026-12-28",
+   1250.0
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
-  "pagos_12m": 2,
-  "pct": 1.97,
-  "suma_12m": 24.5929
+  "pagos_12m": 3,
+  "pct": 4.17,
+  "suma_12m": 52.0761
  },
  "serie": "20",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",

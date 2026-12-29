@@ -169,7 +169,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 42436882492,
+ "capitalizacion": 42471206126,
  "cbfis": 429045420,
  "clave": "NEXT",
  "desc_nav": null,
@@ -348,7 +348,7 @@
   "fecha": "2026-12-28T14:53",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 98.91
+  "valor": 98.99
  },
  "precios": [
   [
@@ -561,7 +561,7 @@
   ],
   [
    "2026-12-28",
-   98.91
+   98.99
   ]
  ],
  "rendimiento": {
@@ -580,5 +580,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 0.8
+ "var_1a": 0.9
 }

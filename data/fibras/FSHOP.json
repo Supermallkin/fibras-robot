@@ -209,7 +209,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 9579833159,
+ "capitalizacion": 9573058171,
  "cbfis": 677498809,
  "clave": "FSHOP",
  "desc_nav": null,
@@ -407,7 +407,7 @@
   "fecha": "2026-12-28T14:52",
   "moneda": "MXN",
   "simbolo": "FSHOP13.MX",
-  "valor": 14.14
+  "valor": 14.13
  },
  "precios": [
   [
@@ -617,6 +617,10 @@
   [
    "2026-12-21",
    13.99
+  ],
+  [
+   "2026-12-28",
+   14.13
   ]
  ],
  "rendimiento": {
@@ -637,5 +641,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 53.9
+ "var_1a": 55.4
 }

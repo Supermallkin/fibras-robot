@@ -190,8 +190,8 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 6513578150,
- "cbfis": 260543126,
+ "capitalizacion": 6511053150,
+ "cbfis": 260442126,
  "clave": "STORAGE",
  "desc_nav": null,
  "distribucion": null,
@@ -359,10 +359,6 @@
   "valor": 25.0
  },
  "precios": [
-  [
-   "2025-12-22",
-   25.2
-  ],
   [
    "2025-12-29",
    25.0
@@ -585,5 +581,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -0.8
+ "var_1a": 0.0
 }

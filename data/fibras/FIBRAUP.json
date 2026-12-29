@@ -314,11 +314,11 @@
  "pagos": [
   {
    "fecha": "2025-12-26",
-   "monto": 21.864702
+   "monto": 21.845781
   },
   {
    "fecha": "2026-11-23",
-   "monto": 2.18647
+   "monto": 2.184578
   }
  ],
  "precio": {
@@ -328,10 +328,6 @@
   "valor": 38.2
  },
  "precios": [
-  [
-   "2025-12-22",
-   36.99
-  ],
   [
    "2025-12-29",
    36.99
@@ -539,10 +535,6 @@
   [
    "2026-12-21",
    36.5
-  ],
-  [
-   "2026-12-28",
-   38.2
   ]
  ],
  "rendimiento": {
@@ -550,7 +542,7 @@
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 1,
   "pct": 5.72,
-  "suma_12m": 2.1865
+  "suma_12m": 2.1846
  },
  "serie": "18",
  "sitio": "http://fibra-upsite.com/",
@@ -564,5 +556,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 3.3
+ "var_1a": -1.3
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-29",
  "lista": [
   {
    "bolsa": "BMV",
@@ -39,7 +39,7 @@
   },
   {
    "bolsa": "BMV",
-   "cbfis": 1443124803,
+   "cbfis": 1443066803,
    "clave": "FEXI",
    "estatus": "Activa",
    "id": 11439,
@@ -327,7 +327,7 @@
   },
   {
    "bolsa": "BMV",
-   "cbfis": 6600224,
+   "cbfis": 8269678,
    "clave": "PLIFE",
    "estatus": "Activa",
    "id": 25646,
@@ -351,7 +351,7 @@
   },
   {
    "bolsa": "BMV",
-   "cbfis": 260543126,
+   "cbfis": 260442126,
    "clave": "STORAGE",
    "estatus": "Activa",
    "id": 2168,

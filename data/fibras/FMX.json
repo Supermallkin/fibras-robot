@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "deuda",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-28T18:38",
+   "id": 252738,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798504734000,
+   "puntos": [
+    "Prepago total por $4,610,463,177.84 (capital e intereses) realizado el 24 de diciembre de 2026",
+    "Crédito revolvente original del 20 de mayo de 2026, modificado y reexpresado el 10 de diciembre de 2026",
+    "Acreedores: Banco Santander México (agente administrativo), BBVA México y Banco Mercantil del Norte (Banorte)",
+    "Recursos de la emisión 'FMX 26UL' en UDIs vinculada a sostenibilidad, colocada el 22 de diciembre y liquidada el 23 de diciembre de 2026; vencimiento en 2057"
+   ],
+   "resumen": "FIBRAeMX liquidó el 24 de diciembre de 2026 el total de su crédito revolvente con Banco Santander, BBVA México y Banorte, por $4,610,463,177.84 incluyendo capital e intereses. El prepago se hizo con recursos de la emisión de CBFIs de deuda de largo plazo en UDIs 'FMX 26UL', colocada el 22 de diciembre y liquidada el 23 de diciembre de 2026. Con ello refinancia su deuda bancaria con deuda de largo plazo con vencimiento en 2057.",
+   "rutina": false,
+   "titular": "Prepaga crédito sindicado por $4,610 millones con emisión FMX 26UL",
+   "titulo": "FIBRAEMX INFORMA EL PREPAGO TOTAL DE SU CRÉDITO SINDICADO CON LOS RECURSOS DE LA EMISIÓN \"FMX 26UL\"",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108741_1798504735215.pdf"
+  },
+  {
    "categoria": "oferta",
    "con_ia": true,
    "distribucion": null,
@@ -203,7 +224,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26663913595,
+ "capitalizacion": 26767077547,
  "cbfis": 793568857,
  "clave": "FMX",
  "desc_nav": null,
@@ -387,10 +408,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-24T11:45",
+  "fecha": "2026-12-28T14:53",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 33.6
+  "valor": 33.73
  },
  "precios": [
   [
@@ -604,13 +625,17 @@
   [
    "2026-12-21",
    33.6
+  ],
+  [
+   "2026-12-28",
+   33.73
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 9,
-  "pct": 3.77,
+  "pct": 3.75,
   "suma_12m": 1.2661
  },
  "serie": "23",
@@ -620,5 +645,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": -23.6
+ "var_1a": -23.3
 }

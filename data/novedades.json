@@ -1,6 +1,29 @@
 {
  "avisos": [
   {
+   "categoria": "deuda",
+   "clave": "FMX",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-28T18:38",
+   "id": 252738,
+   "importante": true,
+   "ingles": false,
+   "ms": 1798504734000,
+   "nombre": "FIBRAeMX",
+   "puntos": [
+    "Prepago total por $4,610,463,177.84 (capital e intereses) realizado el 24 de diciembre de 2026",
+    "Crédito revolvente original del 20 de mayo de 2026, modificado y reexpresado el 10 de diciembre de 2026",
+    "Acreedores: Banco Santander México (agente administrativo), BBVA México y Banco Mercantil del Norte (Banorte)",
+    "Recursos de la emisión 'FMX 26UL' en UDIs vinculada a sostenibilidad, colocada el 22 de diciembre y liquidada el 23 de diciembre de 2026; vencimiento en 2057"
+   ],
+   "resumen": "FIBRAeMX liquidó el 24 de diciembre de 2026 el total de su crédito revolvente con Banco Santander, BBVA México y Banorte, por $4,610,463,177.84 incluyendo capital e intereses. El prepago se hizo con recursos de la emisión de CBFIs de deuda de largo plazo en UDIs 'FMX 26UL', colocada el 22 de diciembre y liquidada el 23 de diciembre de 2026. Con ello refinancia su deuda bancaria con deuda de largo plazo con vencimiento en 2057.",
+   "rutina": false,
+   "titular": "Prepaga crédito sindicado por $4,610 millones con emisión FMX 26UL",
+   "titulo": "FIBRAEMX INFORMA EL PREPAGO TOTAL DE SU CRÉDITO SINDICADO CON LOS RECURSOS DE LA EMISIÓN \"FMX 26UL\"",
+   "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/BINVEX/Eventos_relevantes_Archivo_XBRL_108741_1798504735215.pdf"
+  },
+  {
    "categoria": "oferta",
    "clave": "FMX",
    "con_ia": true,
@@ -2352,22 +2375,6 @@
    "titular": "Publica folleto de reestructuración por adquisición de 4 inmuebles",
    "titulo": "Folleto Informativo de Reestructuración Societaria",
    "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121682_PLIFE_2026_121682-261029-eed91db8_1793293410470.pdf"
-  },
-  {
-   "categoria": "trimestral",
-   "clave": "FUNO",
-   "con_ia": false,
-   "fecha": "2026-10-28T15:06",
-   "id": 205531,
-   "importante": true,
-   "ingles": false,
-   "ms": 1793221571602,
-   "nombre": "Fibra Uno",
-   "puntos": [],
-   "resumen": "",
-   "rutina": false,
-   "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121620_FUNO_2026_121620-261028-ce4d84d4_1793221571602.pdf"
   }
  ]
 }

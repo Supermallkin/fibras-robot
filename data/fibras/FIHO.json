@@ -92,7 +92,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 6238673782,
+ "capitalizacion": 6388717835,
  "cbfis": 789705542,
  "clave": "FIHO",
  "desc_nav": null,
@@ -278,10 +278,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-24T11:41",
+  "fecha": "2026-12-28T14:52",
   "moneda": "MXN",
   "simbolo": "FIHO12.MX",
-  "valor": 7.9
+  "valor": 8.09
  },
  "precios": [
   [
@@ -495,13 +495,17 @@
   [
    "2026-12-21",
    7.9
+  ],
+  [
+   "2026-12-28",
+   8.09
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 7.8,
+  "pct": 7.62,
   "suma_12m": 0.6165
  },
  "serie": "12",
@@ -514,5 +518,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 2.5
+ "var_1a": 4.9
 }

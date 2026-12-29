@@ -1,6 +1,15 @@
 {
  "avisos": [
   {
+   "c": "FMX",
+   "f": "2026-12-28",
+   "i": 252738,
+   "k": "deuda",
+   "m": 1,
+   "r": 0,
+   "t": "Prepaga crédito sindicado por $4,610 millones con emisión FMX 26UL"
+  },
+  {
    "c": "FIBRAHD",
    "f": "2026-12-24",
    "i": 206051,

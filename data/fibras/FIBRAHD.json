@@ -86,10 +86,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 961795982,
+ "capitalizacion": 974911382,
  "cbfis": 437179992,
  "clave": "FIBRAHD",
- "desc_nav": -78.8,
+ "desc_nav": -78.6,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -252,10 +252,10 @@
  "nombre": "Fibra HD",
  "pagos": [],
  "precio": {
-  "fecha": "2026-12-24T11:27",
+  "fecha": "2026-12-28T14:16",
   "moneda": "MXN",
   "simbolo": "FIBRAHD15.MX",
-  "valor": 2.2
+  "valor": 2.23
  },
  "precios": [
   [
@@ -469,6 +469,10 @@
   [
    "2026-12-21",
    2.2
+  ],
+  [
+   "2026-12-28",
+   2.23
   ]
  ],
  "rendimiento": null,
@@ -485,5 +489,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -4.3
+ "var_1a": -3.0
 }

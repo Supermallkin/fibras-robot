@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:48",
+ "actualizado": "2026-12-28T20:58",
  "categorias": {
   "adquisicion": "Compra o venta",
   "anual": "Informe anual",
@@ -16,15 +16,15 @@
  },
  "con_ia": true,
  "consumo": {
-  "consultas": 0,
-  "tokens_entrada": 0,
-  "tokens_salida": 0
+  "consultas": 1,
+  "tokens_entrada": 1698,
+  "tokens_salida": 339
  },
  "errores": [],
  "fibras": [
   {
    "bolsa": "BMV",
-   "cap": 48292080703,
+   "cap": 48679232405,
    "clave": "FCFE",
    "desc_nav": null,
    "distribucion": {
@@ -43,9 +43,9 @@
    "ocupacion_num": null,
    "pagos_12m": 6,
    "periodo": "3T26",
-   "precio": 23.7,
+   "precio": 23.89,
    "rend_base": "12m",
-   "rendimiento": 13.1,
+   "rendimiento": 12.99,
    "suma_12m": 3.1045,
    "tend": {},
    "tipo": "Fibra E (energía)",
@@ -54,11 +54,11 @@
     "fecha": "2026-12-21T14:04",
     "titulo": "Pagará $0.5857 por certificado del 4T26 el 31 de diciembre"
    },
-   "var_1a": -1.1
+   "var_1a": -0.4
   },
   {
    "bolsa": "BIVA",
-   "cap": 5372510227,
+   "cap": 5342642206,
    "clave": "FHIPO",
    "desc_nav": null,
    "distribucion": {
@@ -77,9 +77,9 @@
    "ocupacion_num": null,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 14.39,
+   "precio": 14.31,
    "rend_base": "12m",
-   "rendimiento": 9.9,
+   "rendimiento": 9.96,
    "suma_12m": 1.4249,
    "tend": {
     "ltv_pct": -22.0
@@ -90,11 +90,11 @@
     "fecha": "2026-12-01T16:56",
     "titulo": "Intereses devengados de octubre 2026 suman 105.9 millones de pesos"
    },
-   "var_1a": 4.3
+   "var_1a": 3.7
   },
   {
    "bolsa": "BIVA",
-   "cap": 26663913595,
+   "cap": 26767077547,
    "clave": "FMX",
    "desc_nav": null,
    "distribucion": {
@@ -113,22 +113,22 @@
    "ocupacion_num": null,
    "pagos_12m": 9,
    "periodo": "3T26",
-   "precio": 33.6,
+   "precio": 33.73,
    "rend_base": "12m",
-   "rendimiento": 3.77,
+   "rendimiento": 3.75,
    "suma_12m": 1.2661,
    "tend": {},
    "tipo": "Fibra E (infraestructura)",
    "ultimo": {
-    "categoria": "oferta",
-    "fecha": "2026-12-24T15:13",
-    "titulo": "Inscribe programa de Cebures por hasta $30,000 millones"
+    "categoria": "deuda",
+    "fecha": "2026-12-28T18:38",
+    "titulo": "Prepaga crédito sindicado por $4,610 millones con emisión FMX 26UL"
    },
-   "var_1a": -23.6
+   "var_1a": -23.3
   },
   {
    "bolsa": "BMV",
-   "cap": 48139948262,
+   "cap": 48513377877,
    "clave": "DANHOS",
    "desc_nav": null,
    "distribucion": {
@@ -147,9 +147,9 @@
    "ocupacion_num": 90.2,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 29.65,
+   "precio": 29.88,
    "rend_base": "12m",
-   "rendimiento": 6.07,
+   "rendimiento": 6.02,
    "suma_12m": 1.8,
    "tend": {
     "ocupacion_pct": 1.0
@@ -160,7 +160,7 @@
     "fecha": "2026-10-23T12:31",
     "titulo": "Danhos decreta distribución 3T26 de $0.45 por CBFI"
    },
-   "var_1a": 5.3
+   "var_1a": 6.1
   },
   {
    "bolsa": "BMV",
@@ -192,7 +192,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 25038215332,
+   "cap": 24966059092,
    "clave": "FEXI",
    "desc_nav": null,
    "distribucion": {
@@ -211,9 +211,9 @@
    "ocupacion_num": null,
    "pagos_12m": 2,
    "periodo": "3T26",
-   "precio": 17.35,
+   "precio": 17.3,
    "rend_base": "12m",
-   "rendimiento": 4.21,
+   "rendimiento": 4.23,
    "suma_12m": 0.7312,
    "tend": {},
    "tipo": "Fibra E (infraestructura)",
@@ -222,11 +222,11 @@
     "fecha": "2026-10-12T19:02",
     "titulo": "Pago de distribuciones por 444 millones de pesos a tenedores"
    },
-   "var_1a": -8.7
+   "var_1a": -8.9
   },
   {
    "bolsa": "BMV",
-   "cap": 61167659080,
+   "cap": 62370876782,
    "clave": "EDUCA",
    "desc_nav": null,
    "distribucion": {
@@ -245,9 +245,9 @@
    "ocupacion_num": 100.0,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 49.82,
+   "precio": 50.8,
    "rend_base": "12m",
-   "rendimiento": 5.22,
+   "rendimiento": 5.12,
    "suma_12m": 2.6029,
    "tend": {},
    "tipo": "Inmobiliaria",
@@ -256,7 +256,7 @@
     "fecha": "2026-11-27T13:43",
     "titulo": "Ajuste al tercer anticipo: pago de $0.6539846 por CBFI el 24 de noviembre"
    },
-   "var_1a": -0.4
+   "var_1a": 1.6
   },
   {
    "bolsa": "BIVA",
@@ -288,9 +288,9 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 961795982,
+   "cap": 974911382,
    "clave": "FIBRAHD",
-   "desc_nav": -78.8,
+   "desc_nav": -78.6,
    "distribucion": null,
    "en_corto": "Fibra HD avanza en su transformación industrial con ingresos por rentas de 47.5 mdp y ocupación de 96.5%.",
    "ltv": "25.0%",
@@ -301,7 +301,7 @@
    "ocupacion_num": 96.5,
    "pagos_12m": null,
    "periodo": "3T26",
-   "precio": 2.2,
+   "precio": 2.23,
    "rend_base": null,
    "rendimiento": null,
    "suma_12m": null,
@@ -315,11 +315,11 @@
     "fecha": "2026-12-24T10:27",
     "titulo": "Contrata crédito con BBVA para refinanciar deuda"
    },
-   "var_1a": -4.3
+   "var_1a": -3.0
   },
   {
    "bolsa": "BIVA",
-   "cap": 6238673782,
+   "cap": 6388717835,
    "clave": "FIHO",
    "desc_nav": null,
    "distribucion": {
@@ -338,9 +338,9 @@
    "ocupacion_num": 55.8,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 7.9,
+   "precio": 8.09,
    "rend_base": "12m",
-   "rendimiento": 7.8,
+   "rendimiento": 7.62,
    "suma_12m": 0.6165,
    "tend": {
     "ltv_pct": 1.3
@@ -351,7 +351,7 @@
     "fecha": "2026-09-14T16:54",
     "titulo": "Pago de intereses cupón 14 serie 19 el 17 de septiembre"
    },
-   "var_1a": 2.5
+   "var_1a": 4.9
   },
   {
    "bolsa": "BMV",
@@ -389,7 +389,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 3431179466,
+   "cap": 3452941704,
    "clave": "FINN",
    "desc_nav": null,
    "distribucion": {
@@ -408,9 +408,9 @@
    "ocupacion_num": 59.4,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 4.73,
+   "precio": 4.76,
    "rend_base": "12m",
-   "rendimiento": 7.4,
+   "rendimiento": 7.35,
    "suma_12m": 0.35,
    "tend": {},
    "tipo": "Inmobiliaria",
@@ -419,11 +419,11 @@
     "fecha": "2026-12-17T18:03",
     "titulo": "Fibra Inn vende dos inmuebles en CDMX por Ps. 228.2 millones"
    },
-   "var_1a": -16.7
+   "var_1a": -16.2
   },
   {
    "bolsa": "BMV",
-   "cap": 35081701468,
+   "cap": 35121567038,
    "clave": "FIBRAMQ",
    "desc_nav": null,
    "distribucion": {
@@ -442,7 +442,7 @@
    "ocupacion_num": 92.6,
    "pagos_12m": 8,
    "periodo": "3T26",
-   "precio": 44.0,
+   "precio": 44.05,
    "rend_base": "12m",
    "rendimiento": 7.42,
    "suma_12m": 3.2668,
@@ -455,13 +455,13 @@
     "fecha": "2026-12-22T16:46",
     "titulo": "Tenedores aprueban con más del 95% el desliste de FIBRAMQ12"
    },
-   "var_1a": 31.0
+   "var_1a": 31.1
   },
   {
    "bolsa": "BMV",
-   "cap": 86894991595,
+   "cap": 88318666121,
    "clave": "FMTY",
-   "desc_nav": 25.9,
+   "desc_nav": 28.0,
    "distribucion": null,
    "en_corto": "Fibra Mty consolida Fibra Macquarie: ingresos crecen 124.1% y lanza segunda OPA para internalizar administración.",
    "ltv": "33.4%",
@@ -472,9 +472,9 @@
    "ocupacion_num": 93.9,
    "pagos_12m": 10,
    "periodo": "3T26",
-   "precio": 17.09,
+   "precio": 17.37,
    "rend_base": "12m",
-   "rendimiento": 5.46,
+   "rendimiento": 5.37,
    "suma_12m": 0.9326,
    "tend": {
     "ltv_pct": 0.6,
@@ -486,11 +486,11 @@
     "fecha": "2026-12-22T17:16",
     "titulo": "Fibra MQ aprueba desliste con más del 95% de tenedores"
    },
-   "var_1a": 11.3
+   "var_1a": 13.2
   },
   {
    "bolsa": "BMV",
-   "cap": 42690019290,
+   "cap": 42436882492,
    "clave": "NEXT",
    "desc_nav": null,
    "distribucion": {
@@ -509,9 +509,9 @@
    "ocupacion_num": 97.8,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 99.5,
+   "precio": 98.91,
    "rend_base": "12m",
-   "rendimiento": 5.96,
+   "rendimiento": 5.99,
    "suma_12m": 5.9266,
    "tend": {
     "ocupacion_pct": 0.0
@@ -522,11 +522,11 @@
     "fecha": "2026-10-30T19:15",
     "titulo": "Material de asamblea disponible; difiere declaración de reestructura"
    },
-   "var_1a": 1.5
+   "var_1a": 1.0
   },
   {
    "bolsa": "BIVA",
-   "cap": 26432135454,
+   "cap": 26384617008,
    "clave": "FNOVA",
    "desc_nav": null,
    "distribucion": {
@@ -545,9 +545,9 @@
    "ocupacion_num": 100.0,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 44.5,
+   "precio": 44.42,
    "rend_base": "12m",
-   "rendimiento": 5.59,
+   "rendimiento": 5.6,
    "suma_12m": 2.4895,
    "tend": {
     "ocupacion_pct": 1.0
@@ -558,7 +558,7 @@
     "fecha": "2026-10-29T17:22",
     "titulo": "Pago de reembolso de capital 3T26 por $0.6323 por CBFI"
    },
-   "var_1a": 0.0
+   "var_1a": 57.8
   },
   {
    "bolsa": "BIVA",
@@ -632,9 +632,9 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 4383426089,
+   "cap": 4580648453,
    "clave": "FPLUS",
-   "desc_nav": -66.1,
+   "desc_nav": -64.6,
    "distribucion": null,
    "en_corto": "Fibra Plus reportó ingresos por Ps. 197.0 millones, ocupación de 94.07% y LTV de 30.58%, sin distribuciones en el trimestre.",
    "ltv": "30.58%",
@@ -645,7 +645,7 @@
    "ocupacion_num": 94.07,
    "pagos_12m": null,
    "periodo": "3T26",
-   "precio": 6.89,
+   "precio": 7.2,
    "rend_base": null,
    "rendimiento": null,
    "suma_12m": null,
@@ -659,11 +659,11 @@
     "fecha": "2026-12-24T14:29",
     "titulo": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
    },
-   "var_1a": 33.8
+   "var_1a": 39.8
   },
   {
    "bolsa": "BMV",
-   "cap": 149354331874,
+   "cap": 151890002426,
    "clave": "FIBRAPL",
    "desc_nav": null,
    "distribucion": {
@@ -682,9 +682,9 @@
    "ocupacion_num": 96.5,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 89.53,
+   "precio": 91.05,
    "rend_base": "12m",
-   "rendimiento": 3.25,
+   "rendimiento": 3.2,
    "suma_12m": 2.9108,
    "tend": {
     "ocupacion_pct": 0.7
@@ -695,11 +695,11 @@
     "fecha": "2026-12-22T07:04",
     "titulo": "Concluye venta de 9 propiedades por US$129 millones"
    },
-   "var_1a": 15.7
+   "var_1a": 17.7
   },
   {
    "bolsa": "BMV",
-   "cap": 9478208338,
+   "cap": 9579833159,
    "clave": "FSHOP",
    "desc_nav": null,
    "distribucion": {
@@ -718,9 +718,9 @@
    "ocupacion_num": 94.0,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 13.99,
+   "precio": 14.14,
    "rend_base": "12m",
-   "rendimiento": 5.67,
+   "rendimiento": 5.61,
    "suma_12m": 0.7926,
    "tend": {
     "ocupacion_pct": -0.88
@@ -731,7 +731,7 @@
     "fecha": "2026-12-21T12:54",
     "titulo": "Aclara volumen inusitado en FSHOP13 sin información pendiente"
    },
-   "var_1a": 55.4
+   "var_1a": 57.1
   },
   {
    "bolsa": "BMV",
@@ -859,7 +859,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 139502856311,
+   "cap": 140961609348,
    "clave": "FUNO",
    "desc_nav": null,
    "distribucion": null,
@@ -872,9 +872,9 @@
    "ocupacion_num": 95.6,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 36.34,
+   "precio": 36.72,
    "rend_base": "12m",
-   "rendimiento": 7.18,
+   "rendimiento": 7.11,
    "suma_12m": 2.6098,
    "tend": {
     "ocupacion_pct": -0.1
@@ -885,11 +885,11 @@
     "fecha": "2026-10-28T15:06",
     "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26"
    },
-   "var_1a": 34.6
+   "var_1a": 36.1
   },
   {
    "bolsa": "BMV",
-   "cap": 1950724140,
+   "cap": 2041579785,
    "clave": "FIBRAUP",
    "desc_nav": null,
    "distribucion": {
@@ -908,10 +908,10 @@
    "ocupacion_num": 100.0,
    "pagos_12m": 1,
    "periodo": "3T26",
-   "precio": 36.5,
+   "precio": 38.2,
    "rend_base": "12m",
-   "rendimiento": 6.01,
-   "suma_12m": 2.1923,
+   "rendimiento": 5.72,
+   "suma_12m": 2.1865,
    "tend": {
     "ltv_pct": 0.75,
     "ocupacion_pct": 0.0
@@ -922,7 +922,7 @@
     "fecha": "2026-12-08T15:03",
     "titulo": "Fibra Upsite amplía línea de crédito con Bancomext a USD 180 millones"
    },
-   "var_1a": -1.3
+   "var_1a": 3.3
   },
   {
    "bolsa": "BMV",
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-28T08:06",
+ "revisado": "2026-12-28T20:58",
  "ultimo_id": 267605,
  "version": 3
 }

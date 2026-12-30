@@ -169,7 +169,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 42351073408,
+ "capitalizacion": 42226650236,
  "cbfis": 429045420,
  "clave": "NEXT",
  "desc_nav": null,
@@ -348,7 +348,7 @@
   "fecha": "2026-12-29T14:58",
   "moneda": "MXN",
   "simbolo": "NEXT25.MX",
-  "valor": 98.71
+  "valor": 98.42
  },
  "precios": [
   [
@@ -565,14 +565,14 @@
   ],
   [
    "2026-12-29",
-   98.71
+   98.42
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 6.0,
+  "pct": 6.02,
   "suma_12m": 5.9266
  },
  "serie": "25",
@@ -584,5 +584,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 0.6
+ "var_1a": 0.3
 }

@@ -419,6 +419,17 @@
    "url": "https://www.biva.mx/storage/information-send/RFIBRAS/BINVEX/Reembolso_-_FIBRAs_108363_1797553061884.pdf"
   },
   {
+   "clave": "PLIFE",
+   "fecha_ex": "2026-12-29",
+   "fecha_pago": null,
+   "monto": "$1.6929",
+   "monto_num": 1.692931,
+   "nombre": "Fibra Park Life",
+   "periodo": "",
+   "tipo": "historial",
+   "url": ""
+  },
+  {
    "aviso_id": 252568,
    "clave": "FORION",
    "fecha_ex": "2026-12-29",

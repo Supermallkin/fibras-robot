@@ -255,7 +255,12 @@
   }
  ],
  "nombre": "Fibra Park Life",
- "pagos": [],
+ "pagos": [
+  {
+   "fecha": "2026-12-29",
+   "monto": 1.692931
+  }
+ ],
  "precio": {
   "fecha": "2026-12-29T14:58",
   "moneda": "MXN",
@@ -280,7 +285,13 @@
    227.0
   ]
  ],
- "rendimiento": null,
+ "rendimiento": {
+  "base": "12m",
+  "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
+  "pagos_12m": 1,
+  "pct": 0.75,
+  "suma_12m": 1.6929
+ },
  "serie": "26",
  "sitio": "https://www.actinver.com/webcenter/portal/Actinver/Servicios%20Fiduciarios",
  "tendencia": {

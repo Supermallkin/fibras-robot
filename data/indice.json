@@ -24,7 +24,7 @@
  "fibras": [
   {
    "bolsa": "BMV",
-   "cap": 49473912214,
+   "cap": 49331277377,
    "clave": "FCFE",
    "desc_nav": null,
    "distribucion": {
@@ -41,12 +41,12 @@
    "nombre": "CFE Fibra E",
    "ocupacion": null,
    "ocupacion_num": null,
-   "pagos_12m": 6,
+   "pagos_12m": 7,
    "periodo": "3T26",
-   "precio": 24.28,
+   "precio": 24.21,
    "rend_base": "12m",
-   "rendimiento": 12.79,
-   "suma_12m": 3.1045,
+   "rendimiento": 12.87,
+   "suma_12m": 3.1152,
    "tend": {},
    "tipo": "Fibra E (energía)",
    "ultimo": {
@@ -54,7 +54,7 @@
     "fecha": "2026-12-21T14:04",
     "titulo": "Pagará $0.5857 por certificado del 4T26 el 31 de diciembre"
    },
-   "var_1a": 4.6
+   "var_1a": 4.3
   },
   {
    "bolsa": "BIVA",
@@ -128,7 +128,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 48399725385,
+   "cap": 48188656472,
    "clave": "DANHOS",
    "desc_nav": null,
    "distribucion": {
@@ -147,9 +147,9 @@
    "ocupacion_num": 90.2,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 29.81,
+   "precio": 29.68,
    "rend_base": "12m",
-   "rendimiento": 6.04,
+   "rendimiento": 6.06,
    "suma_12m": 1.8,
    "tend": {
     "ocupacion_pct": 1.0
@@ -160,7 +160,7 @@
     "fecha": "2026-10-23T12:31",
     "titulo": "Danhos decreta distribución 3T26 de $0.45 por CBFI"
    },
-   "var_1a": 6.5
+   "var_1a": 6.0
   },
   {
    "bolsa": "BMV",
@@ -192,7 +192,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 24936194356,
+   "cap": 25037209032,
    "clave": "FEXI",
    "desc_nav": null,
    "distribucion": {
@@ -211,9 +211,9 @@
    "ocupacion_num": null,
    "pagos_12m": 2,
    "periodo": "3T26",
-   "precio": 17.28,
+   "precio": 17.35,
    "rend_base": "12m",
-   "rendimiento": 4.23,
+   "rendimiento": 4.21,
    "suma_12m": 0.7312,
    "tend": {},
    "tipo": "Fibra E (infraestructura)",
@@ -222,7 +222,7 @@
     "fecha": "2026-10-12T19:02",
     "titulo": "Pago de distribuciones por 444 millones de pesos a tenedores"
    },
-   "var_1a": -9.1
+   "var_1a": -8.7
   },
   {
    "bolsa": "BMV",
@@ -260,7 +260,7 @@
   },
   {
    "bolsa": "BIVA",
-   "cap": 8128978295,
+   "cap": 7898285789,
    "clave": "FGAP",
    "desc_nav": null,
    "distribucion": null,
@@ -273,7 +273,7 @@
    "ocupacion_num": null,
    "pagos_12m": null,
    "periodo": "",
-   "precio": 20.79,
+   "precio": 20.2,
    "rend_base": null,
    "rendimiento": null,
    "suma_12m": null,
@@ -423,7 +423,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 35097647696,
+   "cap": 35081701468,
    "clave": "FIBRAMQ",
    "desc_nav": null,
    "distribucion": {
@@ -442,7 +442,7 @@
    "ocupacion_num": 92.6,
    "pagos_12m": 8,
    "periodo": "3T26",
-   "precio": 44.02,
+   "precio": 44.0,
    "rend_base": "12m",
    "rendimiento": 7.42,
    "suma_12m": 3.2668,
@@ -459,9 +459,9 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 89030503384,
+   "cap": 89183039940,
    "clave": "FMTY",
-   "desc_nav": 29.0,
+   "desc_nav": 29.3,
    "distribucion": null,
    "en_corto": "Fibra Mty consolida Fibra Macquarie: ingresos crecen 124.1% y lanza segunda OPA para internalizar administración.",
    "ltv": "33.4%",
@@ -472,9 +472,9 @@
    "ocupacion_num": 93.9,
    "pagos_12m": 10,
    "periodo": "3T26",
-   "precio": 17.51,
+   "precio": 17.54,
    "rend_base": "12m",
-   "rendimiento": 5.33,
+   "rendimiento": 5.32,
    "suma_12m": 0.9326,
    "tend": {
     "ltv_pct": 0.6,
@@ -486,11 +486,11 @@
     "fecha": "2026-12-22T17:16",
     "titulo": "Fibra MQ aprueba desliste con más del 95% de tenedores"
    },
-   "var_1a": 12.2
+   "var_1a": 12.4
   },
   {
    "bolsa": "BMV",
-   "cap": 42351073408,
+   "cap": 42226650236,
    "clave": "NEXT",
    "desc_nav": null,
    "distribucion": {
@@ -509,9 +509,9 @@
    "ocupacion_num": 97.8,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 98.71,
+   "precio": 98.42,
    "rend_base": "12m",
-   "rendimiento": 6.0,
+   "rendimiento": 6.02,
    "suma_12m": 5.9266,
    "tend": {
     "ocupacion_pct": 0.0
@@ -522,7 +522,7 @@
     "fecha": "2026-10-30T19:15",
     "titulo": "Material de asamblea disponible; difiere declaración de reestructura"
    },
-   "var_1a": 0.6
+   "var_1a": 0.3
   },
   {
    "bolsa": "BIVA",
@@ -613,12 +613,12 @@
    "nombre": "Fibra Park Life",
    "ocupacion": "81.9%",
    "ocupacion_num": 81.9,
-   "pagos_12m": null,
+   "pagos_12m": 1,
    "periodo": "3T26",
    "precio": 227.0,
-   "rend_base": null,
-   "rendimiento": null,
-   "suma_12m": null,
+   "rend_base": "12m",
+   "rendimiento": 0.75,
+   "suma_12m": 1.6929,
    "tend": {
     "ocupacion_pct": 6.5
    },
@@ -663,7 +663,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 151773228124,
+   "cap": 151439587262,
    "clave": "FIBRAPL",
    "desc_nav": null,
    "distribucion": {
@@ -682,9 +682,9 @@
    "ocupacion_num": 96.5,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 90.98,
+   "precio": 90.78,
    "rend_base": "12m",
-   "rendimiento": 3.2,
+   "rendimiento": 3.21,
    "suma_12m": 2.9108,
    "tend": {
     "ocupacion_pct": 0.7
@@ -695,7 +695,7 @@
     "fecha": "2026-12-22T07:04",
     "titulo": "Concluye venta de 9 propiedades por US$129 millones"
    },
-   "var_1a": 19.8
+   "var_1a": 19.6
   },
   {
    "bolsa": "BMV",
@@ -859,7 +859,7 @@
   },
   {
    "bolsa": "BMV",
-   "cap": 140500950494,
+   "cap": 140654503446,
    "clave": "FUNO",
    "desc_nav": null,
    "distribucion": null,
@@ -872,9 +872,9 @@
    "ocupacion_num": 95.6,
    "pagos_12m": 4,
    "periodo": "3T26",
-   "precio": 36.6,
+   "precio": 36.64,
    "rend_base": "12m",
-   "rendimiento": 7.13,
+   "rendimiento": 7.12,
    "suma_12m": 2.6098,
    "tend": {
     "ocupacion_pct": -0.1
@@ -885,7 +885,7 @@
     "fecha": "2026-10-28T15:06",
     "titulo": "FUNO 11 SUPLEMENTO INFORMATIVO 3T26"
    },
-   "var_1a": 35.6
+   "var_1a": 35.7
   },
   {
    "bolsa": "BMV",
@@ -910,8 +910,8 @@
    "periodo": "3T26",
    "precio": 40.0,
    "rend_base": "12m",
-   "rendimiento": 5.47,
-   "suma_12m": 2.19,
+   "rendimiento": 5.49,
+   "suma_12m": 2.1944,
    "tend": {
     "ltv_pct": 0.75,
     "ocupacion_pct": 0.0
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-29T23:35",
+ "revisado": "2026-12-30T08:01",
  "ultimo_id": 267605,
  "version": 3
 }

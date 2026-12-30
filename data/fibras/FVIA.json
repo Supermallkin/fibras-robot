@@ -107,7 +107,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 27552779968,
+ "capitalizacion": 28363155849,
  "cbfis": 1350626469,
  "clave": "FVIA",
  "desc_nav": null,
@@ -258,10 +258,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-23T13:36",
+  "fecha": "2026-12-29T14:53",
   "moneda": "MXN",
   "simbolo": "FVIA16.MX",
-  "valor": 20.4
+  "valor": 21.0
  },
  "precios": [
   [
@@ -475,13 +475,17 @@
   [
    "2026-12-28",
    20.4
+  ],
+  [
+   "2026-12-29",
+   21.0
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 4,
-  "pct": 9.26,
+  "pct": 9.0,
   "suma_12m": 1.889
  },
  "serie": "16",
@@ -491,5 +495,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": 10.3
+ "var_1a": 13.5
 }

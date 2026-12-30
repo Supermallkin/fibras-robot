@@ -212,10 +212,10 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 4580648453,
+ "capitalizacion": 4485218277,
  "cbfis": 636201174,
  "clave": "FPLUS",
- "desc_nav": -64.6,
+ "desc_nav": -65.4,
  "distribucion": null,
  "ficha": {
   "anio": 2026,
@@ -381,10 +381,10 @@
  "nombre": "Fibra Plus",
  "pagos": [],
  "precio": {
-  "fecha": "2026-12-28T14:40",
+  "fecha": "2026-12-29T09:45",
   "moneda": "MXN",
   "simbolo": "FPLUS16.MX",
-  "valor": 7.2
+  "valor": 7.05
  },
  "precios": [
   [
@@ -598,6 +598,10 @@
   [
    "2026-12-28",
    7.2
+  ],
+  [
+   "2026-12-29",
+   7.05
   ]
  ],
  "rendimiento": null,
@@ -614,5 +618,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 23.7
+ "var_1a": 21.1
 }

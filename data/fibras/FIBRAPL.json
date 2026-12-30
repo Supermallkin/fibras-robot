@@ -215,7 +215,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 151789910167,
+ "capitalizacion": 151773228124,
  "cbfis": 1668204310,
  "clave": "FIBRAPL",
  "desc_nav": null,
@@ -391,10 +391,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-28T14:59",
+  "fecha": "2026-12-29T14:59",
   "moneda": "MXN",
   "simbolo": "FIBRAPL14.MX",
-  "valor": 90.99
+  "valor": 90.98
  },
  "precios": [
   [
@@ -608,6 +608,10 @@
   [
    "2026-12-28",
    90.99
+  ],
+  [
+   "2026-12-29",
+   90.98
   ]
  ],
  "rendimiento": {

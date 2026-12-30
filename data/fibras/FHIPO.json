@@ -188,7 +188,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 5342642206,
+ "capitalizacion": 5338908704,
  "cbfis": 373350259,
  "clave": "FHIPO",
  "desc_nav": null,
@@ -360,10 +360,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-28T13:30",
+  "fecha": "2026-12-29T13:21",
   "moneda": "MXN",
   "simbolo": "FHIPO14.MX",
-  "valor": 14.31
+  "valor": 14.3
  },
  "precios": [
   [
@@ -577,6 +577,10 @@
   [
    "2026-12-28",
    14.31
+  ],
+  [
+   "2026-12-29",
+   14.3
   ]
  ],
  "rendimiento": {
@@ -595,5 +599,5 @@
  },
  "tipo": "Hipotecaria",
  "v_avisos": 2,
- "var_1a": 2.2
+ "var_1a": 2.1
 }

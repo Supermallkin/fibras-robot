@@ -155,7 +155,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 25037209032,
+ "capitalizacion": 25051639700,
  "cbfis": 1443066803,
  "clave": "FEXI",
  "desc_nav": null,
@@ -304,7 +304,7 @@
   "fecha": "2026-12-30T14:53",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
-  "valor": 17.35
+  "valor": 17.36
  },
  "precios": [
   [
@@ -517,11 +517,11 @@
   ],
   [
    "2026-12-28",
-   17.35
+   17.36
   ],
   [
    "2026-12-30",
-   17.35
+   17.36
   ]
  ],
  "rendimiento": {

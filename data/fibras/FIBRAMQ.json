@@ -197,7 +197,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 35169405722,
+ "capitalizacion": 35161432608,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
  "desc_nav": null,
@@ -422,7 +422,7 @@
   "fecha": "2026-12-30T14:52",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 44.11
+  "valor": 44.1
  },
  "precios": [
   [
@@ -635,11 +635,11 @@
   ],
   [
    "2026-12-28",
-   44.0
+   44.1
   ],
   [
    "2026-12-30",
-   44.11
+   44.1
   ]
  ],
  "rendimiento": {

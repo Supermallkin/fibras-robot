@@ -16,9 +16,9 @@
  },
  "con_ia": true,
  "consumo": {
-  "consultas": 3,
-  "tokens_entrada": 7653,
-  "tokens_salida": 749
+  "consultas": 0,
+  "tokens_entrada": 0,
+  "tokens_salida": 0
  },
  "errores": [],
  "fibras": [
@@ -910,8 +910,8 @@
    "periodo": "3T26",
    "precio": 40.0,
    "rend_base": "12m",
-   "rendimiento": 5.51,
-   "suma_12m": 2.2032,
+   "rendimiento": 5.5,
+   "suma_12m": 2.2016,
    "tend": {
     "ltv_pct": 0.75,
     "ocupacion_pct": 0.0
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-30T19:45",
+ "revisado": "2026-12-30T23:35",
  "ultimo_id": 267605,
  "version": 3
 }

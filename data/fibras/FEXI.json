@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "categoria": "deuda",
+   "con_ia": true,
+   "distribucion": null,
+   "fecha": "2026-12-30T12:20",
+   "id": 206063,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798654859367,
+   "puntos": [
+    "Prepago total anticipado por $951,720,575.54 M.N., incluyendo principal e intereses devengados",
+    "Acuerdos adoptados en asambleas de tenedores del 4 de diciembre de 2026",
+    "MAYAB queda sin obligaciones bursátiles ni financiamiento con instituciones financieras",
+    "Se gestiona la cancelación de la inscripción de los CEBURES en el RNV y su listado en la BMV"
+   ],
+   "resumen": "Fibra EXI informa que Consorcio del Mayab, sociedad en la que invierte el fideicomiso, realizó el prepago total anticipado de los certificados bursátiles MAYACB 12 y MAYACB 12U por $951,720,575.54, incluyendo principal e intereses, sin penalización. Con ello MAYAB liquidó todas sus obligaciones bursátiles y de financiamiento, y se gestiona la cancelación de la inscripción de los CEBURES.",
+   "rutina": false,
+   "titular": "Prepaga $951.7 millones de CEBURES de Consorcio del Mayab",
+   "titulo": "Prepago total anticipado de los certificados bursátiles \"MAYACB 12\" y \"MAYACB 12U\" de Consorcio del Mayab, S.A. de C.V.",
+   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_122559_FEXI_2026_122559-261230-56c101bf_1798654859367.pdf"
+  },
+  {
    "categoria": "trimestral",
    "con_ia": true,
    "distribucion": null,
@@ -280,7 +301,7 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-29T14:58",
+  "fecha": "2026-12-30T14:53",
   "moneda": "MXN",
   "simbolo": "FEXI21.MX",
   "valor": 17.35
@@ -499,7 +520,7 @@
    17.35
   ],
   [
-   "2026-12-29",
+   "2026-12-30",
    17.35
   ]
  ],

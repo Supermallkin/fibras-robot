@@ -1,6 +1,51 @@
 {
  "avisos": [
   {
+   "c": "FEXI",
+   "f": "2026-12-30",
+   "i": 206063,
+   "k": "deuda",
+   "m": 0,
+   "r": 0,
+   "t": "Prepaga $951.7 millones de CEBURES de Consorcio del Mayab"
+  },
+  {
+   "c": "FGAP",
+   "f": "2026-12-30",
+   "i": 252811,
+   "k": "asamblea",
+   "m": 0,
+   "r": 0,
+   "t": "Acta de asamblea Tenedores de títulos Serie 26 22/12/2026"
+  },
+  {
+   "c": "FMX",
+   "f": "2026-12-30",
+   "i": 252812,
+   "k": "recompra",
+   "m": 0,
+   "r": 1,
+   "t": "Recompra"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-30",
+   "i": 206067,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
+  },
+  {
+   "c": "FPLUS",
+   "f": "2026-12-30",
+   "i": 206066,
+   "k": "inusitados",
+   "m": 0,
+   "r": 0,
+   "t": "Aclara movimientos inusitados; fondo de recompra operó CBFIs"
+  },
+  {
    "c": "FMX",
    "f": "2026-12-28",
    "i": 252738,

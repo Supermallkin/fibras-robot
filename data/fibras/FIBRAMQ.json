@@ -197,7 +197,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 35081701468,
+ "capitalizacion": 35169405722,
  "cbfis": 797311397,
  "clave": "FIBRAMQ",
  "desc_nav": null,
@@ -419,10 +419,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-29T14:59",
+  "fecha": "2026-12-30T14:52",
   "moneda": "MXN",
   "simbolo": "FIBRAMQ12.MX",
-  "valor": 44.0
+  "valor": 44.11
  },
  "precios": [
   [
@@ -638,15 +638,15 @@
    44.0
   ],
   [
-   "2026-12-29",
-   44.0
+   "2026-12-30",
+   44.11
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 8,
-  "pct": 7.42,
+  "pct": 7.41,
   "suma_12m": 3.2668
  },
  "serie": "12",
@@ -657,5 +657,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": 30.5
+ "var_1a": 30.8
 }

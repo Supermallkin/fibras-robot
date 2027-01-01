@@ -190,7 +190,7 @@
   }
  ],
  "bolsa": "BMV",
- "capitalizacion": 6380832087,
+ "capitalizacion": 6771495276,
  "cbfis": 260442126,
  "clave": "STORAGE",
  "desc_nav": null,
@@ -353,10 +353,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-30T14:33",
+  "fecha": "2026-12-31T11:33",
   "moneda": "MXN",
   "simbolo": "STORAGE18.MX",
-  "valor": 24.5
+  "valor": 26.0
  },
  "precios": [
   [
@@ -561,18 +561,18 @@
   ],
   [
    "2026-12-28",
-   24.5
+   26.0
   ],
   [
-   "2026-12-30",
-   24.5
+   "2026-12-31",
+   26.0
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 1,
-  "pct": 3.69,
+  "pct": 3.48,
   "suma_12m": 0.9052
  },
  "serie": "18",
@@ -585,5 +585,5 @@
  },
  "tipo": "Inmobiliaria",
  "v_avisos": 2,
- "var_1a": -2.0
+ "var_1a": 4.0
 }

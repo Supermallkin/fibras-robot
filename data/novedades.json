@@ -1,6 +1,22 @@
 {
  "avisos": [
   {
+   "categoria": "recompra",
+   "clave": "FMX",
+   "con_ia": false,
+   "fecha": "2026-12-31T13:45",
+   "id": 252869,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798746348000,
+   "nombre": "FIBRAeMX",
+   "puntos": [],
+   "resumen": "",
+   "rutina": true,
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108874_1798746348278.pdf"
+  },
+  {
    "categoria": "inusitados",
    "clave": "FPLUS",
    "con_ia": true,
@@ -2326,29 +2342,6 @@
    "titular": "Fibra SOMA reporta ingresos de MXN$1,189 millones y AFFO de MXN$290 millones en 3T26",
    "titulo": "REPORTE TRIMESTRAL 3Q 2026",
    "url": "https://www.biva.mx/storage/information-send/EVENRELXBRL/FACTIN/Eventos_relevantes_Archivo_XBRL_106343_1793411113499.pdf"
-  },
-  {
-   "categoria": "asamblea",
-   "clave": "NEXT",
-   "con_ia": true,
-   "distribucion": null,
-   "fecha": "2026-10-30T19:15",
-   "id": 205661,
-   "importante": false,
-   "ingles": false,
-   "ms": 1793409315014,
-   "nombre": "Fibra Next",
-   "puntos": [
-    "La asamblea de tenedores está programada para el 9 de noviembre de 2026; la convocatoria se publicó el 29 de octubre de 2026 vía EMISNET y el periódico El Economista.",
-    "La reestructura societaria se someterá a discusión en la Asamblea Ordinaria de Tenedores y se prevé conforme a la fracción IV del artículo 104 de la Ley del Mercado de Valores.",
-    "Fibra Next difiere la declaración de información de la reestructura societaria, que requiere datos conforme al Anexo P de la CUE, hasta contar con la información completa.",
-    "La reestructura depende de negociaciones con propietarios de inmuebles en proceso de adquisición competitivo y confidencial en el Estado de México, Ciudad de México, Nuevo León, Chihuahua, Querétaro, Guanajuato, Saltillo, Tijuana y Jalisco,"
-   ],
-   "resumen": "Fibra Next informó que el material para votar en su asamblea del 9 de noviembre de 2026 ya está disponible en su página de internet. También avisó que difiere la publicación de la declaración de información sobre una posible reestructura societaria, porque aún no cuenta con la información operativa, contable y financiera necesaria.",
-   "rutina": false,
-   "titular": "Material de asamblea disponible; difiere declaración de reestructura",
-   "titulo": "FIBRA NEXT INFORMA RESPECTO AL MATERIAL DISPONIBLE PARA SU PRÓXIMA ASAMBLEA",
-   "url": "https://www.biva.mx/storage/data-rs-cnbv/EventoRelevante_121838_NEXT_2026_121838-261030-96a61903_1793409315014.pdf"
   }
  ]
 }

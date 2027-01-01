@@ -3,6 +3,20 @@
   {
    "categoria": "recompra",
    "con_ia": false,
+   "fecha": "2026-12-31T13:45",
+   "id": 252869,
+   "importante": false,
+   "ingles": false,
+   "ms": 1798746348000,
+   "puntos": [],
+   "resumen": "",
+   "rutina": true,
+   "titulo": "Recompra",
+   "url": "https://www.biva.mx/storage/information-send/RECOMPRA/BINVEX/Recompra_108874_1798746348278.pdf"
+  },
+  {
+   "categoria": "recompra",
+   "con_ia": false,
    "fecha": "2026-12-30T15:37",
    "id": 252812,
    "importante": false,
@@ -238,7 +252,7 @@
   }
  ],
  "bolsa": "BIVA",
- "capitalizacion": 26743270481,
+ "capitalizacion": 26592492398,
  "cbfis": 793568857,
  "clave": "FMX",
  "desc_nav": null,
@@ -422,10 +436,10 @@
   }
  ],
  "precio": {
-  "fecha": "2026-12-30T14:57",
+  "fecha": "2026-12-31T14:52",
   "moneda": "MXN",
   "simbolo": "FMX23.MX",
-  "valor": 33.7
+  "valor": 33.51
  },
  "precios": [
   [
@@ -638,18 +652,18 @@
   ],
   [
    "2026-12-28",
-   33.7
+   33.51
   ],
   [
-   "2026-12-30",
-   33.7
+   "2026-12-31",
+   33.51
   ]
  ],
  "rendimiento": {
   "base": "12m",
   "nota": "Distribuciones pagadas en los últimos 12 meses entre el precio actual",
   "pagos_12m": 9,
-  "pct": 3.76,
+  "pct": 3.78,
   "suma_12m": 1.2661
  },
  "serie": "23",
@@ -659,5 +673,5 @@
  },
  "tipo": "Fibra E (infraestructura)",
  "v_avisos": 2,
- "var_1a": -18.0
+ "var_1a": -18.4
 }

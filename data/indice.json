@@ -911,7 +911,7 @@
    "precio": 40.0,
    "rend_base": "12m",
    "rendimiento": 5.51,
-   "suma_12m": 2.2024,
+   "suma_12m": 2.2021,
    "tend": {
     "ltv_pct": 0.75,
     "ocupacion_pct": 0.0
@@ -1048,7 +1048,7 @@
  "pendientes": {
   "historial": 0
  },
- "revisado": "2026-12-31T19:53",
+ "revisado": "2026-12-31T23:38",
  "ultimo_id": 267605,
  "version": 3
 }
